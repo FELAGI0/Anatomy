@@ -19,11 +19,13 @@ if (fs.existsSync(DIR)) {
     const text = fs.readFileSync(path.join(DIR, file), 'utf8').replace(/^\uFEFF/, '');
     const lines = text.split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#'));
     if (!lines.length) continue;
-    const header = lines[0].split(';').map((h) => h.trim().toLowerCase());
+    // '|' is the preferred separator: summaries contain commas and semicolons
+    const sep = lines[0].includes('|') ? '|' : ';';
+    const header = lines[0].split(sep).map((h) => h.trim().toLowerCase());
     const idx = (n) => header.indexOf(n);
 
     for (const line of lines.slice(1)) {
-      const cells = line.split(';').map((c) => c.trim());
+      const cells = line.split(sep).map((c) => c.trim());
       const get = (n) => (idx(n) >= 0 ? cells[idx(n)] ?? '' : '');
       const concept = get('concept');
       const summary = get('summary_ru') || get('summary');
