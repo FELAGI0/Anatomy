@@ -27,6 +27,9 @@ export type InstanceMeta = {
   source?: string;
   reviewed?: boolean;
   parentConcept?: string;
+  summary?: string;
+  summarySource?: string;
+  summaryReviewed?: boolean;
 };
 
 export type SystemMeta = {

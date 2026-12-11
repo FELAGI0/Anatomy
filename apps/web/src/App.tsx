@@ -392,6 +392,11 @@ export default function App() {
                 {selected.ta2 ? ` · ${selected.ta2}` : ''}
               </div>
               <div className="card-source">{sourceLabel(selected.source)}</div>
+              {selected.summary && (
+                <div className="card-summary">
+                  <p>{selected.summary}</p>
+                </div>
+              )}
               <div className="card-rows">
                 {selected.ta2 && (
                   <div className="row">

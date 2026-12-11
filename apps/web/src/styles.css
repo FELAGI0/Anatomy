@@ -495,6 +495,30 @@ button {
   letter-spacing: 0.2px;
 }
 
+.card-summary {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line-soft);
+  max-height: 168px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.card-summary p {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #c3cedb;
+}
+
+.card-summary::-webkit-scrollbar {
+  width: 5px;
+}
+
+.card-summary::-webkit-scrollbar-thumb {
+  background: #2a3442;
+  border-radius: 4px;
+}
+
 .side-tag {
   display: inline-block;
   margin-left: 8px;

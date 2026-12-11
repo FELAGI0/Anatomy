@@ -36,6 +36,13 @@ if (fs.existsSync(termsPath)) {
   console.log('terms entries:', Object.keys(terms).length);
 }
 
+let descriptions = {};
+const descPath = path.join(ROOT, 'data/descriptions.json');
+if (fs.existsSync(descPath)) {
+  descriptions = JSON.parse(fs.readFileSync(descPath, 'utf8'));
+  console.log('descriptions:', Object.keys(descriptions).length);
+}
+
 const systems = [];
 const instances = [];
 
@@ -61,6 +68,7 @@ for (const f of files) {
     const { bbMin, bbMax } = toYUp(inst.bbMin, inst.bbMax);
     const concept = inst.concept ?? inst.name;
     const t = terms[concept] || terms[inst.name] || {};
+    const d = descriptions[concept];
     instances.push({
       sid: inst.sid,
       key: inst.key ?? inst.name,
@@ -78,6 +86,9 @@ for (const f of files) {
       ta2: t.ta2,
       source: t.source,
       reviewed: t.reviewed ?? false,
+      summary: d?.summary,
+      summarySource: d?.source,
+      summaryReviewed: d?.reviewed ?? false,
     });
   }
 }
