@@ -29,8 +29,8 @@ concept;latin;ru;ta2;source;reviewed
 37-Lower second molar;Dens molaris secundus inferior;Второй нижний моляр;;za-lexicon+seed;false
 3d costal cartilage;Cartilago costalis III;Реберный хрящ III;;za-lexicon+seed;false
 3d metacarpal bone;Os tertium metacarpi;Пястная кость III;1269;ta2+seed;false
-3rd metatarsal bone;Os tertium metatarsi;;;za-lexicon;false
-3rd rib;Tertia costa;;;za-lexicon;false
+3rd metatarsal bone;Os tertium metatarsi;Плюсневая кость III;;za-lexicon+seed;false
+3rd rib;Tertia costa;III ребро;;za-lexicon+seed;false
 4th costal cartilage;Cartilago costalis IV;Реберный хрящ IV;;za-lexicon+seed;false
 4th metacarpal bone;Os quartum metacarpi;Пястная кость IV;;za-lexicon+seed;false
 4th metatarsal bone;Os quatum metatarsi;Плюсневая кость IV;;za-lexicon+seed;false
@@ -258,16 +258,16 @@ Descending branch of left colic artery?;Ramus descendens arteriae colicae sinist
 Descending colon;Colon descendens;Нисходящая ободочная кишка;2986;ta2+vgmu;false
 Descending part of trapezius muscle;Pars descendens musculi trapezii;;2227;ta2;false
 Diaphragm;Diaphragma;Диафрагма;2327;ta2+wikidata;false
-Distal phalanx of 1st finger;;;;none;false
-Distal phalanx of 1st finger of foot;Phalanx distalis primum digitorum pedis;;;za-lexicon;false
-Distal phalanx of 2d finger;;;;none;false
-Distal phalanx of 2d finger of foot;Phalanx distalis secundum digitorum pedis;;;za-lexicon;false
-Distal phalanx of 3d finger;;;;none;false
-Distal phalanx of 3rd finger of foot;Phalanx distalis tertium digitorum pedis;;;za-lexicon;false
-Distal phalanx of 4th finger;;;;none;false
-Distal phalanx of 4th finger of foot;Phalanx distalis quartum digitorum pedis;;;za-lexicon;false
-Distal phalanx of 5th finger;;;;none;false
-Distal phalanx of 5th finger of foot;Phalanx distalis quintum digitorum pedis;;;za-lexicon;false
+Distal phalanx of 1st finger;;Дистальная фаланга I пальца кисти;;composed;false
+Distal phalanx of 1st finger of foot;Phalanx distalis primum digitorum pedis;Дистальная фаланга I пальца стопы;;za-lexicon+composed;false
+Distal phalanx of 2d finger;;Дистальная фаланга II пальца кисти;;composed;false
+Distal phalanx of 2d finger of foot;Phalanx distalis secundum digitorum pedis;Дистальная фаланга II пальца стопы;;za-lexicon+composed;false
+Distal phalanx of 3d finger;;Дистальная фаланга III пальца кисти;;composed;false
+Distal phalanx of 3rd finger of foot;Phalanx distalis tertium digitorum pedis;Дистальная фаланга III пальца стопы;;za-lexicon+composed;false
+Distal phalanx of 4th finger;;Дистальная фаланга IV пальца кисти;;composed;false
+Distal phalanx of 4th finger of foot;Phalanx distalis quartum digitorum pedis;Дистальная фаланга IV пальца стопы;;za-lexicon+composed;false
+Distal phalanx of 5th finger;;Дистальная фаланга V пальца кисти;;composed;false
+Distal phalanx of 5th finger of foot;Phalanx distalis quintum digitorum pedis;Дистальная фаланга V пальца стопы;;za-lexicon+composed;false
 Distal phalanx of hand-1st finger;;;;none;false
 Dorsal artery of penis;Arteria dorsalis penis;Дорсальная артерия полового члена;4354;ta2+wikidata;false
 Dorsal carpal branch of radial artery;Ramus carpeus dorsalis arteriae;;;za-lexicon;false
@@ -732,14 +732,14 @@ Middle frontal gyrus;Gyrus frontalis medius;Средняя лобная изви
 Middle genicular artery;Arteria media genus;;4702;ta2;false
 Middle glenohumeral ligament;Ligamentum glenohumerale medium;;1768;ta2;false
 Middle lobe of right lung;Lobus medius pulmonis dextri;Средняя доля правого легкого;3289;ta2+dictionary;false
-Middle phalanx of 2d finger;;;;none;false
-Middle phalanx of 2d finger of foot;Phalanx media secundum digitorum pedis;;;za-lexicon;false
-Middle phalanx of 3rd finger;;;;none;false
-Middle phalanx of 3rd finger of foot;Phalanx media tertium digitorum pedis;;;za-lexicon;false
-Middle phalanx of 4th finger;;;;none;false
-Middle phalanx of 4th finger of foot;Phalanx media quartum digitorum pedis;;;za-lexicon;false
-Middle phalanx of 5th finger;;;;none;false
-Middle phalanx of 5th finger of foot;Phalanx media quintum digitorum pedis;;;za-lexicon;false
+Middle phalanx of 2d finger;;Средняя фаланга II пальца кисти;;composed;false
+Middle phalanx of 2d finger of foot;Phalanx media secundum digitorum pedis;Средняя фаланга II пальца стопы;;za-lexicon+composed;false
+Middle phalanx of 3rd finger;;Средняя фаланга III пальца кисти;;composed;false
+Middle phalanx of 3rd finger of foot;Phalanx media tertium digitorum pedis;Средняя фаланга III пальца стопы;;za-lexicon+composed;false
+Middle phalanx of 4th finger;;Средняя фаланга IV пальца кисти;;composed;false
+Middle phalanx of 4th finger of foot;Phalanx media quartum digitorum pedis;Средняя фаланга IV пальца стопы;;za-lexicon+composed;false
+Middle phalanx of 5th finger;;Средняя фаланга V пальца кисти;;composed;false
+Middle phalanx of 5th finger of foot;Phalanx media quintum digitorum pedis;Средняя фаланга V пальца стопы;;za-lexicon+composed;false
 Middle temporal gyrus;Gyrus temporalis medius;Средняя височная извилина;5495;ta2+vgmu;false
 Multifidus colli muscle;Musculus multifidus colli;;2279;ta2;false
 Multifidus lumborum;Musculus multifidus lumborum;;2277;ta2;false
@@ -910,16 +910,16 @@ Pronator teres-Ulnar insertion;Pronator teres;Прикрепление: круг
 Proper palmar digital arteries;Arteriae digitales palmares propriae;;4673;ta2;false
 Proper plantar digital arteries;Arteriae digitales plantares propriae;;4742;ta2;false
 Prostate;Prostata;Предстательная железа;3637;ta2+vgmu;false
-Proximal phalanx of 1st finger;;;;none;false
-Proximal phalanx of 1st finger of foot;Phalanx proximalis primum digitorum pedis;;;za-lexicon;false
-Proximal phalanx of 2d finger;;;;none;false
-Proximal phalanx of 2d finger of foot;Phalanx proximalis secundum digitorum pedis;;;za-lexicon;false
-Proximal phalanx of 3rd finger;;;;none;false
-Proximal phalanx of 3rd finger of foot;Phalanx proximalis tertium digitorum pedis;;;za-lexicon;false
-Proximal phalanx of 4th finger;;;;none;false
-Proximal phalanx of 4th finger of foot;Phalanx proximalis quartum digitorum pedis;;;za-lexicon;false
-Proximal phalanx of 5th finger;;;;none;false
-Proximal phalanx of 5th finger of foot;Phalanx proximalis quintum digitorum pedis;;;za-lexicon;false
+Proximal phalanx of 1st finger;;Проксимальная фаланга I пальца кисти;;composed;false
+Proximal phalanx of 1st finger of foot;Phalanx proximalis primum digitorum pedis;Проксимальная фаланга I пальца стопы;;za-lexicon+composed;false
+Proximal phalanx of 2d finger;;Проксимальная фаланга II пальца кисти;;composed;false
+Proximal phalanx of 2d finger of foot;Phalanx proximalis secundum digitorum pedis;Проксимальная фаланга II пальца стопы;;za-lexicon+composed;false
+Proximal phalanx of 3rd finger;;Проксимальная фаланга III пальца кисти;;composed;false
+Proximal phalanx of 3rd finger of foot;Phalanx proximalis tertium digitorum pedis;Проксимальная фаланга III пальца стопы;;za-lexicon+composed;false
+Proximal phalanx of 4th finger;;Проксимальная фаланга IV пальца кисти;;composed;false
+Proximal phalanx of 4th finger of foot;Phalanx proximalis quartum digitorum pedis;Проксимальная фаланга IV пальца стопы;;za-lexicon+composed;false
+Proximal phalanx of 5th finger;;Проксимальная фаланга V пальца кисти;;composed;false
+Proximal phalanx of 5th finger of foot;Phalanx proximalis quintum digitorum pedis;Проксимальная фаланга V пальца стопы;;za-lexicon+composed;false
 Proximal phalanx of hand-1st finger;;;;none;false
 Psoas muscle;Pons;Мост;5921;ta2+vgmu;false
 Pubic hair;Pubes;Лобковые волосы;7062;ta2+wikidata;false
@@ -1006,7 +1006,7 @@ Serratus anterior muscle;Musculus serratus anterior;Передняя зубча�
 Serratus anterior muscle-Scapular insertion;Musculus serratus anterior;Прикрепление: передняя зубчатая мышца;;za-lexicon;false
 Serratus posterior inferior muscle;Musculus serratus posterior inferior;Нижняя задняя зубчатая мышца;2235;ta2+wikidata;false
 Serratus posterior superior muscle;Musculus serratus posterior superior;Верхняя задняя зубчатая мышца;2236;ta2+wikidata;false
-Sesamoid bones of foot;Ossa sesamoidea pedis;;1514;ta2;false
+Sesamoid bones of foot;Ossa sesamoidea pedis;Сесамовидные кости стопы;1514;ta2+composed;false
 Short ciliary nerves;Nervi ciliares breves;;6664;ta2;false
 Short head of biceps brachii;Caput breve musculi bicipitis brachii;;2466;ta2;false
 Short head of biceps femoris muscle;Caput breve musculi bicipitis femoris;;2640;ta2;false

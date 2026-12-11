@@ -23,7 +23,7 @@ export default function App() {
   const [clipAxis, setClipAxis] = useState<'x' | 'y' | 'z'>('z');
   const [clipT, setClipT] = useState(0.55);
   const [stats, setStats] = useState<{ tris: number; mb: number }>({ tris: 0, mb: 0 });
-  const [panelOpen, setPanelOpen] = useState(true);
+  const [panelOpen, setPanelOpen] = useState(() => typeof window === 'undefined' || window.innerWidth > 900);
   const [loadingSys, setLoadingSys] = useState<Record<string, boolean>>({});
   const [hover, setHover] = useState<{ inst: InstanceMeta; x: number; y: number } | null>(null);
   const [overridesCount, setOverridesCount] = useState(0);
@@ -158,6 +158,7 @@ export default function App() {
     setSelected(inst);
     v.setSelected(inst.sid);
     v.focusInstance(inst.sid);
+    if (window.innerWidth <= 900) setPanelOpen(false);
   }, []);
 
   useEffect(() => {
@@ -197,6 +198,9 @@ export default function App() {
   return (
     <div className="app">
       <header className="topbar">
+        <button className="menu-btn" onClick={() => setPanelOpen((v) => !v)} aria-label="Системы">
+          ☰
+        </button>
         <div className="brand">
           <span className="brand-mark" />
           <div>

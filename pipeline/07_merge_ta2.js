@@ -276,15 +276,30 @@ function resolveLatin(concept) {
   return null;
 }
 
-// Safe compositional names: the term is a standard base plus a spine level.
+const ROMAN = { 1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V' };
+
+// Safe compositional names: the term is a standard base plus a spine level or a digit.
 function composeRussian(concept) {
   const disc = concept.match(/^Intervertebral disc\s+(.+)$/i);
   if (disc) return `Межпозвоночный диск ${disc[1]}`;
+
   const vert = concept.match(/^(C|T|L)(\d+)$/);
   if (vert) {
     const map = { C: 'Шейный позвонок', T: 'Грудной позвонок', L: 'Поясничный позвонок' };
     return `${map[vert[1]]} ${vert[2]}`;
   }
+
+  const phalanx = concept.match(/^(Proximal|Middle|Distal) phalanx of (\d+)(?:st|nd|rd|th|d)? finger( of foot)?$/i);
+  if (phalanx) {
+    const part = { proximal: 'Проксимальная', middle: 'Средняя', distal: 'Дистальная' }[phalanx[1].toLowerCase()];
+    const digit = ROMAN[Number(phalanx[2])];
+    const where = phalanx[3] ? 'стопы' : 'кисти';
+    if (part && digit) return `${part} фаланга ${digit} пальца ${where}`;
+  }
+
+  if (/^Sesamoid bones of foot$/i.test(concept)) return 'Сесамовидные кости стопы';
+  if (/^Sesamoid bones of hand$/i.test(concept)) return 'Сесамовидные кости кисти';
+
   return '';
 }
 

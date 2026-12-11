@@ -741,18 +741,28 @@ button {
     grid-template-rows: 56px 1fr 30px;
   }
   .stage {
-    grid-template-columns: 0 1fr;
+    grid-template-columns: 1fr;
   }
   .panel.left {
     position: absolute;
     z-index: 6;
+    top: 0;
+    left: 0;
     height: 100%;
-    width: 214px;
+    width: 232px;
     transform: translateX(-100%);
     transition: transform 0.2s;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
   }
   .panel.left:not(.collapsed) {
     transform: translateX(0);
+  }
+  .panel.collapsed {
+    width: 232px;
+    padding: 14px 12px;
+  }
+  .panel.collapsed .systems {
+    display: flex;
   }
   .topbar {
     gap: 10px;
@@ -767,9 +777,33 @@ button {
     right: 12px;
     width: auto;
     top: auto;
-    bottom: 12px;
+    bottom: 56px;
+    max-height: 55vh;
+    overflow-y: auto;
   }
   .statusbar .hint {
     display: none;
+  }
+  .viewbar {
+    bottom: 10px;
+  }
+}
+
+.menu-btn {
+  display: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: #0f131a;
+  color: var(--text-dim);
+  font-size: 15px;
+  line-height: 1;
+  flex: none;
+}
+
+@media (max-width: 900px) {
+  .menu-btn {
+    display: block;
   }
 }

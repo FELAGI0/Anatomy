@@ -51,8 +51,12 @@ Lateral cuneiform bone;Os cuneiforme laterale;Латеральная клино�
 1st costal cartilage;Cartilago costalis I;Реберный хрящ I;;seed-draft;false
 2d rib;Costa II;II ребро;;seed-draft;false
 2d costal cartilage;Cartilago costalis II;Реберный хрящ II;;seed-draft;false
+2nd rib;Costa II;II ребро;;seed-draft;false
+2nd costal cartilage;Cartilago costalis II;Реберный хрящ II;;seed-draft;false
 3d rib;Costa III;III ребро;;seed-draft;false
 3d costal cartilage;Cartilago costalis III;Реберный хрящ III;;seed-draft;false
+3rd rib;Costa III;III ребро;;seed-draft;false
+3rd costal cartilage;Cartilago costalis III;Реберный хрящ III;;seed-draft;false
 4th rib;Costa IV;IV ребро;;seed-draft;false
 4th costal cartilage;Cartilago costalis IV;Реберный хрящ IV;;seed-draft;false
 5th rib;Costa V;V ребро;;seed-draft;false
@@ -99,8 +103,12 @@ L5;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
 1st metatarsal bone;Os metatarsale I;Плюсневая кость I;;seed-draft;false
 2d metacarpal bone;Os metacarpale II;Пястная кость II;;seed-draft;false
 2d metatarsal bone;Os metatarsale II;Плюсневая кость II;;seed-draft;false
+2nd metacarpal bone;Os metacarpale II;Пястная кость II;;seed-draft;false
+2nd metatarsal bone;Os metatarsale II;Плюсневая кость II;;seed-draft;false
 3d metacarpal bone;Os metacarpale III;Пястная кость III;;seed-draft;false
 3d metatarsal bone;Os metatarsale III;Плюсневая кость III;;seed-draft;false
+3rd metacarpal bone;Os metacarpale III;Пястная кость III;;seed-draft;false
+3rd metatarsal bone;Os metatarsale III;Плюсневая кость III;;seed-draft;false
 4th metacarpal bone;Os metacarpale IV;Пястная кость IV;;seed-draft;false
 4th metatarsal bone;Os metatarsale IV;Плюсневая кость IV;;seed-draft;false
 5th metacarpal bone;Os metacarpale V;Пястная кость V;;seed-draft;false

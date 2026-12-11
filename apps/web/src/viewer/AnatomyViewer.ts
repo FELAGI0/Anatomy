@@ -521,6 +521,20 @@ export class AnatomyViewer {
     this.tick();
   }
 
+  /** Canvas-relative screen position of an instance centre (used by tests/tools). */
+  screenPosOf(sid: number): [number, number] | null {
+    const inst = this.instanceBySid.get(sid);
+    if (!inst) return null;
+    const center = new THREE.Vector3(
+      (inst.bbMin[0] + inst.bbMax[0]) / 2,
+      (inst.bbMin[1] + inst.bbMax[1]) / 2,
+      (inst.bbMin[2] + inst.bbMax[2]) / 2,
+    );
+    center.project(this.camera);
+    const rect = this.renderer.domElement.getBoundingClientRect();
+    return [rect.left + ((center.x + 1) / 2) * rect.width, rect.top + ((-center.y + 1) / 2) * rect.height];
+  }
+
   dispose() {
     this.renderer.setAnimationLoop(null);
     this.renderer.dispose();

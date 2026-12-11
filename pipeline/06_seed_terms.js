@@ -61,12 +61,19 @@ const ROWS = [
 ];
 
 const ORD = ['1st', '2d', '3d', '4th', '5th', '6th', '7th', '8th', '9th', '10th', '11th', '12th'];
+// the model uses both spellings ("2d rib" and "2nd rib")
+const ORD_ALT = { '2d': '2nd', '3d': '3rd' };
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 
 // ribs and costal cartilages
 ORD.forEach((o, i) => {
   ROWS.push([`${o} rib`, `Costa ${ROMAN[i]}`, `${ROMAN[i]} ребро`]);
   ROWS.push([`${o} costal cartilage`, `Cartilago costalis ${ROMAN[i]}`, `Реберный хрящ ${ROMAN[i]}`]);
+  const alt = ORD_ALT[o];
+  if (alt) {
+    ROWS.push([`${alt} rib`, `Costa ${ROMAN[i]}`, `${ROMAN[i]} ребро`]);
+    ROWS.push([`${alt} costal cartilage`, `Cartilago costalis ${ROMAN[i]}`, `Реберный хрящ ${ROMAN[i]}`]);
+  }
 });
 
 // vertebrae
@@ -82,6 +89,11 @@ const MR = ['I', 'II', 'III', 'IV', 'V'];
 MORD.forEach((o, i) => {
   ROWS.push([`${o} metacarpal bone`, `Os metacarpale ${MR[i]}`, `Пястная кость ${MR[i]}`]);
   ROWS.push([`${o} metatarsal bone`, `Os metatarsale ${MR[i]}`, `Плюсневая кость ${MR[i]}`]);
+  const alt = ORD_ALT[o];
+  if (alt) {
+    ROWS.push([`${alt} metacarpal bone`, `Os metacarpale ${MR[i]}`, `Пястная кость ${MR[i]}`]);
+    ROWS.push([`${alt} metatarsal bone`, `Os metatarsale ${MR[i]}`, `Плюсневая кость ${MR[i]}`]);
+  }
 });
 
 // teeth (FDI two-digit notation used by the source names)
