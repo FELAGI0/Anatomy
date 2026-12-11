@@ -1,5 +1,8 @@
+name: anatomi-dev
+
 services:
   web:
+    image: anatomi-web-dev
     build:
       context: .
       dockerfile: infra/web.Dockerfile
@@ -19,7 +22,10 @@ services:
     restart: unless-stopped
 
   api:
-    image: node:24-alpine
+    image: anatomi-api-dev
+    build:
+      context: .
+      dockerfile: infra/api.Dockerfile
     working_dir: /app
     command: node --watch apps/api/src/server.mjs
     environment:

@@ -1,5 +1,8 @@
+name: anatomi-prod
+
 services:
   web:
+    image: anatomi-web-prod
     build:
       context: .
       dockerfile: infra/web.prod.Dockerfile
@@ -16,6 +19,7 @@ services:
     restart: unless-stopped
 
   api:
+    image: anatomi-api-prod
     build:
       context: .
       dockerfile: infra/api.Dockerfile

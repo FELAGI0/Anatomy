@@ -565,29 +565,29 @@ Interspinales colli muscles;Musculi interspinales colli;;2293;auto;false
 Interspinales lumborum muscles;Musculi interspinales lumborum;;2291;auto;false
 Interspinales thoracis muscle;Musculi interspinales thoracis;;2292;auto;false
 Intertragic incisure;Incisura intertragica;;193;auto;false
-Intervertebral disc C2-C3;Discus intervertebralis C2-C3;;;auto;false
-Intervertebral disc C3-C4;Discus intervertebralis C3-C4;;;auto;false
-Intervertebral disc C4-C5;Discus intervertebralis C4-C5;;;auto;false
-Intervertebral disc C5-C6;Discus intervertebralis C5-C6;;;auto;false
-Intervertebral disc C6-C7;Discus intervertebralis C6-C7;;;auto;false
-Intervertebral disc C7-T1;Discus intervertebralis C7-T1;;;auto;false
-Intervertebral disc L1-L2;Discus intervertebralis L1-L2;;;auto;false
-Intervertebral disc L2-L3;Discus intervertebralis L2-L3;;;auto;false
-Intervertebral disc L3-L4;Discus intervertebralis L3-L4;;;auto;false
-Intervertebral disc L4-L5;Discus intervertebralis L4-L5;;;auto;false
-Intervertebral disc L5-S1;Discus intervertebralis L5-S1;;;auto;false
-Intervertebral disc T1-T2;Discus intervertebralis T1-T2;;;auto;false
-Intervertebral disc T10-T11;Discus intervertebralis T10-T11;;;auto;false
-Intervertebral disc T11-T12;Discus intervertebralis T11-T12;;;auto;false
-Intervertebral disc T12-L1;Discus intervertebralis T12-L1;;;auto;false
-Intervertebral disc T2-T3;Discus intervertebralis T2-T3;;;auto;false
-Intervertebral disc T3-T4;Discus intervertebralis T3-T4;;;auto;false
-Intervertebral disc T4-T5;Discus intervertebralis T4-T5;;;auto;false
-Intervertebral disc T5-T6;Discus intervertebralis T5-T6;;;auto;false
-Intervertebral disc T6-T7;Discus intervertebralis T6-T7;;;auto;false
-Intervertebral disc T7-T8;Discus intervertebralis T7-T8;;;auto;false
-Intervertebral disc T8-T9;Discus intervertebralis T8-T9;;;auto;false
-Intervertebral disc T9-T10;Discus intervertebralis T9-T10;;;auto;false
+Intervertebral disc C2-C3;Discus intervertebralis C2-C3;Межпозвоночный диск C2-C3;;auto;false
+Intervertebral disc C3-C4;Discus intervertebralis C3-C4;Межпозвоночный диск C3-C4;;auto;false
+Intervertebral disc C4-C5;Discus intervertebralis C4-C5;Межпозвоночный диск C4-C5;;auto;false
+Intervertebral disc C5-C6;Discus intervertebralis C5-C6;Межпозвоночный диск C5-C6;;auto;false
+Intervertebral disc C6-C7;Discus intervertebralis C6-C7;Межпозвоночный диск C6-C7;;auto;false
+Intervertebral disc C7-T1;Discus intervertebralis C7-T1;Межпозвоночный диск C7-T1;;auto;false
+Intervertebral disc L1-L2;Discus intervertebralis L1-L2;Межпозвоночный диск L1-L2;;auto;false
+Intervertebral disc L2-L3;Discus intervertebralis L2-L3;Межпозвоночный диск L2-L3;;auto;false
+Intervertebral disc L3-L4;Discus intervertebralis L3-L4;Межпозвоночный диск L3-L4;;auto;false
+Intervertebral disc L4-L5;Discus intervertebralis L4-L5;Межпозвоночный диск L4-L5;;auto;false
+Intervertebral disc L5-S1;Discus intervertebralis L5-S1;Межпозвоночный диск L5-S1;;auto;false
+Intervertebral disc T1-T2;Discus intervertebralis T1-T2;Межпозвоночный диск T1-T2;;auto;false
+Intervertebral disc T10-T11;Discus intervertebralis T10-T11;Межпозвоночный диск T10-T11;;auto;false
+Intervertebral disc T11-T12;Discus intervertebralis T11-T12;Межпозвоночный диск T11-T12;;auto;false
+Intervertebral disc T12-L1;Discus intervertebralis T12-L1;Межпозвоночный диск T12-L1;;auto;false
+Intervertebral disc T2-T3;Discus intervertebralis T2-T3;Межпозвоночный диск T2-T3;;auto;false
+Intervertebral disc T3-T4;Discus intervertebralis T3-T4;Межпозвоночный диск T3-T4;;auto;false
+Intervertebral disc T4-T5;Discus intervertebralis T4-T5;Межпозвоночный диск T4-T5;;auto;false
+Intervertebral disc T5-T6;Discus intervertebralis T5-T6;Межпозвоночный диск T5-T6;;auto;false
+Intervertebral disc T6-T7;Discus intervertebralis T6-T7;Межпозвоночный диск T6-T7;;auto;false
+Intervertebral disc T7-T8;Discus intervertebralis T7-T8;Межпозвоночный диск T7-T8;;auto;false
+Intervertebral disc T8-T9;Discus intervertebralis T8-T9;Межпозвоночный диск T8-T9;;auto;false
+Intervertebral disc T9-T10;Discus intervertebralis T9-T10;Межпозвоночный диск T9-T10;;auto;false
 Intrarenal arteries of left kidney;Arteriae intrarenales renis sinistri;;;auto;false
 Intrarenal arteries of right kidney;Arteriae intrarenales renis dextri;;;auto;false
 Intrarenal veins of left kidney;Venae intrarenales renis sinistri;;5008;auto;false

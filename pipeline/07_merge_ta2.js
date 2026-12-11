@@ -276,6 +276,18 @@ function resolveLatin(concept) {
   return null;
 }
 
+// Safe compositional names: the term is a standard base plus a spine level.
+function composeRussian(concept) {
+  const disc = concept.match(/^Intervertebral disc\s+(.+)$/i);
+  if (disc) return `Межпозвоночный диск ${disc[1]}`;
+  const vert = concept.match(/^(C|T|L)(\d+)$/);
+  if (vert) {
+    const map = { C: 'Шейный позвонок', T: 'Грудной позвонок', L: 'Поясничный позвонок' };
+    return `${map[vert[1]]} ${vert[2]}`;
+  }
+  return '';
+}
+
 const rows = [];
 let latinLex = 0;
 let withTa2 = 0;
@@ -283,6 +295,7 @@ let ruSeed = 0;
 let ruWiki = 0;
 let ruDictHit = 0;
 let ruVgmuHit = 0;
+let composedRu = 0;
 let insertionComposed = 0;
 
 // "Abductor hallucis on medial process of calcaneal tuberosity" and
@@ -337,6 +350,11 @@ for (const [concept, info] of [...concepts.entries()].sort((a, b) => a[0].locale
         if (!ru && subRu) { ru = `Прикрепление: ${subRu.charAt(0).toLowerCase()}${subRu.slice(1)}`; insertionComposed++; }
       }
     }
+  }
+
+  if (!ru) {
+    const composed = composeRussian(concept);
+    if (composed) { ru = composed; composedRu++; }
   }
 
   if (ru) ru = ru.charAt(0).toUpperCase() + ru.slice(1);
