@@ -85,6 +85,21 @@ for (const sys of catalog.systems) {
 const total = catalog.instances.length;
 const pct = (n) => `${Math.round((n / total) * 100)}%`;
 
+// --- text that got double-encoded somewhere (UTF-8 read as cp1251)
+let broken = 0;
+for (const inst of catalog.instances) {
+  for (const field of ['ru', 'latin', 'concept']) {
+    const s = inst[field];
+    if (typeof s === 'string' && s.length > 4) {
+      const caps = (s.match(/[РС]/g) || []).length;
+      if (caps / s.length > 0.15 && /[РС][РСРѕР°РµРё]/.test(s)) {
+        broken++;
+        if (broken <= 3) fail(`похоже на двойную кодировку: ${inst.sid} ${field} "${s.slice(0, 40)}"`);
+      }
+    }
+  }
+}
+
 console.log('=== проверка данных ===');
 console.log(`систем: ${catalog.systems.length}, структур: ${total}, концептов: ${concepts.size}`);
 console.log(`моделей: ${(totalBytes / 1e6).toFixed(1)} МБ, треугольников: ${(catalog.totalTris / 1e6).toFixed(2)} млн`);
