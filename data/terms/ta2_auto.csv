@@ -45,7 +45,7 @@ concept;latin;ru;ta2;source;reviewed
 7th rib;Septima costa;VII ребро;;za-lexicon+seed;false
 8th rib;Octava costa;VIII ребро;;za-lexicon+seed;false
 9th rib;Nona costa;IX ребро;;za-lexicon+seed;false
-Abdominal aorta;Aorta abdominalis;Брюшная аорта;4205;ta2+wikidata;false
+Abdominal aorta;Aorta abdominalis;Брюшная аорта;4205;ta2+glossary;false
 Abdominal part of pectoralis major muscle;(Pars abdominalis musculi pectoralis majoris);;2304;ta2;false
 Abductor digiti minimi;;;;none;false
 Abductor digiti minimi of foot;Abductor digiti minimi pedis;Мышца, отводящая мизинец стопы;2679;ta2+wikidata;false
@@ -64,9 +64,9 @@ Acromial part of deltoid muscle;Pars acromialis musculi deltoidei;;2454;ta2;fals
 Acromioclavicular joint's capsule*;;;;none;false
 Acromioclavicular ligament;Ligamentum acromioclaviculare;;1745;ta2;false
 Adductor brevis;Adductor brevis;Короткая приводящая мышца;2629;ta2+wikidata;false
-Adductor longus;Adductor longus;Длинная приводящая мышца;2628;ta2+wikidata;false
-Adductor longus on medial surface of femur;Adductor longus;Прикрепление: длинная приводящая мышца;;za-lexicon;false
-Adductor longus-Pubic insertion;Adductor longus;Прикрепление: длинная приводящая мышца;;za-lexicon;false
+Adductor longus;Adductor longus;Длинная приводящая мышца бедра;2628;ta2+dictionary;false
+Adductor longus on medial surface of femur;Adductor longus;Прикрепление: длинная приводящая мышца бедра;;za-lexicon;false
+Adductor longus-Pubic insertion;Adductor longus;Прикрепление: длинная приводящая мышца бедра;;za-lexicon;false
 Adductor magnus;Adductor magnus;Большая приводящая мышца;2630;ta2+wikidata;false
 Adductor magnus on medial lip of linea aspera;Adductor magnus;Прикрепление: большая приводящая мышца;;za-lexicon;false
 Adductor magnus-Ischiatic insertion;Adductor magnus;Прикрепление: большая приводящая мышца;;za-lexicon;false
@@ -77,14 +77,14 @@ Adductor pollicis longus;Abductor longus pollicis;;2517;ta2;false
 Ampulla of lacrimal canaliculus;Ampulla canaliculi lacrimalis;;6856;ta2;false
 Amygdaloid body;Corpus amygdaloideum;Миндалевидное тело;5549;ta2+wikidata;false
 Anal region;Regio analis;;277;ta2;false
-Anconeus muscle;Musculus anconeus;Локтевая мышца;2510;ta2+wikidata;false
+Anconeus muscle;Musculus anconeus;Локтевая мышца;2510;ta2+glossary;false
 Anconeus muscle-Humeral insertion;Musculus anconeus;Прикрепление: локтевая мышца;;za-lexicon;false
 Anconeus muscle-Ulnar insertion;Musculus anconeus;Прикрепление: локтевая мышца;;za-lexicon;false
 Angle of mouth;Angulus oris;;225;ta2;false
-Annular ligament of radius;Ligamentum anulare radii;Кольцевая связка лучевой кости;1778;ta2+dictionary;false
+Annular ligament of radius;Ligamentum anulare radii;Кольцевая связка лучевой кости;1778;ta2+glossary;false
 Anterior belly of digastric muscle;Venter anterior musculi digastrici;;2161;ta2;false
 Anterior branch of renal artery;Ramus anterior arteriae renalis;;4272;ta2;false
-Anterior cerebral artery;Arteria cerebri anterior;Передняя мозговая артерия;;za-lexicon+dictionary;false
+Anterior cerebral artery;Arteria cerebri anterior;Передняя мозговая артерия;;za-lexicon+glossary;false
 Anterior circumflex humeral artery;Arteria circumflexa anterior humeri;;4630;ta2;false
 Anterior circumflex humeral vein;Vena circumflexa anterior humeri;;4976;ta2;false
 Anterior commissure;Commissura anterior;Передняя комиссура;5613;ta2+wikidata;false
@@ -108,12 +108,12 @@ Anterior region of wrist;Regio anterior carpi;;299;ta2;false
 Anterior semilunar leaflet of pulmonary valve;Valvula semilunaris anterior valvae trunci pulmonalis;;4012;ta2;false
 Anterior spinal artery;Arteria spinalis anterior;;4525;ta2;false
 Anterior sternoclavicular ligament;Ligamentum sternoclaviculare anterius;;1754;ta2;false
-Anterior tibial artery;Arteria tibialis anterior;Передняя большеберцовая артерия;4708;ta2+dictionary;false
+Anterior tibial artery;Arteria tibialis anterior;Передняя большеберцовая артерия;4708;ta2+glossary;false
 Anterior tibial veins;Venae tibiales anteriores;;5075;ta2;false
 Anterolateral central arteries;Arteriae centrales anterclaterales;;;za-lexicon;false
 Antihelix;Antihelix;Противозавиток;108;ta2+wikidata;false
-Antitragus;Antitragus;Противокозелок;110;ta2+dictionary;false
-Aortic arch;Arcus aortae;Дуга аорты;4177;ta2+dictionary;false
+Antitragus;Antitragus;Противокозелок;110;ta2+glossary;false
+Aortic arch;Arcus aortae;Дуга аорты;4177;ta2+glossary;false
 Apex of auricle;Apex auriculae;;195;ta2;false
 Apex of nose;Apex nasi;Кончик носа;219;ta2+wikidata;false
 Apical segmental bronchus of right lung (BI);Bronchus segmentalis apicalis pulmonis dextri (BI);;;za-lexicon;false
@@ -143,20 +143,20 @@ Ascending part of trapezius muscle-Clavicular insertion;Pars ascendens musculi t
 Ascending part of trapezius muscle-Spinal insertion;Pars ascendens musculi trapezii;;;za-lexicon;false
 Auricular region;Regio auricularis;;186;ta2;false
 Auricular tubercle;Tuberculum auriculae;;194;ta2;false
-Axillary artery;Arteria axillaris;Подмышечная артерия;4616;ta2+dictionary;false
-Axillary vein;Vena axillaris;Подмышечная вена;4963;ta2+dictionary;false
+Axillary artery;Arteria axillaris;Подмышечная артерия;4616;ta2+glossary;false
+Axillary vein;Vena axillaris;Подмышечная вена;4963;ta2+glossary;false
 Azygos vein;Vena azyga;Непарная вена;4747;ta2+wikidata;false
-Basilar artery;Arteria basilaris;Базилярная артерия;4548;ta2+dictionary;false
-Basilic vein;Vena basilica;Медиальная подкожная вена руки;4979;ta2+dictionary;false
+Basilar artery;Arteria basilaris;Базилярная артерия;4548;ta2+glossary;false
+Basilic vein;Vena basilica;Медиальная подкожная вена руки;4979;ta2+glossary;false
 Biceps brachii muscle-Radial insertion;Musculus biceps brachii;Прикрепление: двуглавая мышца плеча;;za-lexicon;false
 Bladder;;;;none;false
 Body of sternum;Corpus sterni;Тело грудины;1134;ta2+seed;false
-Brachial artery;Arteria brachialis;Плечевая артерия;4632;ta2+dictionary;false
+Brachial artery;Arteria brachialis;Плечевая артерия;4632;ta2+glossary;false
 Brachial vein;Venae brachiales;Плечевые вены;4982;ta2+wikidata;false
 Brachialis anterior muscle-Humeral insertion;;;;none;false
 Brachialis muscle;Musculus brachialis;Плечевая мышца;2469;ta2+wikidata;false
 Brachialis muscle-Ulnar insertion;Musculus brachialis;Прикрепление: плечевая мышца;;za-lexicon;false
-Brachiocephalic trunk;Truncus brachiocephalicus;Плечеголовной ствол;4179;ta2+dictionary;false
+Brachiocephalic trunk;Truncus brachiocephalicus;Плечеголовной ствол;4179;ta2+glossary;false
 brachiocephalic vein;Vena brachiocephalica;;4772;ta2;false
 Brachioradialis muscle;Musculus brachioradialis;Плечелучевая мышца;2496;ta2+wikidata;false
 Bracioradialis muscle-Humeral insertion;Musculus brachioradialis;Прикрепление: плечелучевая мышца;;za-lexicon;false
@@ -177,20 +177,20 @@ Calcaneus;Calcaneus;Пяточная кость;1468;ta2+seed;false
 Callosomarginal artery;Arteria callosomarginalis;;4505;ta2;false
 Capitate bone;Os capitatum;Головчатая кость;1258;ta2+seed;false
 Capitohamate interosseus ligament;Ligamentum capitohamatum interosseum;;1821;ta2;false
-Carotid triangle;Trigonum caroticum;Сонный треугольник;235;ta2+dictionary;false
+Carotid triangle;Trigonum caroticum;Сонный треугольник;235;ta2+glossary;false
 Caudate nucleus;Nucleus caudatus;Хвостатое ядро;5561;ta2+wikidata;false
-Cavernous sinus;Sinus cavernosus;Пещеристый синус;4860;ta2+dictionary;false
+Cavernous sinus;Sinus cavernosus;Пещеристый синус;4860;ta2+glossary;false
 Cavity of concha;Cavitas conchae;;191;ta2;false
 Central canal;Canalis centralis;;6127;ta2;false
 Central retinal artery;Arteria centralis retinae;Центральная артерия сетчатки;4470;ta2+wikidata;false
-Cephalic vein;Vena cephalica;Латеральная подкожная вена руки;4964;ta2+dictionary;false
+Cephalic vein;Vena cephalica;Латеральная подкожная вена руки;4964;ta2+glossary;false
 Cerebellum;Cerebellum;Мозжечок;5788;ta2+wikidata;false
 Choroid plexus;Plexus chorioideus;Сосудистое сплетение;5409;ta2+wikidata;false
 Ciliary ganglion;Ganglion ciliare;Ресничный узел;6663;ta2+wikidata;false
 Cingulate gyrus;Gyrus cinguli;Поясная извилина;5513;ta2+vgmu;false
 Circumflex artery of heart;Arteria circumflexa cordis;;4148;ta2;false
 Circumflex fibular branch of posterior tibial artery;Ramus circumflexus fibularis arteriae tibialis posterioris;;4722;ta2;false
-Circumflex scapular artery;Arteria circumflexa scapulae;Артерия, огибающая лопатку;4629;ta2+dictionary;false
+Circumflex scapular artery;Arteria circumflexa scapulae;Артерия, огибающая лопатку;4629;ta2+glossary;false
 Circumflex scapular vein;Vena circumflexa scapulae;;4973;ta2;false
 Clavicle;Clavicula;Ключица;1168;ta2+seed;false
 Clavicular head of pectoralis major muscle;Pars clavicularis musculi pectoralis majoris;;2302;ta2;false
@@ -205,16 +205,16 @@ Collateral metacarpophalangeal ligaments;Ligamenta metacarpophalangea collateral
 common carotid artery;Carotis communis;Общая сонная артерия;4366;ta2+wikidata;false
 Common extensor tendon;Tendo extensorius communis;;2498;ta2;false
 Common flexor tendon;Tendo flexorius communis;;2489;ta2;false
-Common iliac artery;Arteria iliaca communis;Общая подвздошная артерия;4301;ta2+dictionary;false
-Common iliac vein;Vena iliaca communis;Общая подвздошная вена;5021;ta2+dictionary;false
-Common palmar digital arteries;Arteriae digitales palmares communes;Общие ладонные пальцевые артерии;4672;ta2+dictionary;false
+Common iliac artery;Arteria iliaca communis;Общая подвзодшная артерия;4301;ta2+glossary;false
+Common iliac vein;Vena iliaca communis;Общая подвздошная вена;5021;ta2+glossary;false
+Common palmar digital arteries;Arteriae digitales palmares communes;Общие ладонные пальцевые артерии;4672;ta2+glossary;false
 Common plantar digital arteries;Arteriae digitales plantares communes;;4741;ta2;false
 Common tendinous ring;Anulus tendineus communis;;2047;ta2;false
 Concha of auricle;Concha auriculae;;189;ta2;false
 Conoid ligament;Ligamentum conoideum;;1749;ta2;false
-Coraco-acromial ligament;Ligamentum coracoacromiale;;1740;ta2;false
-Coracobrachialis muscle;Musculus coracobrachialis;Клювовидно-плечевая мышца;2468;ta2+wikidata;false
-Coracohumeral ligament;Ligamentum coracohumerale;;1770;ta2;false
+Coraco-acromial ligament;Ligamentum coracoacromiale;Клювовидно-акромиальная связка;1740;ta2+glossary;false
+Coracobrachialis muscle;Musculus coracobrachialis;Клювовидно-плечевая мышца;2468;ta2+glossary;false
+Coracohumeral ligament;Ligamentum coracohumerale;Клювовидно-плечевая связка;1770;ta2+glossary;false
 Coracoradialis muscle-Humeral insertion;;;;none;false
 Cornea;Cornea;Роговица;6744;ta2+dictionary;false
 coronary artery;;;;none;false
@@ -230,7 +230,7 @@ Cubital fossa;Fossa cubitalis;Локтевая впадина;291;ta2+wikidata;f
 Cuboid bone;Os cuboideum;Кубовидная кость;1489;ta2+seed;false
 Cymba conchae;Cymba conchae;;190;ta2;false
 Deep artery of penis;Arteria profunda penis;Глубокая артерия полового члена;4350;ta2+wikidata;false
-Deep brachial artery;Arteria profunda brachii;Глубокая артерия плеча;4634;ta2+dictionary;false
+Deep brachial artery;Arteria profunda brachii;Глубокая артерия плеча;4634;ta2+glossary;false
 Deep branch of transverse cervical artery;(Ramus profundus arteriae transversae colli);;4605;ta2;false
 Deep cervical artery;Arteria cervicalis profunda;;4608;ta2;false
 Deep dorsal vein of penis;Vena dorsalis profunda penis;Поверхностные дорсальные вены полового члена;5044;ta2+wikidata;false
@@ -241,7 +241,7 @@ Deep head of flexor pollicis brevis on 1st metacarpal bone;Caput profundum flexo
 Deep head of flexor pollicis brevis on tubercle of trapeziu;Caput profundum flexoris brevis pollicis;;;za-lexicon;false
 Deep head of flexor pollicis brevis on tubercle of trapezium;Caput profundum flexoris brevis pollicis;;;za-lexicon;false
 Deep head of prontaor teres muscle;Caput profundum pronatoris teretis;;2480;ta2;false
-Deep palmar arch;Arcus palmaris profundus;Глубокая ладонная дуга;4652;ta2+dictionary;false
+Deep palmar arch;Arcus palmaris profundus;Глубокая ладонная дуга;4652;ta2+glossary;false
 Deep part of masseter;Pars profunda masseteris;;2107;ta2;false
 Deep plantar artery;Arteria plantaris profunda;;4720;ta2;false
 Deep transverse metacarpal ligament;Ligamentum metacarpeum transversum profundum;;1838;ta2;false
@@ -296,7 +296,7 @@ Dorsal surfaces of digits of foot;Facies dorsales digitorum;;;za-lexicon;false
 Dorsal ulnocarpal ligament;Ligamentum ulnocarpeum dorsale;;1794;ta2;false
 Dorsal venous arch of foot;Arcus venosus dorsalis pedis;;5088;ta2;false
 Dorsal venous network of hand;Rete venosum dorsale manus;Тыльная венозная сеть кисти;4967;ta2+wikidata;false
-Dorsalis pedis artery;Arteria dorsalis pedis;Тыльная артерия стопы;4714;ta2+dictionary;false
+Dorsalis pedis artery;Arteria dorsalis pedis;Тыльная артерия стопы;4714;ta2+glossary;false
 Dorsum of foot;Dorsum pedis;;336;ta2;false
 Dorsum of hand;Dorsum manus;;304;ta2;false
 Dorsum of nose;Dorsum nasi;;218;ta2;false
@@ -306,18 +306,18 @@ Eminencia conchae;Eminentia conchae;;199;ta2;false
 Eminencia fossae triangularis;Eminentia fossae triangularis;;201;ta2;false
 Eminencia scaphae;Eminentia scaphae;;200;ta2;false
 Epicranial aponeurosis;Galea aponeurotica;;2059;ta2;false
-Epididymis;Epididymis;Придаток яичка;3603;ta2+dictionary;false
+Epididymis;Epididymis;Придаток яичка;3603;ta2+glossary;false
 Epigastric region;Regio epigastrica;;257;ta2;false
-Epiglottis;Epiglottis;Надгортанник;3190;ta2+dictionary;false
+Epiglottis;Epiglottis;Надгортанник;3190;ta2+glossary;false
 Epiphysis;Epiphysis;Костный эпифиз;393;ta2+wikidata;false
-Erector spinae muscles-Iliac insertions;Erector spinae;Прикрепление: мышца, выпрямляющая позвоночник;;za-lexicon;false
+Erector spinae muscles-Iliac insertions;Erector spinae;Прикрепление: мышца выпрямляющая позвоночник;;za-lexicon;false
 Ethmoid bone;Os ethmoideum;Решётчатая кость;721;ta2+seed;false
 Extensor carpi radialis brevis;Extensor radialis brevis carpi;Короткий лучевой разгибатель запястья;2499;ta2+wikidata;false
 Extensor carpi radialis longus;Extensor radialis longus carpi;Длинный лучевой разгибатель запястья;2497;ta2+wikidata;false
 Extensor carpi radialis longus muscle-Humeral insertion;Extensor radialis longus carpi;Прикрепление: длинный лучевой разгибатель запястья;;za-lexicon;false
 Extensor carpi ulnaris-Ulnar insertion;Extensor ulnaris carpi;Прикрепление: локтевой разгибатель запястья;;za-lexicon;false
 Extensor digiti minimi;Extensor digiti minimi;Разгибатель мизинца;2506;ta2+wikidata;false
-Extensor digitorum;Extensor digitorum;Разгибатель пальцев;2500;ta2+wikidata;false
+Extensor digitorum;Extensor digitorum;Короткий разгибатель пальцев (стопы);2500;ta2+dictionary;false
 Extensor digitorum brevis;Extensor brevis digitorum;Короткий разгибатель пальцев;2671;ta2+wikidata;false
 Extensor digitorum longus;Extensor longus digitorum;Длинный разгибатель пальцев;2645;ta2+wikidata;false
 Extensor digitorum longus & brevis on 2d distal phalanx;;;;none;false
@@ -329,8 +329,8 @@ Extensor digitorum longus & brevis on 4th middle phalanx;;;;none;false
 Extensor digitorum longus on fibula and interosseus membran;Extensor longus digitorum;Прикрепление: длинный разгибатель пальцев;;za-lexicon;false
 Extensor digitorum longus on fibula and interosseus membrane;Extensor longus digitorum;Прикрепление: длинный разгибатель пальцев;;za-lexicon;false
 Extensor digitorum longus on lat. surf of lat.condyle;Extensor longus digitorum;Прикрепление: длинный разгибатель пальцев;;za-lexicon;false
-Extensor digitorum on 5th distal phalanx;Extensor digitorum;Прикрепление: разгибатель пальцев;;za-lexicon;false
-Extensor digitorum on 5th middle phalanx;Extensor digitorum;Прикрепление: разгибатель пальцев;;za-lexicon;false
+Extensor digitorum on 5th distal phalanx;Extensor digitorum;Прикрепление: короткий разгибатель пальцев (стопы);;za-lexicon;false
+Extensor digitorum on 5th middle phalanx;Extensor digitorum;Прикрепление: короткий разгибатель пальцев (стопы);;za-lexicon;false
 Extensor digitorum-distal phalanx-2d finger;;;;none;false
 Extensor digitorum-middle phalanx-2d finger;;;;none;false
 Extensor digitorum-middle phalanx-3d finger;;;;none;false
@@ -352,18 +352,18 @@ Extensor pollicis longus;Extensor longus pollicis;Длинный разгиба�
 Extensor pollicis longus-Ulnar insertion;Extensor longus pollicis;Прикрепление: длинный разгибатель большого пальца кисти;;za-lexicon;false
 Extensor radialis brevis-Insertion;;;;none;false
 Extensor radialis longus-Insertion;;;;none;false
-External abdominal oblique;Musculus obliquus externus abdominis;Наружная косая мышца живота;2364;ta2+wikidata;false
+External abdominal oblique;Musculus obliquus externus abdominis;Наружная косая мышца живота;2364;ta2+dictionary;false
 External abdominal oblique muscle-Iliac insertion;Musculus obliquus externus abdominis;Прикрепление: наружная косая мышца живота;;za-lexicon;false
 External anal sphincter;Sphincter externus ani;Внешний сфинктер ануса;3020;ta2+wikidata;false
-External iliac artery;Arteria iliaca externa;Наружная подвздошная артерия;4357;ta2+dictionary;false
-External iliac vein;Vena iliaca externa;Наружная подвздошная вена;5050;ta2+dictionary;false
+External iliac artery;Arteria iliaca externa;Наружная подвздошная артерия;4357;ta2+glossary;false
+External iliac vein;Vena iliaca externa;Наружная подвздошная вена;5050;ta2+glossary;false
 External intercostal muscles;Musculi intercostales externi;Наружные межрёберные мышцы;2311;ta2+wikidata;false
 Eyebrow;Supercilium;Бровь;181;ta2+wikidata;false
 Eyebrow(hair);;;;none;false
-Fascia lata;Fascia lata;;2689;ta2;false
-Femoral artery;Arteria femoralis;Бедренная артерия;4674;ta2+dictionary;false
+Fascia lata;Fascia lata;Широкая фасция бедра;2689;ta2+glossary;false
+Femoral artery;Arteria femoralis;Бедренная артерия;4674;ta2+glossary;false
 Femoral triangle;Trigonum femorale;;2701;ta2;false
-Femoral vein;Vena femoralis;Бедренная вена;5055;ta2+dictionary;false
+Femoral vein;Vena femoralis;Бедренная вена;5055;ta2+glossary;false
 Femur;Os femoris;Бедренная кость;1360;ta2+seed;false
 Fibrous loop for intermediate digastric tendon*;;;;none;false
 Fibula;Fibula;Малоберцовая кость;1427;ta2+seed;false
@@ -391,14 +391,14 @@ Flexor digitorum brevis on 3d medial phalanx;Flexor brevis digitorum;Прикр�
 Flexor digitorum brevis on 5th medial phalanx;Flexor brevis digitorum;Прикрепление: короткий сгибатель пальцев;;za-lexicon;false
 Flexor digitorum brevis on medial process of calcaneal tube;Flexor brevis digitorum;Прикрепление: короткий сгибатель пальцев;;za-lexicon;false
 Flexor digitorum brevis on medial process of calcaneal tubero;Flexor brevis digitorum;Прикрепление: короткий сгибатель пальцев;;za-lexicon;false
-Flexor digitorum longus;Musculus flexor digitorum longus;Длинный сгибатель пальцев;;za-lexicon+wikidata;false
-Flexor digitorum longus on 1st distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев;;za-lexicon;false
-Flexor digitorum longus on 2d distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев;;za-lexicon;false
-Flexor digitorum longus on 3d distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев;;za-lexicon;false
-Flexor digitorum longus on 4th distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев;;za-lexicon;false
-Flexor digitorum longus on 5th distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев;;za-lexicon;false
-Flexor digitorum longus on medial third of post. tibial sur;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев;;za-lexicon;false
-Flexor digitorum longus on medial third of post. tibial surf;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев;;za-lexicon;false
+Flexor digitorum longus;Musculus flexor digitorum longus;Длинный сгибатель пальцев (стопы);;za-lexicon+glossary;false
+Flexor digitorum longus on 1st distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев (стопы);;za-lexicon;false
+Flexor digitorum longus on 2d distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев (стопы);;za-lexicon;false
+Flexor digitorum longus on 3d distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев (стопы);;za-lexicon;false
+Flexor digitorum longus on 4th distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев (стопы);;za-lexicon;false
+Flexor digitorum longus on 5th distal phalanx;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев (стопы);;za-lexicon;false
+Flexor digitorum longus on medial third of post. tibial sur;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев (стопы);;za-lexicon;false
+Flexor digitorum longus on medial third of post. tibial surf;Musculus flexor digitorum longus;Прикрепление: длинный сгибатель пальцев (стопы);;za-lexicon;false
 Flexor digitorum profundus;Flexor profundus digitorum;Глубокий сгибатель пальцев;2491;ta2+wikidata;false
 Flexor digitorum profundus on distal phalanx of 1st finger;Flexor profundus digitorum;Прикрепление: глубокий сгибатель пальцев;;za-lexicon;false
 Flexor digitorum profundus on distal phalanx of 1st finger.;Flexor profundus digitorum;Прикрепление: глубокий сгибатель пальцев;;za-lexicon;false
@@ -432,32 +432,32 @@ Frontal region;Regio frontalis;;180;ta2;false
 Frontalis;Musculus frontalis;Лобная мышца;2056;ta2+wikidata;false
 Gallbladder;Vesica biliaris;Жёлчный пузырь;3081;ta2+wikidata;false
 gastro-omental vein;;;;none;false
-Gastroduodenal artery;Arteria gastroduodenalis;;4215;ta2;false
+Gastroduodenal artery;Arteria gastroduodenalis;Желудочно-двенадцатиперстная артерия;4215;ta2+glossary;false
 Genicular veins;Venae geniculares;;5074;ta2;false
 Geniohyoid muscle;Musculus geniohyoideus;Подбородочно-подъязычная мышца;2166;ta2+wikidata;false
 Gingiva (inferior);;;;none;false
 Gingiva (superior);;;;none;false
 Gingiva of lower jaw;;;;none;false
 Gingiva of upper jaw;;;;none;false
-Glans penis;Glans penis;Головка полового члена;3668;ta2+dictionary;false
-Glans penis';Glans penis;Головка полового члена;3668;ta2+dictionary;false
+Glans penis;Glans penis;Головка полового члена;3668;ta2+glossary;false
+Glans penis';Glans penis;Головка полового члена;3668;ta2+glossary;false
 Glenoid labrum;Labrum glenoideum;;1765;ta2;false
 Globus pallidus;Globus pallidus;Бледный шар;5569;ta2+wikidata;false
 Gluteal fold;Sulcus gluteus;;315;ta2;false
 Gluteal region;Regio glutea;;313;ta2;false
 Gluteus maximus ending on gluteal surface;;;;none;false
-Gluteus maximus muscle;Musculus gluteus maximus;Большая ягодичная мышца;2598;ta2+wikidata;false
+Gluteus maximus muscle;Musculus gluteus maximus;Большая ягодичная мышца;2598;ta2+glossary;false
 Gluteus maximus muscle-Iliac insertion;Musculus gluteus maximus;Прикрепление: большая ягодичная мышца;;za-lexicon;false
-Gluteus medius muscle;Musculus gluteus medius;Средняя ягодичная мышца;2599;ta2+wikidata;false
+Gluteus medius muscle;Musculus gluteus medius;Средняя ягодичная мышца;2599;ta2+glossary;false
 Gluteus medius muscle-Iliac insertion;Musculus gluteus medius;Прикрепление: средняя ягодичная мышца;;za-lexicon;false
 Gluteus medius on greater trochanter;Musculus gluteus medius;Прикрепление: средняя ягодичная мышца;;za-lexicon;false
-Gluteus minimus muscle;Musculus gluteus minimus;Малая ягодичная мышца;2600;ta2+wikidata;false
+Gluteus minimus muscle;Musculus gluteus minimus;Малая ягодичная мышца;2600;ta2+glossary;false
 Gluteus minimus muscle-Iliac insertion;Musculus gluteus minimus;Прикрепление: малая ягодичная мышца;;za-lexicon;false
-Gracilis muscle;Musculus gracilis;Тонкая мышца;2635;ta2+wikidata;false
+Gracilis muscle;Musculus gracilis;Тонкая мышца;2635;ta2+glossary;false
 Gracilis muscle-Pubic insertion;Musculus gracilis;Прикрепление: тонкая мышца;;za-lexicon;false
 Gracilis on 'patte d'oie';Musculus gracilis;Прикрепление: тонкая мышца;;za-lexicon;false
 Great cardiac vein;Vena magna cordis;;4159;ta2;false
-Great saphenous vein;Vena saphena magna;Большая подкожная вена ноги;5058;ta2+dictionary;false
+Great saphenous vein;Vena saphena magna;Большая подкожная вена ноги;5058;ta2+glossary;false
 Greater subclavian fossa;;;;none;false
 grp1;;;;none;false
 grp1.1726;;;;none;false
@@ -469,7 +469,7 @@ Hallucial eminence;Eminentia hallucis;;346;ta2;false
 Hamate bone;Os hamatum;Крючковидная кость;1259;ta2+seed;false
 Heart;Cor;;3932;ta2;false
 Heel region;Regio calcanea;;335;ta2;false
-Helix;Helix;Завиток;106;ta2+wikidata;false
+Helix;Helix;Завиток ушной раковины;106;ta2+glossary;false
 Hemi-azygos vein;Vena hemiazyga;Полунепарная вена;4764;ta2+wikidata;false
 Hip bone;Coxa;Тазовая кость;158;ta2+seed;false
 Hip region;Regio coxalis;;316;ta2;false
@@ -486,7 +486,7 @@ Hypophysis;Hypophysis;;3853;ta2;false
 Hypothalamus;Hypothalamus;Гипоталамус;5714;ta2+wikidata;false
 Hypothenar eminence;Eminentia hypothenaris;;307;ta2;false
 Ileal branch of ileocolic artery;Ramus ilealis arteriae ileocolicae;;4262;ta2;false
-Ileocolic artery;Arteria ileocolica;;4258;ta2;false
+Ileocolic artery;Arteria ileocolica;Подвздошно-ободочная артерия;4258;ta2+glossary;false
 Iliacus muscle;Musculus iliacus;Подвздошная мышца;2594;ta2+wikidata;false
 Iliococcygeus muscle;Musculus iliococcygeus;;2404;ta2;false
 Iliocostalis colli muscle;Musculus iliocostalis colli;;2261;ta2;false
@@ -496,7 +496,7 @@ Iliolumbar ligament;Ligamentum iliolumbale;;1853;ta2;false
 Iliolumbar vein;Vena iliolumbalis;;5023;ta2;false
 Iliopsoas ending on the lesser trochanter;;;;none;false
 Inferior colliculus;Colliculus inferior;Нижний холмик;5916;ta2+vgmu;false
-Inferior epigastric artery;Arteria epigastrica inferior;Нижняя надчревная артерия;4358;ta2+dictionary;false
+Inferior epigastric artery;Arteria epigastrica inferior;Нижняя надчревная артерия;4358;ta2+glossary;false
 Inferior epigastric vein;Vena epigastrica inferior;;5051;ta2;false
 Inferior frontal gyrus;Gyrus frontalis inferior;Нижняя лобная извилина;5447;ta2+vgmu;false
 Inferior gemellus muscle;Musculus gemellus inferior;Нижняя близнецовая мышца;2607;ta2+wikidata;false
@@ -509,56 +509,56 @@ inferior lobar bronchus;;;;none;false
 Inferior lobe of left lung;Lobus inferior pulmonis sinistri;;3308;ta2;false
 Inferior lobe of right lung;Lobus inferior pulmonis dextri;;3293;ta2;false
 Inferior medial genicular artery;Arteria inferior medialis genus;;4705;ta2;false
-Inferior mesenteric artery;Arteria mesenterica inferior;Нижняя брыжеечная артерия;4291;ta2+dictionary;false
+Inferior mesenteric artery;Arteria mesenterica inferior;Нижняя брыжеечная артерия;4291;ta2+glossary;false
 Inferior nasal concha bone;Concha nasalis inferior;Нижняя носовая раковина;740;ta2+seed;false
 Inferior oblique muscle;Musculus obliquus inferior bulbi oculi;;2051;ta2;false
 Inferior papillary muscle of left ventricle;Musculus papillaris inferior ventriculi sinistri;;4068;ta2;false
 Inferior papillary muscle of right ventricle;Musculus papillaris inferior ventriculi dextri;;4045;ta2;false
 Inferior parietal lobule;Lobulus parietalis inferior;Нижняя теменная долька;5471;ta2+vgmu;false
-Inferior phrenic artery;Arteria phrenica inferior;Нижняя диафрагмальная артерия;4206;ta2+dictionary;false
+Inferior phrenic artery;Arteria phrenica inferior;Нижняя диафрагмальная артерия;4206;ta2+glossary;false
 Inferior pubic ligament;Ligamentum pubicum inferius;;1858;ta2;false
 Inferior rectus muscle;Musculus rectus inferior;;2043;ta2;false
-Inferior suprarenal artery;Arteria suprarenalis inferior;Нижняя надпочечниковая артерия;4271;ta2+dictionary;false
+Inferior suprarenal artery;Arteria suprarenalis inferior;Нижняя надпочечниковая артерия;4271;ta2+glossary;false
 Inferior tarsus;Tarsus inferior;;6829;ta2;false
 Inferior temporal gyrus;Gyrus temporalis inferior;Нижняя височная извилина;5497;ta2+vgmu;false
 Inferior thyroid artery;Arteria thyreoidea inferior arteria thyroidea inferior;Нижняя щитовидная артерия;;za-lexicon+wikidata;false
 Inferior transverse scapular ligament;Ligamentum transversum inferius scapulae;;1742;ta2;false
-Inferior ulnar collateral artery;Arteria collateralis ulnaris inferior;Нижняя локтевая коллатеральная артерия;4640;ta2+dictionary;false
-Inferior vena cava;Vena cava inferior;Нижняя полая вена;4991;ta2+dictionary;false
-Inferior vena cava';Vena cava inferior;Нижняя полая вена;4991;ta2+dictionary;false
+Inferior ulnar collateral artery;Arteria collateralis ulnaris inferior;Нижняя локтевая коллатеральная артерия;4640;ta2+glossary;false
+Inferior vena cava;Vena cava inferior;Нижняя полая вена;4991;ta2+glossary;false
+Inferior vena cava';Vena cava inferior;Нижняя полая вена;4991;ta2+glossary;false
 Infraclavicular fossa;Fossa infraclavicularis;;248;ta2;false
 Inframammary region;Regio inframammaria;;253;ta2;false
 Infraorbital region;Regio infraorbitalis;;212;ta2;false
 Infrascapular region;Regio infrascapularis;;268;ta2;false
-Infraspinatus muscle;Musculus infraspinatus;Подостная мышца;2458;ta2+wikidata;false
+Infraspinatus muscle;Musculus infraspinatus;Подостная мышца;2458;ta2+glossary;false
 Infraspinatus muscle-Humeral insertion;Musculus infraspinatus;Прикрепление: подостная мышца;;za-lexicon;false
 Infraspinatus muscle-Scapular insertion;Musculus infraspinatus;Прикрепление: подостная мышца;;za-lexicon;false
-Inguinal ligament;Ligamentum inguinale;Паховая связка;2365;ta2+dictionary;false
+Inguinal ligament;Ligamentum inguinale;Паховая связка;2365;ta2+glossary;false
 Inguinal region;Regio inguinalis;;262;ta2;false
 Innermost intercostal muscles;Musculi intercostales intimi;;2313;ta2;false
 Insula;Insula;Центральная доля;5502;ta2+wikidata;false
 Insular branches of middle cerebral artery;Rami insulares arteriae mediae cerebri;;4512;ta2;false
 Intercapitular veins of foot;Venae intercapitulares pedis;;5091;ta2;false
-Interclavicular ligament;Ligamentum interclaviculare;Межключичная связка;1757;ta2+dictionary;false
+Interclavicular ligament;Ligamentum interclaviculare;Межключичная связка;1757;ta2+glossary;false
 Intercostal arteries;;;;none;false
 Intercostal veins;;;;none;false
 Intermediate cuneiform bone;Os cuneiforme intermedium;Промежуточная клиновидная кость;1487;ta2+seed;false
-Internal abdominal oblique;Musculus obliquus internus abdominis;Инутренняя косая мышца живота;2373;ta2+wikidata;false
-Internal abdominal oblique muscle-Iliac insertion;Musculus obliquus internus abdominis;Прикрепление: инутренняя косая мышца живота;;za-lexicon;false
+Internal abdominal oblique;Musculus obliquus internus abdominis;Внутренняя косая мышца живота;2373;ta2+dictionary;false
+Internal abdominal oblique muscle-Iliac insertion;Musculus obliquus internus abdominis;Прикрепление: внутренняя косая мышца живота;;za-lexicon;false
 Internal capsule;Capsula interna;Внутренняя капсула (конечный мозг);5576;ta2+vgmu;false
 Internal carotid artery;Carotis interna;Внутренняя сонная артерия;4463;ta2+wikidata;false
-Internal iliac artery;Arteria iliaca interna;Внутренняя подвздошная артерия;4302;ta2+wikidata;false
-Internal iliac vein;Vena iliaca interna;Внутренняя подвздошная вена;5024;ta2+dictionary;false
+Internal iliac artery;Arteria iliaca interna;Внутренняя подвздошная артерия;4302;ta2+glossary;false
+Internal iliac vein;Vena iliaca interna;Внутренняя подвздошная вена;5024;ta2+glossary;false
 Internal intercosatlis muscles;;;;none;false
-internal jugular vein;Vena jugularis interna;Внутренняя яремная вена;4800;ta2+dictionary;false
+internal jugular vein;Vena jugularis interna;Внутренняя яремная вена;4800;ta2+glossary;false
 Internal pudendal artery;Arteria pudendalis interna;Внутренняя половая артерия;4341;ta2+wikidata;false
 Internal pudendal vein;Vena pudendalis interna;;5032;ta2;false
-Internal thoracic artery;Arteria thoracica interna;Внутренняя грудная артерия;4576;ta2+dictionary;false
+Internal thoracic artery;Arteria thoracica interna;Внутренняя грудная артерия;4576;ta2+glossary;false
 Internal thoracic veins;Venae thoracicae internae;;4786;ta2;false
-Interosseus membrane of forearm;Membrana interossea antebrachii;Межкостная перепонка предплечья;1761;ta2+dictionary;false
-Interosseus membrane of leg;Membrana interossea cruris;Межкостная перепонка голени;1867;ta2+dictionary;false
+Interosseus membrane of forearm;Membrana interossea antebrachii;Межкостная перепонка предплечья;1761;ta2+glossary;false
+Interosseus membrane of leg;Membrana interossea cruris;Межкостная перепонка голени;1867;ta2+glossary;false
 Interosseus metacarpal ligaments;Ligamenta metacarpea interossea;;1834;ta2;false
-Interpeduncular fossa;Fossa interpeduncularis;;5875;ta2;false
+Interpeduncular fossa;Fossa interpeduncularis;Межножковая ямка (средний мозг);5875;ta2+glossary;false
 Interpubic disc;Discus interpubicus;;1856;ta2;false
 Interscapular region*;Interscapulare regionis;;;za-lexicon;false
 Interspinales colli muscles;Musculi interspinales colli;;2293;ta2;false
@@ -603,7 +603,7 @@ Labial commissure;Commissura labiorum oris;;224;ta2;false
 Lacrimal artery;Arteria lacrimalis;;4476;ta2;false
 Lacrimal bone;Os lacrimale;Слёзная кость;744;ta2+seed;false
 Lacrimal canaliculus;Canaliculus lacrimalis;;6855;ta2;false
-Lacrimal gland;Glandula lacrimalis;Слезная железа;6846;ta2+dictionary;false
+Lacrimal gland;Glandula lacrimalis;Слезная железа;6846;ta2+glossary;false
 Lacrimal sac;Saccus lacrimalis;Слёзный мешок;6857;ta2+wikidata;false
 Lateral bicipital groove;Sulcus bicipitalis lateralis;;286;ta2;false
 Lateral border of foot;Margo lateralis pedis;;343;ta2;false
@@ -625,9 +625,9 @@ Lateral head of gastrocnemius on lat. supracondylar tubercl;Caput laterale muscu
 Lateral head of gastrocnemius on lat. supracondylar tubercle;Caput laterale musculi gastrocnemii;;;za-lexicon;false
 Lateral head of triceps brachii muscle;Caput laterale musculi tricipitis brachii;;2473;ta2;false
 Lateral head of triceps brachii-Humeral insertion;Caput laterale musculi tricipitis brachii;;;za-lexicon;false
-Lateral malleola*;Malleolus lateralis;;1442;ta2;false
+Lateral malleola*;Malleolus lateralis;Латеральная лодыжка малоберцовой кости;1442;ta2+glossary;false
 Lateral occipital artery;Arteria occipitalis lateralis;;4572;ta2;false
-Lateral plantar artery;Arteria plantaris lateralis;Латеральная подошвенная артерия;4737;ta2+dictionary;false
+Lateral plantar artery;Arteria plantaris lateralis;Латеральная подошвенная артерия;4737;ta2+glossary;false
 Lateral plantar vein;Venae plantares latérales;;5081;ta2;false
 Lateral pontine branches of basilar artery;Rami laterales pontis arteriae basilaris;;4561;ta2;false
 Lateral rectus muscle;Musculus rectus lateralis bulbi oculi;;2045;ta2;false
@@ -636,32 +636,32 @@ Lateral region of thorax;Regio lateralis thoracis;;254;ta2;false
 Lateral retromalleolar region;Regio retromalleolaris lateralis regio;;;za-lexicon;false
 Lateral sacral veins;Venae sacrales latérales;;5028;ta2;false
 Lateral tarsal artery;Arteria tarsea lateralis;;4715;ta2;false
-Lateral thoracic artery;Arteria thoracica lateralis;Латеральная грудная артерия;4625;ta2+dictionary;false
+Lateral thoracic artery;Arteria thoracica lateralis;Латеральная грудная артерия;4625;ta2+glossary;false
 Lateral thoracic vein;Vena thoracica lateralis;;4971;ta2;false
 Lateral ventricle;Ventriculus lateralis;Боковые желудочки головного мозга;5639;ta2+wikidata;false
-Latissimus dorsi muscle;Musculus latissimus dorsi;Широчайшая мышца спины;2231;ta2+wikidata;false
-Latissimus dorsi muscle';Musculus latissimus dorsi;Широчайшая мышца спины;2231;ta2+wikidata;false
+Latissimus dorsi muscle;Musculus latissimus dorsi;Широчайшая мышца спины;2231;ta2+glossary;false
+Latissimus dorsi muscle';Musculus latissimus dorsi;Широчайшая мышца спины;2231;ta2+glossary;false
 Latissimus dorsi on apex of the scapula;Musculus latissimus dorsi;Прикрепление: широчайшая мышца спины;;za-lexicon;false
 Latissimus dorsi-Iliac insertion;Musculus latissimus dorsi;Прикрепление: широчайшая мышца спины;;za-lexicon;false
 Lesser supraclavicular fossa;Fossa supraclavicularis minor;;238;ta2;false
 Levator anguli oris;Levator anguli oris;Мышца, поднимающая угол рта;2084;ta2+wikidata;false
-Levator ani-Pubic and ischiatic insertions;Musculus levator ani;;;za-lexicon;false
-Levator labii superioris;Levator labii superioris;Мышца, поднимающая верхнюю губу;2081;ta2+wikidata;false
+Levator ani-Pubic and ischiatic insertions;Musculus levator ani;Прикрепление: мышца, поднимающая задний проход;;za-lexicon;false
+Levator labii superioris;Levator labii superioris;Мышца, поднимающая верхнюю губу;2081;ta2+glossary;false
 Levator nasolabialis;Levator nasolabialis;;2082;ta2;false
 Levator palpebrae superioris;Levator palpebrae superioris;Мышца, поднимающая верхнее веко;2052;ta2+wikidata;false
-Levator scapulae;Levator scapulae;Мышца, поднимающая лопатку;2234;ta2+wikidata;false
-Levator scapulae-Scapular insertion;Levator scapulae;Прикрепление: мышца, поднимающая лопатку;;za-lexicon;false
+Levator scapulae;Levator scapulae;Мышца, поднимающая лопатку;2234;ta2+glossary;false
+Levator scapulae-Scapular insertion;Levator scapulae;Прикрепление: мышца поднимающая лопатку;;za-lexicon;false
 Levatores breves costarum;Levatores breves costarum;;2310;ta2;false
 Levatores longi costarum;Levatores longi costarum;;2309;ta2;false
 Linea alba;Linea alba;Белая линия живота;2377;ta2+wikidata;false
 lobe of thymus;Lobus thymi;;5153;ta2;false
-Lobule of auricle;Lobulus auriculae;Мочка уха;105;ta2+wikidata;false
+Lobule of auricle;Lobulus auriculae;Мочка ушной раковины;105;ta2+glossary;false
 Long head of biceps brachii;Caput longum musculi bicipitis brachii;;2465;ta2;false
 Long head of biceps brachii muscle;Caput longum musculi bicipitis brachii;;2465;ta2;false
 Long head of biceps femoris muscle;Caput longum musculi bicipitis femoris;;2639;ta2;false
 Long head of biceps femoris muscle-Ischiatic insertion;Caput longum musculi bicipitis femoris;;;za-lexicon;false
 Long head of biceps femoris on fibular head;Caput longum musculi bicipitis femoris;;;za-lexicon;false
-Long plantar ligament;Ligamentum plantare longum;Длинная подошвенная связка;1934;ta2+dictionary;false
+Long plantar ligament;Ligamentum plantare longum;Длинная подошвенная связка;1934;ta2+glossary;false
 Long plantar ligament on 1st metatarsal base;Ligamentum plantare longum;Прикрепление: длинная подошвенная связка;;za-lexicon;false
 Long plantar ligament on 2d metatarsal base;Ligamentum plantare longum;Прикрепление: длинная подошвенная связка;;za-lexicon;false
 Long plantar ligament on 3rd metatarsal base;Ligamentum plantare longum;Прикрепление: длинная подошвенная связка;;za-lexicon;false
@@ -673,16 +673,16 @@ Longissimus thoracis;Musculus longissimus thoracis;;2263;ta2;false
 Longissimus thoracis muscle;Musculus longissimus thoracis;;2263;ta2;false
 Longus capitis muscle;Musculus longus capitis;Длинная мышца головы;2149;ta2+wikidata;false
 Longus colli muscle;Musculus longus colli;Длинная мышца шеи;2148;ta2+wikidata;false
-Lumbar arteries;Arteriae lumbales;Поясничные артерии;4208;ta2+dictionary;false
+Lumbar arteries;Arteriae lumbales;Поясничные артерии;4208;ta2+glossary;false
 Lumbar region;Regio lumbalis;Поясница;269;ta2+wikidata;false
-Lumbar veins;Venae lumbales;Поясничные вены;4993;ta2+dictionary;false
+Lumbar veins;Venae lumbales;Поясничные вены;4993;ta2+glossary;false
 Lumbrical muscles of foot;Musculi lumbricales pedis;;2685;ta2;false
 Lumbricals muscles of hand;Musculi lumbricales manus;Червеобразные мышцы кисти;2532;ta2+wikidata;false
 Lunate bone;Os lunatum;Полулунная кость;1252;ta2+seed;false
 Lunotriquetral interosseus ligament;Ligamentum lunotriquetrum interosseum;;1823;ta2;false
 Main bronchus;Bronchus principalis;Главный бронх (правый/левый);3227;ta2+vgmu;false
 Male urethra;Urethra masculina;Мужской мочеиспускательный канал (мужская уретра);3442;ta2+vgmu;false
-Mamillary body;Corpus mammillare;Сосцевидные тела;;za-lexicon+wikidata;false
+Mamillary body;Corpus mammillare;Сосцевидное тело;;za-lexicon+glossary;false
 Mammary region;Regio mammaria;;252;ta2;false
 Mandible;Mandibula;Нижняя челюсть;835;ta2+seed;false
 Manubrium;Manubrium sterni;Рукоятка грудины;1130;ta2+seed;false
@@ -702,13 +702,13 @@ Medial head of flexor hallucis brevis on prox phal of 1st;Caput mediale flexoris
 Medial head of gastrocnemius;Caput mediale musculi gastrocnemii;;2659;ta2;false
 Medial head of gastrocnemius on med. supracondylar tubercle;Caput mediale musculi gastrocnemii;;;za-lexicon;false
 Medial head of triceps brachii-Humeral insertion;Caput mediale musculi tricipitis caput brachii;;;za-lexicon;false
-Medial malleola*;Malleolus medialis;;1421;ta2;false
+Medial malleola*;Malleolus medialis;Медиальная лодыжка большеберцовой;1421;ta2+glossary;false
 Medial occipital artery;Arteria occipitalis medialis;;4574;ta2;false
 Medial palpebral arteries;Arteriae palpebrales mediales;;4496;ta2;false
-Medial plantar artery;Arteria plantaris medialis;Медиальная подошвенная артерия;4734;ta2+dictionary;false
+Medial plantar artery;Arteria plantaris medialis;Медиальная подошвенная артерия;4734;ta2+glossary;false
 Medial plantar veins;Venae plantares mediales;;5079;ta2;false
 Medial pontine branches of basilar artery;Rami mediales pontis arteriae basilaris;;4560;ta2;false
-Medial pterygoid muscle;Musculus pterygoideus medialis;Медиальная крыловидная мышца;2113;ta2+wikidata;false
+Medial pterygoid muscle;Musculus pterygoideus medialis;Медиальная крыловидная мышца;2113;ta2+glossary;false
 Medial rectus muscle;Musculus rectus medialis;;2044;ta2;false
 Medial retromalleolar region;Regio retromalleolaris medialis regio;;;za-lexicon;false
 medial segment of liver;;;;none;false
@@ -720,7 +720,7 @@ Mental region;Regio mentalis;;227;ta2;false
 Mentalis muscle;Musculus mentalis;Подбородочная мышца;2087;ta2+wikidata;false
 Mentolabial sulcus;Sulcus mentolabialis;;226;ta2;false
 Meso-appendix;Mesoappendix;Брыжейка аппендикса;3749;ta2+vgmu;false
-Mesocolic taenia;Taenia mesocolica;Брыжеечная лента ободочной кишки;2994;ta2+dictionary;false
+Mesocolic taenia;Taenia mesocolica;Брыжеечная лента ободочной кишки;2994;ta2+glossary;false
 Mesocolon;Mesocolon;;3744;ta2;false
 Metatarsal region;Regio metatarsea;;345;ta2;false
 Midbrain;Mesencephalon;Средний мозг;5874;ta2+vgmu;false
@@ -731,7 +731,7 @@ Middle collateral artery;Arteria collateralis media;;4637;ta2;false
 Middle frontal gyrus;Gyrus frontalis medius;Средняя лобная извилина;5454;ta2+vgmu;false
 Middle genicular artery;Arteria media genus;;4702;ta2;false
 Middle glenohumeral ligament;Ligamentum glenohumerale medium;;1768;ta2;false
-Middle lobe of right lung;Lobus medius pulmonis dextri;Средняя доля правого легкого;3289;ta2+dictionary;false
+Middle lobe of right lung;Lobus medius pulmonis dextri;Средняя доля правого легкого;3289;ta2+glossary;false
 Middle phalanx of 2d finger;;Средняя фаланга II пальца кисти;;composed;false
 Middle phalanx of 2d finger of foot;Phalanx media secundum digitorum pedis;Средняя фаланга II пальца стопы;;za-lexicon+composed;false
 Middle phalanx of 3rd finger;;Средняя фаланга III пальца кисти;;composed;false
@@ -748,7 +748,7 @@ Muscular arteries;Arteriae musculares;;4484;ta2;false
 Muscular triangle;Trigonum musculare;;236;ta2;false
 Musculophrenic artery;Arteria musculoohrenica;;;za-lexicon;false
 Musculophrenic veins;Venae musculophrenicae;;4789;ta2;false
-Mylohyoid muscle;Musculus mylohyoideus;Челюстно-подъязычная мышца;2165;ta2+wikidata;false
+Mylohyoid muscle;Musculus mylohyoideus;Челюстно-подъязычная мышца;2165;ta2+glossary;false
 Nasal bone;Os nasale;Носовая кость;748;ta2+seed;false
 Nasal cartilages;Cartilagines nasi;Хрящи носа;3136;ta2+seed;false
 Nasal region;Regio nasalis;;216;ta2;false
@@ -768,7 +768,7 @@ Obturator externus;Obturator externus;Наружная запирательна�
 Obturator externus on obturator membrane;Obturator externus;Прикрепление: наружная запирательная мышца;;za-lexicon;false
 Obturator internus;Obturator internus;Внутренняя запирательная мышца;2605;ta2+wikidata;false
 Obturator internus-Pelvic insertion;Obturator internus;Прикрепление: внутренняя запирательная мышца;;za-lexicon;false
-Obturator membrane;Membrana obturatoria;Запирательная мембрана;1848;ta2+dictionary;false
+Obturator membrane;Membrana obturatoria;Запирательная мембрана;1848;ta2+glossary;false
 Occipital bone;Occipitalis;Затылочная кость;2057;ta2+seed;false
 Occipital lobe;Lobus occipitalis;Затылочная доля;5480;ta2+vgmu;false
 Occipital region;Regio occipitalis;;183;ta2;false
@@ -777,8 +777,8 @@ Occipitotemporal gyri;Gyri occipitotemporales;;5499;ta2;false
 Oesophagus;Oesophagus;Пищевод человека;2887;ta2+wikidata;false
 Olfactory nerve (I);Nervus olfactorius (I);;;za-lexicon;false
 Omental taenia;Taenia omentalis;;2995;ta2;false
-Omohyoid muscle;Musculus omohyoideus;Лопаточно-подъязычная мышца;2169;ta2+wikidata;false
-Ophtalmic artery;Arteria ophthalmica;Глазная артерия;4469;ta2+dictionary;false
+Omohyoid muscle;Musculus omohyoideus;Лопаточно-подъязычная мышца;2169;ta2+glossary;false
+Ophtalmic artery;Arteria ophthalmica;Глазная артерия;4469;ta2+glossary;false
 Opponens digiti minimi of foot;(Musculus opponens digiti minimi pedis);Мышца, противопоставляющая мизинец стопы;2681;ta2+wikidata;false
 Opponens digiti minimi of foot on 5th metatarsal bone;(Musculus opponens digiti minimi pedis);Прикрепление: мышца, противопоставляющая мизинец стопы;;za-lexicon;false
 Opponens digiti minimi of hand;Musculus opponens digiti minimi manus;Мышца, противопоставляющая мизинец;2531;ta2+wikidata;false
@@ -807,7 +807,7 @@ Palmar digital veins;Venae digitales palmares;;4987;ta2;false
 Palmar interossei muscles of hand;;;;none;false
 Palmar interphalangeal ligaments;Ligamenta interphalangea palmaria;;1844;ta2;false
 Palmar lunotriquetral ligament;Ligamentum lunotriquetrum palmare;;1817;ta2;false
-Palmar metacarpal arteries;Arteriae metacarpeae palmares;;4653;ta2;false
+Palmar metacarpal arteries;Arteriae metacarpeae palmares;Ладонные пястные артерии;4653;ta2+glossary;false
 Palmar metacarpal ligaments;Ligamenta metacarpea palmaria;;1833;ta2;false
 Palmar radio-ulnar ligament;Ligamentum radioulnare palmare;;1785;ta2;false
 Palmar scaphotriquetral ligament;Ligamentum scaphotriquetrum palmare;;1811;ta2;false
@@ -828,21 +828,21 @@ Patella;Patella;Надколенник;1390;ta2+seed;false
 Patellar anastomosis;Rete patellare;;4707;ta2;false
 Patellar tendon on anterior tibial tuberosity;Ligamentum patellae;Прикрепление: связка надколенника;;za-lexicon;false
 Patellar tendon on apex of patella;Ligamentum patellae;Прикрепление: связка надколенника;;za-lexicon;false
-Pectineus muscle;Musculus pectineus;Гребенчатая мышца;2627;ta2+wikidata;false
+Pectineus muscle;Musculus pectineus;Гребенчатая мышца;2627;ta2+glossary;false
 Pectineus muscle on medial surface od femur;Musculus pectineus;Прикрепление: гребенчатая мышца;;za-lexicon;false
 Pectineus muscle-Pubic insertion;Musculus pectineus;Прикрепление: гребенчатая мышца;;za-lexicon;false
 Pectoral branches of thoraco-acromial artery;Rami pectorales arteriae thoracoacromialis;;4624;ta2;false
 Pectoral region;Regio pectoralis;;251;ta2;false
 Pectoralis major muscle-Clavicular insertion;Musculus pectoralis major;Прикрепление: большая грудная мышца;;za-lexicon;false
 Pectoralis major muscle-Humeral insertion;Musculus pectoralis major;Прикрепление: большая грудная мышца;;za-lexicon;false
-Pectoralis minor muscle;Musculus pectoralis minor;Малая грудная мышца;2305;ta2+wikidata;false
+Pectoralis minor muscle;Musculus pectoralis minor;Малая грудная мышца;2305;ta2+glossary;false
 Perforating branch of posterior interosseus artery;Ramus perforans arteriae interosseae posterioris;;4667;ta2;false
 Perforating branches of plantar metatarsal arteries;Rami perforantes arteriarum metatarsearum plantarium;;4740;ta2;false
 Perforating femoral arteries;Arteriae perforantes femoris;;4696;ta2;false
 Perforating femoral veins;;;;none;false
 Pericallosal artery;Arteria pericallosa;;4507;ta2;false
 Philtrum;Philtrum;Губной желобок;222;ta2+wikidata;false
-Piriformis muscle;Musculus piriformis;Грушевидная мышца;2604;ta2+wikidata;false
+Piriformis muscle;Musculus piriformis;Грушевидная мышца;2604;ta2+glossary;false
 Pisiform bone;Os pisiforme;Гороховидная кость;1254;ta2+seed;false
 Pisohamate ligament;Ligamentum pisohamatum;;1825;ta2;false
 Pisometacarpal ligament;Ligamentum pisometacarpeum;;1826;ta2;false
@@ -862,9 +862,9 @@ Plantaris muscle medially to the lateral gastrocnemius orig;;;;none;false
 Plantaris muscle medially to the lateral gastrocnemius origin;;;;none;false
 Platysma;Platysma;Подкожная мышца шеи;2147;ta2+wikidata;false
 Pons;Pons;Мост;5921;ta2+vgmu;false
-Popliteal artery;Arteria poplitea;Подколенная артерия;4699;ta2+dictionary;false
+Popliteal artery;Arteria poplitea;Подколенная артерия;4699;ta2+glossary;false
 Popliteal fossa;Fossa poplitea;Подколенная ямка;324;ta2+wikidata;false
-Popliteal vein;Vena poplitea;Подколенная вена;5072;ta2+dictionary;false
+Popliteal vein;Vena poplitea;Подколенная вена;5072;ta2+glossary;false
 Popliteus above oblique line of tibia;;;;none;false
 Popliteus muscle;Musculus popliteus;Подколенная мышца;2665;ta2+wikidata;false
 Popliteus muscle in the groove for popliteus muscle;;;;none;false
@@ -873,7 +873,7 @@ Posterior auricular groove;Sulcus posterior auriculae;;196;ta2;false
 Posterior belly of digastric muscle;Venter posterior musculi digastrici;;2163;ta2;false
 Posterior branch of renal artery;Ramus posterior arteriae renalis;;4277;ta2;false
 Posterior branch of ulnar recurrent artery;;;;none;false
-Posterior cerebral artery;Arteria cerebri posterior;Задняя мозговая артерия;;za-lexicon+dictionary;false
+Posterior cerebral artery;Arteria cerebri posterior;Задняя мозговая артерия;;za-lexicon+glossary;false
 Posterior cervical region;Regio posterior colli;;243;ta2;false
 Posterior circumflex humeral artery;Arteria circumflexa posterior humeri;;4631;ta2;false
 Posterior circumflex humeral vein;Vena circumflexa posterior humeri;;4975;ta2;false
@@ -895,13 +895,13 @@ Posterior region of thigh;Regio posterior femoris;;320;ta2;false
 Posterior region of wrist;Regio posterior carpi;;300;ta2;false
 Posterior segment of liver (I);Segmentum posterius hepatis (I);;;za-lexicon;false
 Posterior sternoclavicular ligament;Ligamentum sternoclaviculare posterius;;1755;ta2;false
-Posterior tibial artery;Arteria tibialis posterior;Задняя большеберцовая артерия;4721;ta2+dictionary;false
+Posterior tibial artery;Arteria tibialis posterior;Задняя большеберцовая артерия;4721;ta2+glossary;false
 Posterior tibial veins;Venae tibiales posteriores;;5077;ta2;false
 Potserior branch of renal artery;Ramus posterior arteriae renalis;;4277;ta2;false
 Precentral gyrus;Gyrus precentralis;Предцентральная извилина;5458;ta2+vgmu;false
 Presternal region;Regio presternalis;;247;ta2;false
 Procerus;Musculus procerus;Мышца гордецов;2061;ta2+wikidata;false
-Pronator quadratus;Pronator quadratus;Квадратный пронатор;2493;ta2+wikidata;false
+Pronator quadratus;Pronator quadratus;Квадратный пронатор;2493;ta2+glossary;false
 Pronator quadratus-Radial insertions;Pronator quadratus;Прикрепление: квадратный пронатор;;za-lexicon;false
 Pronator quadratus-Ulnar insertion;Pronator quadratus;Прикрепление: квадратный пронатор;;za-lexicon;false
 Pronator teres muscle-Humeral insertion;Pronator teres;Прикрепление: круглый пронатор;;za-lexicon;false
@@ -936,7 +936,7 @@ Quadratus lumborum muscle;Musculus quadratus lumborum;Квадратная мы�
 Quadratus plantae muscle;Musculus quadratus plantae;Квадратная мышца подошвы;2684;ta2+wikidata;false
 Quadratus plantae muscle on plantar surface of calcaneus;Musculus quadratus plantae;Прикрепление: квадратная мышца подошвы;;za-lexicon;false
 Quadriceps femoris on base of patella;Musculus quadriceps femoris;Прикрепление: четырёхглавая мышца бедра;;za-lexicon;false
-Radial artery;Arteria radialis;Лучевая артерия;4641;ta2+dictionary;false
+Radial artery;Arteria radialis;Лучевая артерия;4641;ta2+glossary;false
 Radial collateral artery;Arteria collateralis radialis;;4638;ta2;false
 Radial collateral ligament;Ligamentum collaterale radiale cubiti;;1777;ta2;false
 Radial collateral ligament of wrist joint;Ligamentum collaterale radiale carpi;;1801;ta2;false
@@ -947,16 +947,16 @@ Radiate carpal ligament;Ligamentum radiatum carpi;;1805;ta2;false
 Radiocapitate ligament;Ligamentum radiocapitatum;;1790;ta2;false
 Radioscaphocapitate ligament;Ligamentum radioscaphocapitatum;;1789;ta2;false
 Radius;Radius;Лучевая кость;1210;ta2+seed;false
-Rectus abdominis muscle;Musculus rectus abdominis;Прямая мышца живота;2357;ta2+wikidata;false
+Rectus abdominis muscle;Musculus rectus abdominis;Прямая мышца живота;2357;ta2+dictionary;false
 Rectus anterior capitis muscle;Musculus rectus anterior capitis;;2150;ta2;false
-Rectus femoris muscle;Musculus rectus femoris;;2614;ta2;false
-Rectus femoris muscle-Iliac insertion;Musculus rectus femoris;;;za-lexicon;false
+Rectus femoris muscle;Musculus rectus femoris;Прямая мышца (четырехглавая мышца);2614;ta2+dictionary;false
+Rectus femoris muscle-Iliac insertion;Musculus rectus femoris;Прикрепление: прямая мышца (четырехглавая мышца);;za-lexicon;false
 Rectus lateralis capitis muscle;Musculus rectus lateralis capitis;;2151;ta2;false
 Rectus posterior major capitis muscle;Musculus rectus posterior major capitis;;2249;ta2;false
 Rectus posterior minor capitis muscle;Musculus rectus posterior minor capitis;;2250;ta2;false
 Recurrent interosseus artery;Arteria interossea recurrens;;4666;ta2;false
-renal artery;Arteria renalis;Почечная артерия;4269;ta2+dictionary;false
-Renal artery;Arteria renalis;Почечная артерия;4269;ta2+dictionary;false
+renal artery;Arteria renalis;Почечная артерия;4269;ta2+glossary;false
+Renal artery;Arteria renalis;Почечная артерия;4269;ta2+glossary;false
 renal vein;;;;none;false
 Rhomboid major muscle;Musculus rhomboideus major;Большая ромбовидная мышца;2232;ta2+wikidata;false
 Rhomboid major muscle-Scapular insertion;Musculus rhomboideus major;Прикрепление: большая ромбовидная мышца;;za-lexicon;false
@@ -965,15 +965,15 @@ Rhomboid minor muscle-Scapular insertion;Musculus rhomboideus minor;Прикре
 Risorius;Musculus risorius;Мышца смеха;2078;ta2+wikidata;false
 Root of the nose;;;;none;false
 Sacral region;Regio sacralis;;272;ta2;false
-Sacrospinous ligament;Ligamentum sacrospinale;Крестцово-остистая связка;1852;ta2+wikidata;false
-Sacrotuberous ligament;Ligamentum sacrotuberale;Крестцово-бугорная связка;1850;ta2+wikidata;false
+Sacrospinous ligament;Ligamentum sacrospinale;Крестцово-остистая связка;1852;ta2+glossary;false
+Sacrotuberous ligament;Ligamentum sacrotuberale;Крестцово-бугорная связка;1850;ta2+glossary;false
 Sacrum;Os sacrum;Крестец;1071;ta2+seed;false
-Sartorius muscle;Musculus sartorius;Портняжная мышца;2610;ta2+wikidata;false
+Sartorius muscle;Musculus sartorius;Портняжная мышца;2610;ta2+glossary;false
 Sartorius muscle on upper anterior iliac spine;Musculus sartorius;Прикрепление: портняжная мышца;;za-lexicon;false
 Sartorius on 'patte d'oie';Musculus sartorius;Прикрепление: портняжная мышца;;za-lexicon;false
-Scalene anterior muscle;Musculus scalenus anterior;Передняя лестничная мышца;2152;ta2+wikidata;false
+Scalene anterior muscle;Musculus scalenus anterior;Передняя лестничная мышца;2152;ta2+glossary;false
 Scalenus anterior and medius;;;;none;false
-Scalenus posterior;Musculus scalenus posterior;Задняя лестничная мышца;2154;ta2+wikidata;false
+Scalenus posterior;Musculus scalenus posterior;Задняя лестничная мышца;2154;ta2+glossary;false
 Scapha;Scapha;;188;ta2;false
 Scaphocapitate ligament;Ligamentum scaphocapitatum;;1810;ta2;false
 Scaphoid bone;Os scaphoideum;Ладьевидная кость;1250;ta2+seed;false
@@ -986,14 +986,14 @@ Scapular region;Regio scapularis;;266;ta2;false
 Sclera;Sclera;Склера;6750;ta2+wikidata;false
 Second posterior intercostal artery;Arteria intercostalis posterior secunda;;4613;ta2;false
 semilunar leaflet of pulmonary valve;;;;none;false
-Semimembranosus muscle;Musculus semimembranosus;Полуперепончатая мышца;2642;ta2+wikidata;false
+Semimembranosus muscle;Musculus semimembranosus;Полуперепончатая мышца;2642;ta2+glossary;false
 Semimembranosus muscle-Ischiatic insertion;Musculus semimembranosus;Прикрепление: полуперепончатая мышца;;za-lexicon;false
 Semimembranosus on posterior surf. of med. condyle;Musculus semimembranosus;Прикрепление: полуперепончатая мышца;;za-lexicon;false
 Seminal gland;Glandula seminalis;;3631;ta2;false
 Seminal gland';Glandula seminalis;;3631;ta2;false
 Semispinalis colli muscle;Musculus semispinalis colli;;2282;ta2;false
 Semispinalis thoracis;Musculus semispinalis thoracis;;2281;ta2;false
-Semitendinosus muscle;Musculus semitendinosus;Полусухожильная мышца;2641;ta2+wikidata;false
+Semitendinosus muscle;Musculus semitendinosus;Полусухожильная мышца;2641;ta2+glossary;false
 Semitendinosus muscle-Isciatic insertion;Musculus semitendinosus;Прикрепление: полусухожильная мышца;;za-lexicon;false
 Semitendinosus on 'patte d'oie';Musculus semitendinosus;Прикрепление: полусухожильная мышца;;za-lexicon;false
 septal branches of inferior interventricular artery;Rami sept. arteriae intervent. Inf. arteriae coronariae dext.;;;za-lexicon;false
@@ -1002,7 +1002,7 @@ Septal leaflet of right atrioventricular valve;Cuspis septalis valvae atrioventr
 Septal nuclei;Nuclei septales;;5548;ta2;false
 Septal papillary muscle of right ventricle;Musculus papillaris septalis ventriculi dextri;;4046;ta2;false
 Septum pellucidum;Septum pellucidum;Прозрачная перегородка (мозга);5647;ta2+vgmu;false
-Serratus anterior muscle;Musculus serratus anterior;Передняя зубчатая мышца;2307;ta2+wikidata;false
+Serratus anterior muscle;Musculus serratus anterior;Передняя зубчатая мышца;2307;ta2+glossary;false
 Serratus anterior muscle-Scapular insertion;Musculus serratus anterior;Прикрепление: передняя зубчатая мышца;;za-lexicon;false
 Serratus posterior inferior muscle;Musculus serratus posterior inferior;Нижняя задняя зубчатая мышца;2235;ta2+wikidata;false
 Serratus posterior superior muscle;Musculus serratus posterior superior;Верхняя задняя зубчатая мышца;2236;ta2+wikidata;false
@@ -1012,15 +1012,15 @@ Short head of biceps brachii;Caput breve musculi bicipitis brachii;;2466;ta2;fal
 Short head of biceps femoris muscle;Caput breve musculi bicipitis femoris;;2640;ta2;false
 Short head of biceps femoris on lateral lip of linea aspera;Caput breve musculi bicipitis femoris;;;za-lexicon;false
 Short posterior ciliary arteries;Arteriae ciliares posteriores breves;;4479;ta2;false
-Sigmoid arteries;Arteriae sigmoideae;Сигмовидные артерии;4295;ta2+dictionary;false
-Sigmoid colon;Colon sigmoideum;Сигмовидная ободочная кишка;2987;ta2+dictionary;false
+Sigmoid arteries;Arteriae sigmoideae;Сигмовидные артерии;4295;ta2+glossary;false
+Sigmoid colon;Colon sigmoideum;Сигмовидная ободочная кишка;2987;ta2+glossary;false
 Sigmoid veins;Venae sigmoideae;;5129;ta2;false
 Small intestine;Intestinum tenue;Тонкая кишка;2933;ta2+wikidata;false
-Small saphenous vein;Vena saphena parva;Малая подкожная вена ноги;5085;ta2+dictionary;false
+Small saphenous vein;Vena saphena parva;Малая подкожная вена ноги;5085;ta2+glossary;false
 Sole;Planta;Подошва стопы;337;ta2+wikidata;false
 Solear on solear crest on fibular head;Planta;;;za-lexicon;false
 Solear on solear crest on oblique line;Planta;;;za-lexicon;false
-Soleus muscle;Musculus soleus;Камбаловидная мышца;2660;ta2+wikidata;false
+Soleus muscle;Musculus soleus;Камбаловидная мышца;2660;ta2+glossary;false
 Sphenoid bone;Os sphenoideum;Клиновидная кость;584;ta2+seed;false
 Spinalis capitis muscle;Musculus spinalis capitis;;2270;ta2;false
 Spinalis colli muscle;Musculus spinalis colli;;2269;ta2;false
@@ -1030,26 +1030,26 @@ Splenic artery;Arteria splenica;Селезёночная артерия;4239;ta2
 Splenic vein;Vena splenica;Селезёночная вена;5123;ta2+wikidata;false
 Splenius capitis muscle;Musculus splenius capitis;Ременная мышца головы;2273;ta2+wikidata;false
 Splenius colli muscle;Musculus splenius colli;;2274;ta2;false
-Sternocleidomastoid muscle;Musculus sternocleidomastoideus;Грудино-ключично-сосцевидная мышца;2156;ta2+wikidata;false
+Sternocleidomastoid muscle;Musculus sternocleidomastoideus;Грудинно-ключично-сосцевидная мышца;2156;ta2+glossary;false
 Sternocleidomastoid muscle-Clavicular insertion;Musculus sternocleidomastoideus;Прикрепление: грудино-ключично-сосцевидная мышца;;za-lexicon;false
 Sternocleidomastoid region;Regio sternocleidomastoidea;;237;ta2;false
 Sternocostal head of pectoralis major muscle;Pars sternocostalis musculi pectoralis majoris;;2303;ta2;false
-Sternohyoid muscle;Musculus sternohyoideus;Грудино-подъязычная мышца;2168;ta2+wikidata;false
-Sternothyroid muscle;Musculus sternothyreoideus;Грудино-щитовидная мышца;2173;ta2+wikidata;false
+Sternohyoid muscle;Musculus sternohyoideus;Грудино-подъязычная мышца;2168;ta2+glossary;false
+Sternothyroid muscle;Musculus sternothyreoideus;Грудино-щитовидная мышца;2173;ta2+glossary;false
 Stomach;Gaster;Желудок человека;2901;ta2+wikidata;false
 Stria medullaris thalami;Stria medullaris thalami;;5747;ta2;false
 Stria terminalis;Stria terminalis;Конечная полоска;5592;ta2+wikidata;false
 Stylohyoid muscle;Ligamentum stylohyoideum;Шилоподъязычная мышца;1567;ta2+wikidata;false
-subclavian artery;Arteria subclavia;Подключичная артерия;4537;ta2+dictionary;false
-Subclavian vein;Vena subclavia;Подключичная вена;4953;ta2+dictionary;false
+subclavian artery;Arteria subclavia;Подключичная артерия;4537;ta2+glossary;false
+Subclavian vein;Vena subclavia;Подключичная вена;4953;ta2+glossary;false
 Subclavius muscle;Musculus subclavius;Подключичная мышца;2306;ta2+wikidata;false
 Subclavius muscle-Clavicular insertion;Musculus subclavius;Прикрепление: подключичная мышца;;za-lexicon;false
 subcostal vein;;;;none;false
 Sublingual gland;Glandula sublingualis;Подъязычная слюнная железа человека;2807;ta2+wikidata;false
 Submandibular gland;Glandula submandibularis;Поднижнечелюстная слюнная железа;2810;ta2+vgmu;false
-Submandibular triangle;Trigonum submandibulare;Поднижнечелюстной треугольник;232;ta2+dictionary;false
+Submandibular triangle;Trigonum submandibulare;Поднижнечелюстной треугольник;232;ta2+glossary;false
 Submental region;;;;none;false
-Subscapular artery;Arteria subscapularis;Подлопаточная артерия;4627;ta2+dictionary;false
+Subscapular artery;Arteria subscapularis;Подлопаточная артерия;4627;ta2+glossary;false
 Subscapular muscle;Nervi subscapulares;;6427;ta2;false
 Subscapularis muscle-Humeral insertion;Musculus subscapularis;Прикрепление: подлопаточная мышца;;za-lexicon;false
 Subscapularis muscle-Scapular insertion;Musculus subscapularis;Прикрепление: подлопаточная мышца;;za-lexicon;false
@@ -1061,11 +1061,11 @@ Superficial epigastric artery;Arteria epigastrica superficialis;;4675;ta2;false
 Superficial epigastric vein;Vena epigastrica superficialis;;5067;ta2;false
 Superficial head of flexor pollicis brevis;Caput superficiale flexoris brevis pollicis;;2523;ta2;false
 Superficial head of pronator teres muscle;Caput superficiale pronatoris teretis;;2479;ta2;false
-Superficial palmar arch;Arcus palmaris superficialis;Поверхностная ладонная дуга;4671;ta2+dictionary;false
+Superficial palmar arch;Arcus palmaris superficialis;Поверхностная ладонная дуга;4671;ta2+glossary;false
 Superficial part of masseter;Pars superficialis masseteris;;2106;ta2;false
 Superficial venous palmar arch;Arcus venosus palmaris superficialis;;4986;ta2;false
 Superior cerebellar artery;Arteria cerebelli superior;Верхняя мозжечковая артерия;;za-lexicon+wikidata;false
-Superior cerebellar peduncle;Pedunculus cerebellaris superior;Верхняя мозжечковая ножка;5846;ta2+dictionary;false
+Superior cerebellar peduncle;Pedunculus cerebellaris superior;Верхняя мозжечковая ножка;5846;ta2+glossary;false
 Superior colliculus;Colliculus superior;Верхний холмик;5912;ta2+vgmu;false
 Superior epigastric artery;Arteria epigastrica superior;;4588;ta2;false
 Superior frontal gyrus;Gyrus frontalis superior;Верхняя лобная извилина;5456;ta2+vgmu;false
@@ -1080,27 +1080,27 @@ Superior lobe of left lung;Lobus superior pulmonis sinistri;;3300;ta2;false
 Superior lobe of right lung;Lobus superior pulmonis dextri;;3284;ta2;false
 Superior medial genicular artery;Arteria superior medialis genus;;4701;ta2;false
 Superior mesenteric artery;Arteria mesenteries superior;Верхняя брыжеечная артерия;;za-lexicon+wikidata;false
-Superior mesenteric vein;Vena mesenterica superior;Верхняя брыжеечная вена;5113;ta2+dictionary;false
+Superior mesenteric vein;Vena mesenterica superior;Верхняя брыжеечная вена;5113;ta2+glossary;false
 Superior oblique muscle;Musculus obliquus superior bulbi oculi;;2048;ta2;false
 Superior parietal lobule;Lobulus parietalis superior;Верхняя теменная долька;5476;ta2+vgmu;false
 Superior phrenic arteries;Arteriae phrenicae superiores;;4201;ta2;false
 superior phrenic vein;;;;none;false
-Superior pubic ligament;Ligamentum pubicum superius;Верхняя лобковая связка;1857;ta2+dictionary;false
+Superior pubic ligament;Ligamentum pubicum superius;Верхняя лобковая связка;1857;ta2+glossary;false
 Superior rectus muscle;Musculus rectus superior;;2042;ta2;false
 Superior tarsus;Tarsus superior;;6827;ta2;false
 Superior temporal gyrus;Gyrus temporalis superior;Верхняя височная извилина;5489;ta2+vgmu;false
 Superior transverse scapular ligament;Ligamentum transversum superius scapulae;;1741;ta2;false
-Superior ulnar collateral artery;Arteria collateralis ulnaris superior;Верхняя локтевая коллатеральная артерия;4639;ta2+dictionary;false
+Superior ulnar collateral artery;Arteria collateralis ulnaris superior;Верхняя локтевая коллатеральная артерия;4639;ta2+glossary;false
 Superior vena cava;Vena cava superior;Верхняя полая вена;4745;ta2+dictionary;false
-Supinator;Supinator;Супинатор;2512;ta2+wikidata;false
+Supinator;Supinator;Супинатор;2512;ta2+glossary;false
 Supinator-Radial insertion;Supinator;Прикрепление: супинатор;;za-lexicon;false
 Supinator-Ulnar insertion;Supinator;Прикрепление: супинатор;;za-lexicon;false
 Supra-orbital artery;Arteria supraorbitalis;Надглазничная артерия;4486;ta2+wikidata;false
 Supramarginal gyrus;Gyrus supramarginalis;Надкраевая извилина;5473;ta2+vgmu;false
 Suprarenal gland;Glandula suprarenalis;;3874;ta2;false
-Suprascapular artery;Arteria suprascapularis;Надлопаточная артерия;4599;ta2+dictionary;false
+Suprascapular artery;Arteria suprascapularis;Надлопаточная артерия;4599;ta2+glossary;false
 Suprascapular vein;Vena suprascapularis;;4961;ta2;false
-Supraspinatus muscle;Musculus supraspinatus;Надостная мышца;2457;ta2+wikidata;false
+Supraspinatus muscle;Musculus supraspinatus;Надостная мышца;2457;ta2+glossary;false
 Supraspinatus muscle-Humeral insertion;Musculus supraspinatus;Прикрепление: надостная мышца;;za-lexicon;false
 Supraspinatus muscle-Scapular insertion;Musculus supraspinatus;Прикрепление: надостная мышца;;za-lexicon;false
 Supratrochlear artery;Arteria supratrochlearis;;4499;ta2;false
@@ -1123,15 +1123,15 @@ Temporal bone;Os temporale;Височная кость;641;ta2+seed;false
 Temporal branches of middle cerebral artery;Rami temporales arteriae mediae cerebri;;4513;ta2;false
 Temporal operculum;Operculum temporale;;5490;ta2;false
 Temporal region;Regio temporalis;;184;ta2;false
-Temporalis muscle;Musculus temporalis;Височная мышца;2108;ta2+wikidata;false
+Temporalis muscle;Musculus temporalis;Височная мышца;2108;ta2+glossary;false
 Temporoparietalis muscle;Musculus temporoparietalis;Височно-теменная мышца;2058;ta2+wikidata;false
-Tensor fasciae latae;Tensor fasciae latae;Напрягатель широкой фасции бедра;2602;ta2+wikidata;false
-Tensor fasciae latae on upper anterior iliac spine;Tensor fasciae latae;Прикрепление: напрягатель широкой фасции бедра;;za-lexicon;false
-Tentorium cerebelli;Tentorium cerebelli;Намет мозжечка;5375;ta2+dictionary;false
-Teres major muscle;Musculus teres major;Большая круглая мышца;2462;ta2+wikidata;false
+Tensor fasciae latae;Tensor fasciae latae;Мышца, напрягающая широкую фасцию;2602;ta2+glossary;false
+Tensor fasciae latae on upper anterior iliac spine;Tensor fasciae latae;Прикрепление: мышца, напрягающая широкую фасцию;;za-lexicon;false
+Tentorium cerebelli;Tentorium cerebelli;Намет (палатка) мозжечка;5375;ta2+glossary;false
+Teres major muscle;Musculus teres major;Большая круглая мышца;2462;ta2+glossary;false
 Teres major muscle-Humeral insertion;Musculus teres major;Прикрепление: большая круглая мышца;;za-lexicon;false
 Teres major muscle-Scapular insertion;Musculus teres major;Прикрепление: большая круглая мышца;;za-lexicon;false
-Teres minor muscle;Musculus teres minor;Малая круглая мышца;2459;ta2+wikidata;false
+Teres minor muscle;Musculus teres minor;Малая круглая мышца;2459;ta2+glossary;false
 Teres minor muscle-Humeral insertion;Musculus teres minor;Прикрепление: малая круглая мышца;;za-lexicon;false
 Teres minor muscle-Scapular insertion;Musculus teres minor;Прикрепление: малая круглая мышца;;za-lexicon;false
 Testicle;;;;none;false
@@ -1143,23 +1143,23 @@ Thenar eminence;Eminentia thenaris;;306;ta2;false
 Third ventricle;Ventriculus tertius;III желудочек;5769;ta2+vgmu;false
 Thoracic aorta;Aorta thoracica;Грудная аорта;4186;ta2+wikidata;false
 Thoraco-acromial artery;Arteria thoracoacromialis;Грудоакромиальная артерия;4619;ta2+wikidata;false
-Thoracodorsal artery;Arteria thoracodorsalis;Грудоспинная артерия;4628;ta2+wikidata;false
+Thoracodorsal artery;Arteria thoracodorsalis;Грудо-спинная артерия;4628;ta2+glossary;false
 Thoracodorsal vein;Vena thoracodorsalis;;4974;ta2;false
 Thyrocervical trunk;Truncus thyreocervicalis;Щитошейный ствол;4590;ta2+wikidata;false
 Thyrohyoid muscle;Musculus thyreohyoideus;Щитоподъязычная мышца;2174;ta2+wikidata;false
 Thyroid cartilage;Cartilago thyreoidea;Щитовидный хрящ;967;ta2+seed;false
 Tibia;Tibia;Большеберцовая кость;1397;ta2+seed;false
-Tibialis anterior muscle;Musculus tibialis anterior;Передняя большеберцовая мышца;2644;ta2+wikidata;false
+Tibialis anterior muscle;Musculus tibialis anterior;Передняя большеберцовая мышца;2644;ta2+glossary;false
 Tibialis anterior on lateral surface of tibia;Musculus tibialis anterior;Прикрепление: передняя большеберцовая мышца;;za-lexicon;false
 Tibialis posterior muscle;Musculus tibialis posterior;Задняя большеберцовая мышца;2666;ta2+wikidata;false
 Tibialis posterior on post. surface of interosseus membrane;Musculus tibialis posterior;Прикрепление: задняя большеберцовая мышца;;za-lexicon;false
 Tibialis posterior on post. surface of interosseus membrane.;Musculus tibialis posterior;Прикрепление: задняя большеберцовая мышца;;za-lexicon;false
 Tongue;Lingua;Язык;2820;ta2+wikidata;false
 Trachea;Trachea;Трахея;3213;ta2+vgmu;false
-Tragus;Tragus;Козелок;111;ta2+dictionary;false
+Tragus;Tragus;Козелок;111;ta2+glossary;false
 Transverse abdominal muscle-Iliac insertion;Musculus transversus abdominis;Прикрепление: поперечная мышца живота;;za-lexicon;false
 Transverse cervical artery;Arteria transversa colli arteria transversa cervicis;;;za-lexicon;false
-Transverse colon;Colon transversum;Поперечная ободочная кишка;2984;ta2+dictionary;false
+Transverse colon;Colon transversum;Поперечная ободочная кишка;2984;ta2+glossary;false
 Transverse head of adductor hallucis;Caput transversum adductoris hallucis;;2678;ta2;false
 Transverse head of adductor hallucis on 3rd metatarsal head;Caput transversum adductoris hallucis;;;za-lexicon;false
 Transverse head of adductor hallucis on 4th metatarsal head;Caput transversum adductoris hallucis;;;za-lexicon;false
@@ -1167,24 +1167,24 @@ Transverse head of adductor hallucis on 5th metatarsal head;Caput transversum ad
 Transverse head of adductor pollicis brevis;Abductor brevis pollicis;;2521;ta2;false
 Transverse humeral ligament;Ligamentum transversum humeri;;1771;ta2;false
 Transverse part of trapezius muscle;Pars transversa musculi trapezii;;2228;ta2;false
-Transversus abdominis muscle;Musculus transversus abdominis;Поперечная мышца живота;2375;ta2+wikidata;false
+Transversus abdominis muscle;Musculus transversus abdominis;Поперечная мышца живота;2375;ta2+dictionary;false
 Transversus thoracis muscle;Musculus transversus thoracis;Поперечная мышца груди;2315;ta2+wikidata;false
 Trapeziotrapezoidal interosseus ligament;Ligamentum trapeziotrapezoideum interosseum;;1820;ta2;false
 Trapezium bone;Os trapezium;Кость-трапеция;1255;ta2+seed;false
 Trapezoid bone;Os trapezoideum;Трапециевидная кость;1257;ta2+seed;false
-Trapezoid ligament;Os trapezoideum;Трапециевидная кость;1257;ta2+wikidata;false
+Trapezoid ligament;Os trapezoideum;Трапециевидная кость;1257;ta2+glossary;false
 Trapezoideocapitate interosseus ligament;Ligamentum trapezoideocapitatum interosseum;;1822;ta2;false
 Triangle of auscultation;Trigonum auscultationis;;267;ta2;false
 Triangular fossa;Fossa triangularis;;187;ta2;false
 Triceps brachii-Ulnar insertion;Musculus triceps brachii;Прикрепление: трёхглавая мышца плеча;;za-lexicon;false
-Triceps surae on calcaneal tuberosity;Musculus triceps surae;Прикрепление: трёхглавая мышца голени;;za-lexicon;false
+Triceps surae on calcaneal tuberosity;Musculus triceps surae;Прикрепление: трехглавая мышца голени;;za-lexicon;false
 Triquetrocapitate ligament;Ligamentum triquetrocapitatum;;1812;ta2;false
 Triquetrohamate ligament;Ligamentum triquetrohamatum;;1813;ta2;false
 Triquetrum bone;Os triquetrum;Трёхгранная кость;1253;ta2+seed;false
 Trochlea of superior oblique muscle;Trochlea musculi obliqui superioris;;2049;ta2;false
 Tubercle of upper lip;Tuberculum labii superioris;;223;ta2;false
 Ulna;Ulna;Локтевая кость;1230;ta2+seed;false
-Ulnar artery;Arteria ulnaris;Локтевая артерия;4655;ta2+dictionary;false
+Ulnar artery;Arteria ulnaris;Локтевая артерия;4655;ta2+glossary;false
 Ulnar collateral ligament;Ligamentum collaterale ulnare cubiti;;1776;ta2;false
 Ulnar collateral ligament of wrist joint;Ligamentum collaterale ulnare carpi;;1800;ta2;false
 Ulnar head of extensor carpi ulnaris;Caput ulnare extensoris ulnaris carpi;;2509;ta2;false
@@ -1208,7 +1208,7 @@ Vastus lateralis muscle;Musculus vastus lateralis;;2618;ta2;false
 Vastus medialis muscle;Musculus vastus medialis;Ватсус;2620;ta2+wikidata;false
 Ventral parts of lateral intertransversarii lumborum muscles;Partes vent. musculorum intertransversariorum lat. lumborum;;;za-lexicon;false
 Vermiform appendix;Appendix vermiformis;Червеобразный отросток;2976;ta2+vgmu;false
-Vertebral artery;Arteria vertebralis;Позвоночная артерия;4538;ta2+dictionary;false
+Vertebral artery;Arteria vertebralis;Позвоночная артерия;4538;ta2+glossary;false
 Vertebral region;Regio vertebralis;;265;ta2;false
 Vertex;Vertex;Темя;179;ta2+wikidata;false
 Vomer;Vomer;Сошник;751;ta2+seed;false
@@ -1216,5 +1216,5 @@ White matter of telencephalon;Substantia alba telencephali;;5573;ta2;false
 Xiphoid process;Processus xiphoideus;Мечевидный отросток;1135;ta2+seed;false
 Zygomatic bone;Os zygomaticum;Скуловая кость;818;ta2+seed;false
 Zygomatic region;Regio zygomatica;;215;ta2;false
-Zygomaticus major muscle;Musculus zygomaticus major;Большая скуловая мышца;2079;ta2+wikidata;false
+Zygomaticus major muscle;Musculus zygomaticus major;Большая скуловая мышца;2079;ta2+glossary;false
 Zygomaticus minor muscle;Musculus zygomaticus minor;Малая скуловая мышца;2080;ta2+wikidata;false
