@@ -487,6 +487,16 @@ export class AnatomyViewer {
     return this.instanceBySid.get(sid);
   }
 
+  /** Apply reviewed terminology coming from the corrections API. */
+  applyTermOverrides(map: Record<string, { ru?: string; latin?: string }>) {
+    for (const inst of this.instanceBySid.values()) {
+      const o = map[inst.concept];
+      if (!o) continue;
+      if (o.ru) inst.ru = o.ru;
+      if (o.latin) inst.latin = o.latin;
+    }
+  }
+
   getCatalog() {
     return this.catalog;
   }

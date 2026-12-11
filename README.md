@@ -33,11 +33,43 @@ pnpm dev            # http://localhost:5173
 docker compose up   # http://localhost:5173
 ```
 
+Поднимаются два контейнера: `web` (Vite) и `api` (правки терминов, порт 3100).
+Веб проксирует `/api` на `api`, поэтому правки сохраняются в SQLite в томе `api_data`.
+
+## Правки терминов
+
+В карточке структуры есть «✎ Предложить правку»: можно исправить русское и латинское
+название и оставить комментарий. Правка уходит в `POST /api/corrections` и сразу видна
+в атласе; при следующем открытии она применяется поверх встроенного глоссария.
+
+```
+GET  /api/health              состояние и число правок
+GET  /api/corrections         список правок
+POST /api/corrections         { concept, field: "ru"|"latin", value, comment }
+GET  /api/terms/overrides     агрегированные правки для клиента
+```
+
+## Деплой на VPS
+
+Нужен сервер с Docker и Docker Compose, домен (необязательно) и SSH-доступ.
+
+```bash
+cp .env.prod.example .env.prod   # SITE_ADDRESS=atlas.example.ru для HTTPS
+./infra/deploy.sh --first        # первый запуск: клонирует репозиторий на сервер
+./infra/deploy.sh                # обновление: git pull + пересборка
+```
+
+На сервере поднимается `docker compose -f docker-compose.prod.yml`: Caddy (TLS,
+статика, прокси `/api`) и `api` с базой в томе `api_data`.
+
+Бэкап: `docker run --rm -v anatomi_api_data:/data -v $PWD:/backup alpine tar czf /backup/api-$(date +%F).tgz -C /data .`
+
 ## Данные
 
 Геометрия: [Z-Anatomy](https://zenodo.org/records/4953712) (CC BY 4.0), собран на
-BodyParts3D. Термины: [FIPAT Terminologia Anatomica 2](https://fipat.library.dal.ca)
-(латынь, TA2 id). Русские названия: черновой глоссарий + Wikidata (CC0).
+BodyParts3D. Латынь и ID: [FIPAT Terminologia Anatomica 2](https://fipat.library.dal.ca).
+Русские названия: списки терминов из методических указаний кафедры нормальной анатомии
+ВГМУ им. Н.Н. Бурденко (архив), учебные глоссарии и Wikidata (CC0).
 
 Каждая структура хранится как «концепт + сторона». Сторона определяется по геометрии,
 а не по имени: в исходнике многие левые кости — зеркальные копии с именем правой.
@@ -45,26 +77,26 @@ BodyParts3D. Термины: [FIPAT Terminologia Anatomica 2](https://fipat.libr
 ## Конвейер
 
 ```bash
-node pipeline/01_select.js      # разобрать инвентарь Z-Anatomy, определить стороны
-node pipeline/03_export.py      # (Blender) экспорт систем в glTF + _sid/_tis
-node pipeline/06_seed_terms.js  # черновой русско-латинский глоссарий
-node pipeline/08_parse_ru_dict.js
-node pipeline/07_merge_ta2.js   # свести латынь TA2 + русский
-node pipeline/05_build_terms.js # terms.json
-node pipeline/04_build_catalog.js
-```
-
-Экспорт одной системы:
-
-```bash
-blender --background --factory-startup --python pipeline/03_export.py -- --system=osteology --meshopt
+node pipeline/01_select.js       # инвентарь Z-Anatomy, определение сторон
+blender --background --python pipeline/03_export.py -- --system=osteology --meshopt
+node pipeline/10_fetch_vgmu.js   # методички ВГМУ из веб-архива
+node pipeline/11_pdf_to_text.js  # PDF -> текст (с исправлением кодировки)
+node pipeline/12_parse_vgmu_terms.js  # термин-листы «русский — латинский» -> CSV
+node pipeline/08_parse_ru_dict.js     # учебные глоссарии -> CSV
+node pipeline/06_seed_terms.js        # ручной черновик по костям
+node pipeline/07_merge_ta2.js         # латынь TA2 + русский из всех источников
+node pipeline/05_build_terms.js       # terms.json
+node pipeline/04_build_catalog.js     # catalog.json + копирование glb в public
 ```
 
 ## Статус терминов
 
-Латынь покрывает ~65 % концептов, русский — ~36 %. Оставшиеся показываются
-по-английски. Каждая запись помечена `reviewed=false` до проверки преподавателем —
-это черновик, а не готовый справочник.
+- Латынь: **90 %** структур (источник — TA2, авторитетный).
+- Русский: **47 %** (методички ВГМУ, учебные глоссарии, Wikidata).
+- Остальное показывается по-английски, в карточке есть пометка «черновик».
+
+Точность: латынь из TA2 можно считать надёжной; русские названия требуют вычитки —
+для этого в приложении есть форма правки, а правки хранятся в отдельной базе.
 
 ## Ограничения
 

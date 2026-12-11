@@ -101,8 +101,9 @@ if (fs.existsSync(LEXICON)) {
 }
 console.log('lexicon keys', lexExact.size);
 
-// ---------- TA2 table (latin -> id)
+// ---------- TA2 table (latin -> id) and (english -> {latin,id})
 const ta2ByLatin = new Map();
+const ta2ByEn = new Map();
 if (fs.existsSync(TA2_CSV)) {
   const lines = fs.readFileSync(TA2_CSV, 'utf8').trim().split(/\r?\n/).slice(1);
   for (const line of lines) {
@@ -110,10 +111,15 @@ if (fs.existsSync(TA2_CSV)) {
     const id = c[0];
     const latin = c[11];
     if (!latin) continue;
-    ta2ByLatin.set(normLa(latin), { id, latin: titleLatin(latin) });
+    const entry = { id, latin: titleLatin(latin) };
+    ta2ByLatin.set(normLa(latin), entry);
+    for (const en of [c[13], c[14], ...(c[15] || '').split(';')]) {
+      const k = normEn(en || '');
+      if (k && !ta2ByEn.has(k)) ta2ByEn.set(k, entry);
+    }
   }
 }
-console.log('ta2 terms', ta2ByLatin.size);
+console.log('ta2 terms', ta2ByLatin.size, '/ english', ta2ByEn.size);
 
 // ---------- russian (wikidata, by latin and by english)
 const ruByLatin = new Map();
@@ -144,6 +150,18 @@ if (fs.existsSync(RU_DICT)) {
 }
 console.log('russian dictionary', ruDict.size);
 
+// ---------- VGMU department term lists (the authority for wording)
+const ruVgmu = new Map();
+const VGMU_DICT = path.join(ROOT, 'data/terms/_vgmu.csv');
+if (fs.existsSync(VGMU_DICT)) {
+  const lines = fs.readFileSync(VGMU_DICT, 'utf8').trim().split(/\r?\n/).slice(1);
+  for (const line of lines) {
+    const c = line.split(';');
+    if (c[0] && c[2]) ruVgmu.set(c[0].trim(), c[2].trim());
+  }
+}
+console.log('vgmu terms', ruVgmu.size);
+
 // ---------- hand written drafts
 const seed = new Map();
 if (fs.existsSync(SEED)) {
@@ -168,35 +186,93 @@ for (const f of fs.readdirSync(SYSTEMS).filter((f) => f.endsWith('.json'))) {
 }
 console.log('concepts in model', concepts.size);
 
-function matchLexicon(concept) {
-  const k = normEn(concept);
-  if (!k) return null;
-  if (lexExact.has(k)) return lexExact.get(k);
+// qualifiers that Z-Anatomy adds to muscle parts but TA2 does not use as a head term
+const QUALIFIER_PREFIXES = [
+  'long head of ', 'short head of ', 'medial head of ', 'lateral head of ',
+  'transverse head of ', 'oblique head of ', 'scapular part of ', 'clavicular part of ',
+  'humeral part of ', 'sternal part of ', 'costal part of ', 'vertebral part of ',
+  'superficial part of ', 'deep part of ', 'ascending part of ', 'descending part of ',
+  'transverse part of ', 'oblique part of ', 'anterior part of ', 'posterior part of ',
+  'medial part of ', 'lateral part of ', 'inferior part of ', 'superior part of ',
+];
 
-  // fuzzy over lexicon keys
-  let best = null;
-  let bestD = Infinity;
-  for (const key of lexKeys) {
-    if (Math.abs(key.length - k.length) > 6) continue;
-    const d = levenshtein(k, key);
-    if (d < bestD) { bestD = d; best = key; }
-    if (d === 1) break;
+function stripQualifiers(k) {
+  let t = k;
+  for (const p of QUALIFIER_PREFIXES) {
+    if (t.startsWith(p)) { t = t.slice(p.length); break; }
   }
-  if (best && bestD <= 2) return lexExact.get(best);
+  return t.trim();
+}
 
-  // token-subset: "scapular part of deltoid" should find "deltoid"
-  const kt = new Set(k.split(' ').filter(Boolean));
-  let bestScore = 0;
-  let bestKey = null;
-  for (const key of lexKeys) {
-    const lt = key.split(' ').filter(Boolean);
-    if (lt.length < 1) continue;
-    let inter = 0;
-    for (const t of lt) if (kt.has(t)) inter++;
-    const jacc = inter / (kt.size + lt.size - inter);
-    if (jacc > bestScore) { bestScore = jacc; bestKey = key; }
+const PLURALS = [
+  ['arteries', 'artery'], ['veins', 'vein'], ['nerves', 'nerve'], ['muscles', 'muscle'],
+  ['ligaments', 'ligament'], ['bones', 'bone'], ['branches', 'branch'], ['rami', 'ramus'],
+  ['ganglia', 'ganglion'], ['cartilages', 'cartilage'], ['glands', 'gland'], ['nuclei', 'nucleus'],
+];
+
+function singularVariants(k) {
+  const out = [];
+  for (const [pl, sg] of PLURALS) {
+    if (new RegExp(`\\b${pl}\\b`).test(k)) out.push(k.replace(new RegExp(`\\b${pl}\\b`, 'g'), sg));
   }
-  if (bestKey && bestScore >= 0.72) return lexExact.get(bestKey);
+  return out;
+}
+
+const HOW = {};
+
+function resolveLatin(concept) {
+  const raw = normEn(concept);
+  if (!raw) return null;
+  const variants = new Set([raw]);
+  const dash = raw.split(' - ').shift();
+  if (dash && dash !== raw) variants.add(dash.trim());
+  const base = raw.split(/[-–—]/).shift();
+  if (base && base !== raw) variants.add(base.trim());
+  for (const v of [...variants]) {
+    const stripped = stripQualifiers(v);
+    if (stripped && stripped !== v) variants.add(stripped);
+  }
+  for (const v of [...variants]) for (const sv of singularVariants(v)) variants.add(sv);
+
+  // 1. exact against the Z-Anatomy lexicon and TA2 english
+  for (const v of variants) {
+    if (lexExact.has(v)) return { latin: lexExact.get(v), how: 'lex-exact' };
+    if (ta2ByEn.has(v)) {
+      const hit = ta2ByEn.get(v);
+      return { latin: hit.latin, id: hit.id, how: 'ta2-exact' };
+    }
+  }
+
+  // 2. small edit distance against the lexicon
+  for (const v of variants) {
+    if (v.length < 4) continue;
+    let best = null;
+    let bestD = Infinity;
+    for (const key of lexKeys) {
+      if (Math.abs(key.length - v.length) > 3) continue;
+      const d = levenshtein(v, key);
+      if (d < bestD) { bestD = d; best = key; }
+      if (d === 1) break;
+    }
+    if (best && bestD <= 2) return { latin: lexExact.get(best), how: 'lex-fuzzy' };
+  }
+
+  // 3. token subset against the lexicon
+  for (const v of variants) {
+    const kt = new Set(v.split(' ').filter(Boolean));
+    if (!kt.size) continue;
+    let bestScore = 0;
+    let bestKey = null;
+    for (const key of lexKeys) {
+      const lt = key.split(' ').filter(Boolean);
+      let inter = 0;
+      for (const t of lt) if (kt.has(t)) inter++;
+      const jacc = inter / (kt.size + lt.size - inter);
+      if (jacc > bestScore) { bestScore = jacc; bestKey = key; }
+    }
+    if (bestKey && bestScore >= 0.8) return { latin: lexExact.get(bestKey), how: 'lex-subset' };
+  }
+
   return null;
 }
 
@@ -206,29 +282,64 @@ let withTa2 = 0;
 let ruSeed = 0;
 let ruWiki = 0;
 let ruDictHit = 0;
+let ruVgmuHit = 0;
+let insertionComposed = 0;
+
+// "Abductor hallucis on medial process of calcaneal tuberosity" and
+// "Deltoid muscle-Humeral insertion" both describe a muscle attachment.
+function musclePartFor(concept) {
+  const m1 = concept.match(/^(.+?)\s+on\s+/i);
+  if (m1) return m1[1].trim();
+  const m2 = concept.match(/^(.+?)[-–—]/);
+  if (m2 && /insertion|origin|attachement/i.test(concept)) return m2[1].trim();
+  return null;
+}
 
 for (const [concept, info] of [...concepts.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
   const s = seed.get(concept);
   let latin = '';
-  const lx = matchLexicon(concept);
-  if (lx) { latin = titleLatin(lx); latinLex++; }
+  let ta2id = '';
+  const hit = resolveLatin(concept);
+  if (hit) {
+    latin = titleLatin(hit.latin);
+    ta2id = hit.id || '';
+    HOW[hit.how] = (HOW[hit.how] || 0) + 1;
+  }
   if (!latin && s?.latin) latin = s.latin;
 
-  let ta2id = '';
-  if (latin) {
-    const hit = ta2ByLatin.get(normLa(latin));
-    if (hit) { ta2id = hit.id; withTa2++; }
+  if (latin && !ta2id) {
+    const byLatin = ta2ByLatin.get(normLa(latin));
+    if (byLatin) { ta2id = byLatin.id; withTa2++; }
+  } else if (ta2id) {
+    withTa2++;
   }
 
   let ru = '';
   if (s?.ru) { ru = s.ru; ruSeed++; }
   else if (latin) {
-    ru = ruDict.get(normLa(latin)) || ruByLatin.get(normLa(latin)) || ruByEn.get(normEn(concept)) || '';
+    const key = normLa(latin);
+    ru = ruVgmu.get(key) || ruDict.get(key) || ruByLatin.get(key) || ruByEn.get(normEn(concept)) || '';
     if (ru) {
-      if (ruDict.has(normLa(latin))) ruDictHit++;
+      if (ruVgmu.has(key)) ruVgmuHit++;
+      else if (ruDict.has(key)) ruDictHit++;
       else ruWiki++;
     }
   }
+
+  // muscle attachment patches: name them after the muscle they belong to
+  if (!latin || !ru) {
+    const mp = musclePartFor(concept);
+    if (mp) {
+      const sub = resolveLatin(mp);
+      if (sub?.latin) {
+        if (!latin) latin = titleLatin(sub.latin);
+        const subRu = seed.get(mp)?.ru || ruDict.get(normLa(sub.latin)) || ruByLatin.get(normLa(sub.latin)) || ruByEn.get(normEn(mp)) || '';
+        if (!ru && subRu) { ru = `Прикрепление: ${subRu.charAt(0).toLowerCase()}${subRu.slice(1)}`; insertionComposed++; }
+      }
+    }
+  }
+
+  if (ru) ru = ru.charAt(0).toUpperCase() + ru.slice(1);
 
   rows.push({ concept, latin, ru, ta2: ta2id, tris: info.tris });
 }
@@ -245,6 +356,7 @@ console.log(`latin   ${withLatin} (${pct(withLatin, rows.length)})`);
 console.log(`ta2 id  ${withTa2} (${pct(withTa2, rows.length)})`);
 console.log(`russian ${withRu} (${pct(withRu, rows.length)}) — seed ${ruSeed}, dictionary ${ruDictHit}, wikidata ${ruWiki}`);
 console.log(`wrote ${OUT}`);
+console.log('match strategies', HOW);
 
 const missing = rows.filter((r) => !r.latin).sort((a, b) => b.tris - a.tris);
 console.log(`\nno latin: ${missing.length}; biggest:`);

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AnatomyViewer, type InstanceMeta } from './viewer/AnatomyViewer';
 import { SYSTEMS, tissueOf } from './palette';
+import CorrectionForm from './ui/CorrectionForm';
 
 type Progress = { done: number; total: number; label: string };
 
@@ -25,6 +26,7 @@ export default function App() {
   const [panelOpen, setPanelOpen] = useState(true);
   const [loadingSys, setLoadingSys] = useState<Record<string, boolean>>({});
   const [hover, setHover] = useState<{ inst: InstanceMeta; x: number; y: number } | null>(null);
+  const [overridesCount, setOverridesCount] = useState(0);
   const visibleRef = useRef<Record<string, boolean>>({});
 
   // --- init viewer
@@ -95,6 +97,24 @@ export default function App() {
       }
       const qParam = params.get('q');
       if (qParam) setQuery(qParam);
+
+      // terminology corrections made in the app take priority over the bundled drafts
+      try {
+        const res = await fetch('/api/terms/overrides');
+        if (res.ok) {
+          const data = (await res.json()) as { concepts?: Record<string, { ru?: string; latin?: string }> };
+          const concepts = data.concepts ?? {};
+          const count = Object.keys(concepts).length;
+          if (count) {
+            viewer.applyTermOverrides(concepts);
+            setInstances((prev) => prev.map((i) => ({ ...i, ...(concepts[i.concept] ?? {}) })));
+            setSelected((prev) => (prev && concepts[prev.concept] ? { ...prev, ...concepts[prev.concept] } : prev));
+            setOverridesCount(count);
+          }
+        }
+      } catch {
+        /* API optional: the atlas works without it */
+      }
     });
 
     return () => {
@@ -347,6 +367,17 @@ export default function App() {
                   {isolate ? 'Показать всё' : 'Только эта структура'}
                 </button>
               </div>
+
+              <CorrectionForm
+                inst={selected}
+                onApplied={(concept, patch) => {
+                  viewerRef.current?.applyTermOverrides({ [concept]: patch });
+                  setInstances((prev) => prev.map((i) => (i.concept === concept ? { ...i, ...patch } : i)));
+                  setSelected((prev) => (prev && prev.concept === concept ? { ...prev, ...patch } : prev));
+                  setOverridesCount((c) => c + 1);
+                }}
+              />
+              <div className="card-draft">Название — черновик: проверьте по методичке</div>
             </div>
           )}
         </div>
@@ -355,6 +386,7 @@ export default function App() {
       <footer className="statusbar">
         <span>{stats.tris.toLocaleString('ru-RU')} треугольников</span>
         <span>{stats.mb.toFixed(1)} МБ моделей</span>
+        {overridesCount > 0 && <span className="corrections-live">правок: {overridesCount}</span>}
         <span className="grow" />
         <span className="hint">ЛКМ — вращать · колесо — зум · ПКМ — сдвиг · клик — выбрать структуру</span>
       </footer>

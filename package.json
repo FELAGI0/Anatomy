@@ -6,5 +6,8 @@
     "dev": "pnpm --filter @anatomi/web dev",
     "build": "pnpm --filter @anatomi/web build",
     "preview": "pnpm --filter @anatomi/web preview"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^6.5.438"
   }
 }
