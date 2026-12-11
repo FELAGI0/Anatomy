@@ -88,6 +88,11 @@ async function main() {
     await cdp.send('Page.navigate', { url: args[0] });
     await new Promise((r) => setTimeout(r, 500));
     console.log('navigated');
+  } else if (cmd === 'text') {
+    const text = args.join(' ');
+    await cdp.send('Runtime.evaluate', { expression: `document.querySelector('${process.env.TEXT_SELECTOR || '.search input'}')?.focus()` });
+    await cdp.send('Input.insertText', { text });
+    console.log('typed', text);
   } else if (cmd === 'click') {
     const [x, y] = args.map(Number);
     await cdp.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y, buttons: 0 });
