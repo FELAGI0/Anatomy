@@ -27,6 +27,7 @@ export default function App() {
   const [loadingSys, setLoadingSys] = useState<Record<string, boolean>>({});
   const [hover, setHover] = useState<{ inst: InstanceMeta; x: number; y: number } | null>(null);
   const [overridesCount, setOverridesCount] = useState(0);
+  const [loadError, setLoadError] = useState<string | null>(null);
   const visibleRef = useRef<Record<string, boolean>>({});
 
   // --- init viewer
@@ -115,6 +116,10 @@ export default function App() {
       } catch {
         /* API optional: the atlas works without it */
       }
+    }).catch((err) => {
+      console.error('load failed', err);
+      setProgress(null);
+      setLoadError('Не удалось загрузить модель. Проверьте соединение и обновите страницу.');
     });
 
     return () => {
@@ -289,6 +294,15 @@ export default function App() {
               <div className="loader-bar">
                 <div style={{ width: `${(progress.done / Math.max(progress.total, 1)) * 100}%` }} />
               </div>
+            </div>
+          )}
+
+          {loadError && (
+            <div className="loader">
+              <div className="loader-error">{loadError}</div>
+              <button className="primary" onClick={() => window.location.reload()}>
+                Обновить
+              </button>
             </div>
           )}
 

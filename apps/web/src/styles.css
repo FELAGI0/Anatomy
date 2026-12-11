@@ -617,6 +617,14 @@ button {
   transition: width 0.25s;
 }
 
+.loader-error {
+  max-width: 380px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #e0a0a0;
+}
+
 .corr-toggle {
   margin-top: 10px;
   height: 30px;
