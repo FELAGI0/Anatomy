@@ -89,6 +89,21 @@ node pipeline/05_build_terms.js       # terms.json
 node pipeline/04_build_catalog.js     # catalog.json + копирование glb в public
 ```
 
+## Вычитка терминов
+
+Быстрый путь — в приложении: карточка структуры → «✎ Предложить правку».
+Массовый путь — таблицей:
+
+```bash
+node pipeline/13_export_review.js        # data/review/review.csv (отсортировано по значимости)
+# заполнить ru/latin в Excel или LibreOffice, сохранить как data/review/reviewed.csv
+node pipeline/14_import_review.js        # -> data/terms/reviewed.csv (reviewed=true)
+node pipeline/05_build_terms.js
+node pipeline/04_build_catalog.js
+```
+
+Сейчас в листе 1219 строк: без русского — 607, без латыни — 107.
+
 ## Статус терминов
 
 - Латынь: **90 %** структур (источник — TA2, авторитетный).
