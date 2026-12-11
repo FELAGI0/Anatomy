@@ -63,8 +63,15 @@ REMOTE=root@<IP> SITE_ADDRESS=:80 ./infra/deploy.sh --first
 
 ```bash
 curl -s https://atlas.example.ru/api/health     # {"ok":true,...}
-curl -sI https://atlas.example.ru/data/models/skeleton.glb | head -3
 ```
+
+Полная проверка живого сайта (браузер, клики, поиск, слои):
+
+```bash
+node tools/acceptance.js https://atlas.example.ru
+```
+
+Должно быть `11/11 проверок пройдено` и код возврата 0.
 
 Откройте сайт в браузере: должен загрузиться скелет, работать клик по костям и поиск.
 

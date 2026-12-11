@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "pnpm --filter @anatomi/web dev",
     "build": "pnpm --filter @anatomi/web build",
-    "preview": "pnpm --filter @anatomi/web preview"
+    "preview": "pnpm --filter @anatomi/web preview",
+    "accept": "node tools/acceptance.js http://127.0.0.1:5173",
+    "validate": "node pipeline/15_validate.js"
   },
   "devDependencies": {
     "pdfjs-dist": "^6.5.438"
