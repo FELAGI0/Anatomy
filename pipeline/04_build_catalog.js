@@ -1,0 +1,99 @@
+// Merge per-system export metadata into the app catalog and copy the models.
+// Blender is Z-up, glTF export is Y-up: y' = z, z' = -y.
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = 'D:/Anatomi';
+const META_DIR = path.join(ROOT, 'data/systems');
+const MODEL_DIR = path.join(ROOT, 'data/models');
+const OUT_DIR = path.join(ROOT, 'apps/web/public/data');
+const OUT_MODELS = path.join(OUT_DIR, 'models');
+
+const SYSTEM_TO_APP = {
+  osteology: 'skeleton',
+  arthrology: 'joints',
+  insertions: 'insertions',
+  muscular: 'muscles',
+  cardiovascular: 'vessels',
+  nervous: 'nervous',
+  visceral: 'viscera',
+  regions: 'regions',
+};
+
+function toYUp(min, max) {
+  return {
+    bbMin: [min[0], min[2], -max[1]],
+    bbMax: [max[0], max[2], -min[1]],
+  };
+}
+
+fs.mkdirSync(OUT_MODELS, { recursive: true });
+
+let terms = {};
+const termsPath = path.join(ROOT, 'data/terms.json');
+if (fs.existsSync(termsPath)) {
+  terms = JSON.parse(fs.readFileSync(termsPath, 'utf8'));
+  console.log('terms entries:', Object.keys(terms).length);
+}
+
+const systems = [];
+const instances = [];
+
+const files = fs.existsSync(META_DIR) ? fs.readdirSync(META_DIR).filter((f) => f.endsWith('.json')) : [];
+for (const f of files) {
+  const meta = JSON.parse(fs.readFileSync(path.join(META_DIR, f), 'utf8'));
+  const appId = SYSTEM_TO_APP[meta.system] || meta.system;
+  const glbSrc = path.join(MODEL_DIR, meta.file);
+  if (!fs.existsSync(glbSrc)) {
+    console.log('missing glb for', meta.system, meta.file);
+    continue;
+  }
+  fs.copyFileSync(glbSrc, path.join(OUT_MODELS, meta.file));
+  systems.push({
+    id: appId,
+    file: meta.file,
+    tris: meta.tris,
+    verts: meta.verts,
+    bytes: fs.statSync(glbSrc).size,
+    count: meta.instances.length,
+  });
+  for (const inst of meta.instances) {
+    const { bbMin, bbMax } = toYUp(inst.bbMin, inst.bbMax);
+    const concept = inst.concept ?? inst.name;
+    const t = terms[concept] || terms[inst.name] || {};
+    instances.push({
+      sid: inst.sid,
+      key: inst.key ?? inst.name,
+      concept,
+      side: inst.side ?? 'm',
+      name: inst.name ?? concept,
+      system: appId,
+      materials: inst.materials,
+      parts: inst.parts,
+      srcTris: inst.srcTris,
+      bbMin,
+      bbMax,
+      latin: t.latin,
+      ru: t.ru,
+      ta2: t.ta2,
+      reviewed: t.reviewed ?? false,
+    });
+  }
+}
+
+instances.sort((a, b) => a.sid - b.sid);
+
+const catalog = {
+  generatedAt: new Date().toISOString(),
+  totalTris: systems.reduce((s, x) => s + x.tris, 0),
+  totalBytes: systems.reduce((s, x) => s + x.bytes, 0),
+  systems,
+  instances,
+};
+fs.mkdirSync(OUT_DIR, { recursive: true });
+fs.writeFileSync(path.join(OUT_DIR, 'catalog.json'), JSON.stringify(catalog));
+
+console.log('systems:', systems.length);
+systems.forEach((s) => console.log(`  ${s.id.padEnd(12)} ${String(s.count).padStart(5)} inst ${String(s.tris).padStart(9)} tris ${(s.bytes / 1e6).toFixed(2)} MB`));
+console.log('instances:', instances.length);
+console.log('total', (catalog.totalBytes / 1e6).toFixed(1), 'MB', (catalog.totalTris / 1e6).toFixed(2), 'M tris');

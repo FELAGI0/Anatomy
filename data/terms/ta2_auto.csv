@@ -1,0 +1,695 @@
+concept;latin;ru;ta2;source;reviewed
+10th rib;Decima costa;X ребро;;auto;false
+11-Upper medial incisor;Dens incisivus medialis superior;Медиальный верхний резец;;auto;false
+11th rib;Undecima costa;XI ребро;;auto;false
+12-Upper lateral incisor;Dens incisivus lateralis superior;Латеральный верхний резец;;auto;false
+12th rib;Duodecima costa;XII ребро;;auto;false
+13-Upper canine;Dens caninus superior;Верхний клык;;auto;false
+14-Upper first premolar;Dens praemolaris primus superior;Первый верхний премоляр;;auto;false
+15-Upper second premolar;Dens praemolaris secundus superior;Второй верхний премоляр;;auto;false
+16-Upper first molar;Dens molaris primus superior;Первый верхний моляр;;auto;false
+17-Upper second molar;Dens molaris secundus superior;Второй верхний моляр;;auto;false
+1st costal cartilage;Cartilago costalis I;Реберный хрящ I;;auto;false
+1st metacarpal bone;Os primum metarcapi;Пястная кость I;;auto;false
+1st metatarsal bone;Os primum metatarsi;Плюсневая кость I;1500;auto;false
+1st rib;Costa prima;I ребро;1107;auto;false
+2d costal cartilage;Cartilago costalis II;Реберный хрящ II;;auto;false
+2d metacarpal bone;Os secundum metacarpi;Пястная кость II;;auto;false
+2d metatarsal bone;Os secundum metatarsi;Плюсневая кость II;;auto;false
+2d rib;Costa secunda;II ребро;1111;auto;false
+31-Lower medial incisor;Dens incisivus medialis inferior;Медиальный нижний резец;;auto;false
+32-Lower lateral incisor;Dens incisivus lateralis inferior;Латеральный нижний резец;;auto;false
+33-Lower canine;Dens caninus inferior;Нижний клык;;auto;false
+34-Lower first premolar;Dens praemolaris primus inferior;Первый нижний премоляр;;auto;false
+35-Lower second premolar;Dens praemolaris secundus inferior;Второй нижний премоляр;;auto;false
+36-Lower first molar;Dens molaris primus inferior;Первый нижний моляр;;auto;false
+37-Lower second molar;Dens molaris secundus inferior;Второй нижний моляр;;auto;false
+3d costal cartilage;Cartilago costalis III;Реберный хрящ III;;auto;false
+3d metacarpal bone;Os tertium metacarpi;Пястная кость III;1269;auto;false
+3rd metatarsal bone;Os tertium metatarsi;;;auto;false
+3rd rib;Tertia costa;;;auto;false
+4th costal cartilage;Cartilago costalis IV;Реберный хрящ IV;;auto;false
+4th metacarpal bone;Os quartum metacarpi;Пястная кость IV;;auto;false
+4th metatarsal bone;Os quatum metatarsi;Плюсневая кость IV;;auto;false
+4th rib;Quarta costa;IV ребро;;auto;false
+5th costal cartilage;Cartilago costalis V;Реберный хрящ V;;auto;false
+5th metacarpal bone;Os quintum metacarpi;Пястная кость V;;auto;false
+5th metatarsal bone;Os quintum metatarsi;Плюсневая кость V;1502;auto;false
+5th rib;Quinta costa;V ребро;;auto;false
+6th costal cartilage;Cartilago costalis VI;Реберный хрящ VI;;auto;false
+6th rib;Sexta costa;VI ребро;;auto;false
+7th costal cartilage;Cartilago costalis VII;Реберный хрящ VII;;auto;false
+7th rib;Septima costa;VII ребро;;auto;false
+8th rib;Octava costa;VIII ребро;;auto;false
+9th rib;Nona costa;IX ребро;;auto;false
+Abdominal part of pectoralis major muscle;(Pars abdominalis musculi pectoralis majoris);;2304;auto;false
+Abductor digiti minimi;;;;auto;false
+Abductor digiti minimi of foot;Abductor digiti minimi pedis;мышца, отводящая мизинец стопы;2679;auto;false
+Abductor digiti minimi of foot on 5th proximal phalanx;;;;auto;false
+Abductor digiti minimi-Insertion;;;;auto;false
+Abductor hallucis;Abductor hallucis;мышца, отводящая большой палец стопы;2672;auto;false
+Abductor hallucis on medial process of calcaneal tuberosity;;;;auto;false
+Abductor hallucis on proximal phalanx of 1st finger;;;;auto;false
+Abductor pollicis brevis;Abductor brevis pollicis;Короткая мышца, отводящая большой палец кисти;2521;auto;false
+Abductor pollicis longus-Insertion;;;;auto;false
+Abductor pollicis longus-Radioulnar insertion;;;;auto;false
+Acromial head of deltoid muscle-Scapular insertion;;;;auto;false
+Acromial part of deltoid muscle;Pars acromialis musculi deltoidei;;2454;auto;false
+Acromioclavicular joint's capsule*;;;;auto;false
+Acromioclavicular ligament;Ligamentum acromioclaviculare;;1745;auto;false
+Adductor brevis;Adductor brevis;Короткая приводящая мышца;2629;auto;false
+Adductor longus;Adductor longus;Длинная приводящая мышца;2628;auto;false
+Adductor longus on medial surface of femur;;;;auto;false
+Adductor longus-Pubic insertion;;;;auto;false
+Adductor magnus;Adductor magnus;большая приводящая мышца;2630;auto;false
+Adductor magnus on medial lip of linea aspera;;;;auto;false
+Adductor magnus-Ischiatic insertion;;;;auto;false
+Adductor minimus;(Adductor minimus);;2632;auto;false
+Adductor pollicis brevis-Ending;;;;auto;false
+Adductor pollicis brevis-Insertion;;;;auto;false
+Adductor pollicis longus;Abductor longus pollicis;;2517;auto;false
+Anconeus muscle;Musculus anconeus;локтевая мышца;2510;auto;false
+Anconeus muscle-Humeral insertion;;;;auto;false
+Anconeus muscle-Ulnar insertion;;;;auto;false
+Annular ligament of radius;Ligamentum anulare radii;Кольцевая связка лучевой кости;1778;auto;false
+Anterior belly of digastric muscle;Venter anterior musculi digastrici;;2161;auto;false
+Anterior sternoclavicular ligament;Ligamentum sternoclaviculare anterius;;1754;auto;false
+Articular capsule of elbow;;;;auto;false
+Articular capsule of glenohumeral joint;Capsula articularis articulatio glenohumeralis;;;auto;false
+Articular capsule of sternoclavicular joint*;Capsula articularis articuli sternoclavicularis;;;auto;false
+Articular capsule of wrist;;;;auto;false
+Articular capsules of distal interphalangeal joints*;Capsulae articulareae articulationes interphalangeae distalis;;;auto;false
+Articular capsules of metacarpophalangeal joints*;Capsulae articulariae articulationes metacarpophalnageae;;;auto;false
+Articular capsules of proximal interphalangeal joints*;Capsulae articulareae art. interphalangeae proximalis;;;auto;false
+Articular cartilages of humerus;;;;auto;false
+Articular disc of acromioclavicular joint;Discus articulationis acromioclavicularis;;1746;auto;false
+Articular disc of distal radio-ulnar joint;Discus articulationis radioulnaris distalis;;1782;auto;false
+Articular disc of sternoclavicular joint;Discus articulationis sternoclavicularis;;1751;auto;false
+Articular surface of scapula;;;;auto;false
+Ascending part of trapezius muscle;Pars ascendens musculi trapezii;;2229;auto;false
+Ascending part of trapezius muscle-Acromial insertion;;;;auto;false
+Ascending part of trapezius muscle-Clavicular insertion;;;;auto;false
+Ascending part of trapezius muscle-Spinal insertion;;;;auto;false
+Biceps brachii muscle-Radial insertion;;;;auto;false
+Body of sternum;Corpus sterni;Тело грудины;1134;auto;false
+Brachialis anterior muscle-Humeral insertion;;;;auto;false
+Brachialis muscle;Musculus brachialis;плечевая мышца;2469;auto;false
+Brachialis muscle-Ulnar insertion;;;;auto;false
+Brachioradialis muscle;Musculus brachioradialis;плечелучевая мышца;2496;auto;false
+Bracioradialis muscle-Humeral insertion;;;;auto;false
+Bucinator;Bucinator;;2086;auto;false
+C1;Atlas;Атлант (I шейный позвонок);1038;auto;false
+C2;Axis;Осевой позвонок (II шейный);1050;auto;false
+C3;Vertebra cervicalis;Шейный позвонок;1032;auto;false
+C4;Vertebra cervicalis;Шейный позвонок;1032;auto;false
+C5;Vertebra cervicalis;Шейный позвонок;1032;auto;false
+C6;Vertebra cervicalis;Шейный позвонок;1032;auto;false
+C7;Vertebra cervicalis;Шейный позвонок;1032;auto;false
+Calcaneal tendon;Tendo calcaneus;;2662;auto;false
+Calcaneus;Calcaneus;Пяточная кость;1468;auto;false
+Capitate bone;Os capitatum;Головчатая кость;1258;auto;false
+Capitohamate interosseus ligament;Ligamentum capitohamatum interosseum;;1821;auto;false
+Clavicle;Clavicula;Ключица;1168;auto;false
+Clavicular head of pectoralis major muscle;Pars clavicularis musculi pectoralis majoris;;2302;auto;false
+Clavicular part of deltoid muscle;Pars clavicularis musculi deltoidei;;2453;auto;false
+Clavicular part of deltoid muscle-Clavicular insertion;;;;auto;false
+Coccygeus muscle;Musculus coccygeus;;2412;auto;false
+Collateral interphalangeal ligaments of hand;Ligamenta interphalangea collateralia manus;;1843;auto;false
+Collateral metacarpophalangeal ligaments;Ligamenta metacarpophalangea collateralia;;1836;auto;false
+Common extensor tendon;Tendo extensorius communis;;2498;auto;false
+Common flexor tendon;Tendo flexorius communis;;2489;auto;false
+Common tendinous ring;Anulus tendineus communis;;2047;auto;false
+Conoid ligament;Ligamentum conoideum;;1749;auto;false
+Coraco-acromial ligament;Ligamentum coracoacromiale;;1740;auto;false
+Coracobrachialis muscle;Musculus coracobrachialis;Клювовидно-плечевая мышца;2468;auto;false
+Coracohumeral ligament;Ligamentum coracohumerale;;1770;auto;false
+Coracoradialis muscle-Humeral insertion;;;;auto;false
+Cornea;Cornea;Роговица;6744;auto;false
+Corrugator supercilii;Musculus corrugator supercilii;мышца, сморщивающая бровь;2071;auto;false
+Costoclavicular ligament;Ligamentum costoclaviculare;;1756;auto;false
+Cuboid bone;Os cuboideum;Кубовидная кость;1489;auto;false
+Deep head of flexor pollicis brevis;Caput profundum flexoris brevis pollicis;;2524;auto;false
+Deep head of flexor pollicis brevis on 1st metacarpal bone;;;;auto;false
+Deep head of flexor pollicis brevis on tubercle of trapeziu;;;;auto;false
+Deep head of flexor pollicis brevis on tubercle of trapezium;;;;auto;false
+Deep head of prontaor teres muscle;Caput profundum pronatoris teretis;;2480;auto;false
+Deep part of masseter;Pars profunda masseteris;;2107;auto;false
+Deep transverse metacarpal ligament;Ligamentum metacarpeum transversum profundum;;1838;auto;false
+Deltoid muscle-Humeral insertion;;;;auto;false
+Depressor anguli oris;Depressor anguli oris;Мышца, опускающая угол рта;2076;auto;false
+Depressor labii superioris;;;;auto;false
+Depressor septi nasi;Depressor septi nasi;мышца, опускающая перегородку носа;2065;auto;false
+Descending part of trapezius muscle;Pars descendens musculi trapezii;;2227;auto;false
+Diaphragm;Diaphragma;диафрагма;2327;auto;false
+Distal phalanx of 1st finger;;;;auto;false
+Distal phalanx of 1st finger of foot;Phalanx distalis primum digitorum pedis;;;auto;false
+Distal phalanx of 2d finger;;;;auto;false
+Distal phalanx of 2d finger of foot;Phalanx distalis secundum digitorum pedis;;;auto;false
+Distal phalanx of 3d finger;;;;auto;false
+Distal phalanx of 3rd finger of foot;Phalanx distalis tertium digitorum pedis;;;auto;false
+Distal phalanx of 4th finger;;;;auto;false
+Distal phalanx of 4th finger of foot;Phalanx distalis quartum digitorum pedis;;;auto;false
+Distal phalanx of 5th finger;;;;auto;false
+Distal phalanx of 5th finger of foot;Phalanx distalis quintum digitorum pedis;;;auto;false
+Distal phalanx of hand-1st finger;;;;auto;false
+Dorsal carpometacarpal ligaments;Ligamenta carpometacarpea dorsalia;;1828;auto;false
+Dorsal intercarpal ligaments;Ligamenta intercarpea dorsalia;;1806;auto;false
+Dorsal interossei muscles of foot;Musculi interossei dorsales pedis;тыльные межкостные мышцы;2686;auto;false
+dorsal interossei muscles of hand;Musculi interossei dorsales manus;Тыльные межкостные мышцы кисти;2533;auto;false
+Dorsal interosseus muscles d 3d metacarpal bone;;;;auto;false
+Dorsal interosseus muscles of 1st metacarpal bone;;;;auto;false
+Dorsal interosseus muscles of 2d metacarpal bone;;;;auto;false
+Dorsal interosseus muscles of 4th metacarpal bone;;;;auto;false
+Dorsal interosseus musclesof 5th metacarpal bone;;;;auto;false
+Dorsal metacarpal ligaments;Ligamenta metacarpea dorsalia;;1832;auto;false
+Dorsal parts of lateral intertransversarii lumborum muscles;Partes dors. musculorum intertransversariorum lat. lumborum;;;auto;false
+Dorsal radio-ulnar ligament;Ligamentum radioulnare dorsale;;1784;auto;false
+Dorsal radiocarpal ligament;Ligamentum radiocarpeum dorsale;;1787;auto;false
+Dorsal scaphotriquetral ligament;Ligamentum scaphotriquetrum dorsale;;1807;auto;false
+Dorsal ulnocarpal ligament;Ligamentum ulnocarpeum dorsale;;1794;auto;false
+Epicranial aponeurosis;Galea aponeurotica;;2059;auto;false
+Erector spinae muscles-Iliac insertions;;;;auto;false
+Ethmoid bone;Os ethmoideum;Решётчатая кость;721;auto;false
+Extensor carpi radialis brevis;Extensor radialis brevis carpi;Короткий лучевой разгибатель запястья;2499;auto;false
+Extensor carpi radialis longus;Extensor radialis longus carpi;длинный лучевой разгибатель запястья;2497;auto;false
+Extensor carpi radialis longus muscle-Humeral insertion;;;;auto;false
+Extensor carpi ulnaris-Ulnar insertion;;;;auto;false
+Extensor digiti minimi;Extensor digiti minimi;Разгибатель мизинца;2506;auto;false
+Extensor digitorum;Extensor digitorum;Разгибатель пальцев;2500;auto;false
+Extensor digitorum brevis;Extensor brevis digitorum;короткий разгибатель пальцев;2671;auto;false
+Extensor digitorum longus;Extensor longus digitorum;длинный разгибатель пальцев;2645;auto;false
+Extensor digitorum longus & brevis on 2d distal phalanx;;;;auto;false
+Extensor digitorum longus & brevis on 2d middle phalanx;;;;auto;false
+Extensor digitorum longus & brevis on 3d distal phalanx;;;;auto;false
+Extensor digitorum longus & brevis on 3d middle phalanx;;;;auto;false
+Extensor digitorum longus & brevis on 4th distal phalanx;;;;auto;false
+Extensor digitorum longus & brevis on 4th middle phalanx;;;;auto;false
+Extensor digitorum longus on fibula and interosseus membran;;;;auto;false
+Extensor digitorum longus on fibula and interosseus membrane;;;;auto;false
+Extensor digitorum longus on lat. surf of lat.condyle;;;;auto;false
+Extensor digitorum on 5th distal phalanx;;;;auto;false
+Extensor digitorum on 5th middle phalanx;;;;auto;false
+Extensor digitorum-distal phalanx-2d finger;;;;auto;false
+Extensor digitorum-middle phalanx-2d finger;;;;auto;false
+Extensor digitorum-middle phalanx-3d finger;;;;auto;false
+Extensor digitorum-middle phalanx-4th finger;;;;auto;false
+Extensor digitorum-middle phalanx-5th finger;;;;auto;false
+Extensor digitorum-proximal phalanx-3d finger;;;;auto;false
+Extensor digitorum-proximal phalanx-4th finger;;;;auto;false
+Extensor digitorum-proximal phalanx-5th finger;;;;auto;false
+Extensor digitorum&Extensor indicis-proximal phalanx;;;;auto;false
+Extensor hallucis brevis;Extensor brevis hallucis;Короткий разгибатель большого пальца стопы;2670;auto;false
+Extensor hallucis brevis on dorsal surface of calcaneus;;;;auto;false
+Extensor hallucis longus;Extensor longus hallucis;длинный разгибатель большого пальца;2650;auto;false
+Extensor hallucis longus on fibula and interosseus membrane;;;;auto;false
+Extensor indicis;Extensor indicis;Разгибатель указательного пальца;2515;auto;false
+Extensor indicis-Ulnar insertion;;;;auto;false
+Extensor pollicis brevis;Extensor brevis pollicis;Короткий разгибатель большого пальца кисти;2518;auto;false
+Extensor pollicis brevis-Ulnar insertion;;;;auto;false
+Extensor pollicis longus;Extensor longus pollicis;Длинный разгибатель большого пальца кисти;2516;auto;false
+Extensor pollicis longus-Ulnar insertion;;;;auto;false
+Extensor radialis brevis-Insertion;;;;auto;false
+Extensor radialis longus-Insertion;;;;auto;false
+External abdominal oblique;Musculus obliquus externus abdominis;Наружная косая мышца живота;2364;auto;false
+External abdominal oblique muscle-Iliac insertion;;;;auto;false
+External anal sphincter;Sphincter externus ani;Внешний сфинктер ануса;3020;auto;false
+External intercostal muscles;Musculi intercostales externi;Наружные межрёберные мышцы;2311;auto;false
+Fascia lata;Fascia lata;;2689;auto;false
+Femur;Os femoris;Бедренная кость;1360;auto;false
+Fibrous loop for intermediate digastric tendon*;;;;auto;false
+Fibula;Fibula;Малоберцовая кость;1427;auto;false
+Fibularis brevis;Musculus fibularis brevis;короткая малоберцовая мышца;2653;auto;false
+Fibularis brevis on lateral side of fibula;;;;auto;false
+Fibularis brevis on tuberosity of fifth metatarsal bone;;;;auto;false
+Fibularis longus;Musculus fibularis longus;длинная малоберцовая мышца;2652;auto;false
+Fibularis longus on lateral side of fibula;;;;auto;false
+Fibularis tertius;Musculus fibularis tertius;Третья малоберцовая мышца;2649;auto;false
+Fibularis tertius on tuberosity of fifth metatarsal bone;;;;auto;false
+Fibularis tertius-Origin;;;;auto;false
+Flexor carpi radialis;Flexor radialis carpi;Лучевой сгибатель запястья;2481;auto;false
+Flexor carpi ulnaris-Insertion;;;;auto;false
+Flexor digiti minimi of foot;Flexor digiti minimi pedis pedis;;;auto;false
+Flexor digiti minimi of foot on 5th proximal phalanx;;;;auto;false
+Flexor digiti minimi of hand;Flexor digiti minimi manus;;2530;auto;false
+Flexor digiti minimi on base of 5th proximal phalanx;;;;auto;false
+Flexor digiti minimi-Insertion;;;;auto;false
+Flexor digitorum brevis;Flexor brevis digitorum;Короткий сгибатель пальцев;2683;auto;false
+Flexor digitorum brevis on 2d medial phalanx;;;;auto;false
+Flexor digitorum brevis on 3d medial phalanx;;;;auto;false
+Flexor digitorum brevis on 5th medial phalanx;;;;auto;false
+Flexor digitorum brevis on medial process of calcaneal tube;;;;auto;false
+Flexor digitorum brevis on medial process of calcaneal tubero;;;;auto;false
+Flexor digitorum longus;Musculus flexor digitorum longus;длинный сгибатель пальцев;;auto;false
+Flexor digitorum longus on 1st distal phalanx;;;;auto;false
+Flexor digitorum longus on 2d distal phalanx;;;;auto;false
+Flexor digitorum longus on 3d distal phalanx;;;;auto;false
+Flexor digitorum longus on 4th distal phalanx;;;;auto;false
+Flexor digitorum longus on 5th distal phalanx;;;;auto;false
+Flexor digitorum longus on medial third of post. tibial sur;;;;auto;false
+Flexor digitorum longus on medial third of post. tibial surf;;;;auto;false
+Flexor digitorum profundus;Flexor profundus digitorum;Глубокий сгибатель пальцев;2491;auto;false
+Flexor digitorum profundus on distal phalanx of 1st finger;;;;auto;false
+Flexor digitorum profundus on distal phalanx of 1st finger.;;;;auto;false
+Flexor digitorum profundus on distal phalanx of 2d finger;;;;auto;false
+Flexor digitorum profundus on distal phalanx of 3d finger;;;;auto;false
+Flexor digitorum profundus on distal phalanx of 4th finger;;;;auto;false
+Flexor digitorum profundus on distal phalanx of 4th finger.;;;;auto;false
+Flexor digitorum profundus on distal phalanx of 5th finger;;;;auto;false
+Flexor digitorum profundus on distal phalanx of 5th finger.;;;;auto;false
+Flexor digitorum superficialis;Flexor superficialis digitorum superficialis;Поверхностный сгибатель пальцев;;auto;false
+Flexor digitorum superficialis-middle phalanx of 2d finger;;;;auto;false
+Flexor digitorum superficialis-middle phalanx of 2d finger.;;;;auto;false
+Flexor digitorum superficialis-middle phalanx of 3d finger;;;;auto;false
+Flexor digitorum superficialis-middle phalanx of 3d finger.;;;;auto;false
+Flexor digitorum superficialis-middle phalanx of 4th finger;;;;auto;false
+Flexor digitorum superficialis-middle phalanx of 5th finger;;;;auto;false
+Flexor digitorum superficialis-Radial insertion;;;;auto;false
+Flexor hallucis longus;Flexor longus hallucis;длинный сгибатель большого пальца стопы;2668;auto;false
+Flexor hallucis longus on post. fibular surf;;;;auto;false
+Flexor pollicis longus;Flexor longus pollicis;Длинный сгибатель большого пальца кисти;2492;auto;false
+Flexor pollicis longus-Radial insertion;;;;auto;false
+Flexor pollicis longus-Ulnar insertion;;;;auto;false
+Frontal bone;Frontalis;Лобная кость;2056;auto;false
+Frontalis;Musculus frontalis;Лобная мышца;2056;auto;false
+Geniohyoid muscle;Musculus geniohyoideus;Подбородочно-подъязычная мышца;2166;auto;false
+Glenoid labrum;Labrum glenoideum;;1765;auto;false
+Gluteus maximus ending on gluteal surface;;;;auto;false
+Gluteus maximus muscle;Musculus gluteus maximus;большая ягодичная мышца;2598;auto;false
+Gluteus maximus muscle-Iliac insertion;;;;auto;false
+Gluteus medius muscle;Musculus gluteus medius;средняя ягодичная мышца;2599;auto;false
+Gluteus medius muscle-Iliac insertion;;;;auto;false
+Gluteus medius on greater trochanter;;;;auto;false
+Gluteus minimus muscle;Musculus gluteus minimus;малая ягодичная мышца;2600;auto;false
+Gluteus minimus muscle-Iliac insertion;;;;auto;false
+Gracilis muscle;Musculus gracilis;Тонкая мышца;2635;auto;false
+Gracilis muscle-Pubic insertion;;;;auto;false
+Gracilis on 'patte d'oie';;;;auto;false
+Hamate bone;Os hamatum;Крючковидная кость;1259;auto;false
+Hip bone;Coxa;Тазовая кость;158;auto;false
+Humeral head of extensor carpi ulnaris;Caput humerale extensoris ulnaris carpi;;2508;auto;false
+Humeral head of extensor carpi ulnaris-Insertion;;;;auto;false
+Humeral head of flexor carpi ulnaris;Caput humerale flexoris ulnaris carpi;;2484;auto;false
+Humerus;Humerus;Плечевая кость;1180;auto;false
+Hyoid bone;Os hyoideum;Подъязычная кость;876;auto;false
+Iliacus muscle;Musculus iliacus;Подвздошная мышца;2594;auto;false
+Iliococcygeus muscle;Musculus iliococcygeus;;2404;auto;false
+Iliocostalis colli muscle;Musculus iliocostalis colli;;2261;auto;false
+Iliocostalis lumborum muscle;Musculus iliocostalis lumborum;;2258;auto;false
+Iliocostalis thoracis muscle;Musculus iliocostalis thoracis;;2260;auto;false
+Iliolumbar ligament;Ligamentum iliolumbale;;1853;auto;false
+Iliopsoas ending on the lesser trochanter;;;;auto;false
+Inferior gemellus muscle;Musculus gemellus inferior;нижняя близнецовая мышца;2607;auto;false
+Inferior gemellus muscle-Ischiatic insertion;;;;auto;false
+Inferior glenohumeral ligament;Ligamentum glenohumerale inferius;;1769;auto;false
+Inferior head of lateral pterygoid muscle;Caput inferius musculi pterygoidei lateralis;;2111;auto;false
+Inferior nasal concha bone;Concha nasalis inferior;Нижняя носовая раковина;740;auto;false
+Inferior oblique muscle;Musculus obliquus inferior bulbi oculi;;2051;auto;false
+Inferior pubic ligament;Ligamentum pubicum inferius;;1858;auto;false
+Inferior rectus muscle;Musculus rectus inferior;;2043;auto;false
+Inferior tarsus;Tarsus inferior;;6829;auto;false
+Inferior transverse scapular ligament;Ligamentum transversum inferius scapulae;;1742;auto;false
+Infraspinatus muscle;Musculus infraspinatus;Подостная мышца;2458;auto;false
+Infraspinatus muscle-Humeral insertion;;;;auto;false
+Infraspinatus muscle-Scapular insertion;;;;auto;false
+Inguinal ligament;Ligamentum inguinale;Паховая связка;2365;auto;false
+Innermost intercostal muscles;Musculi intercostales intimi;;2313;auto;false
+Interclavicular ligament;Ligamentum interclaviculare;Межключичная связка;1757;auto;false
+Intermediate cuneiform bone;Os cuneiforme intermedium;Промежуточная клиновидная кость;1487;auto;false
+Internal abdominal oblique;Musculus obliquus internus abdominis;инутренняя косая мышца живота;2373;auto;false
+Internal abdominal oblique muscle-Iliac insertion;;;;auto;false
+Internal intercosatlis muscles;;;;auto;false
+Interosseus membrane of forearm;Membrana interossea antebrachii;Межкостная перепонка предплечья;1761;auto;false
+Interosseus membrane of leg;Membrana interossea cruris;Межкостная перепонка голени;1867;auto;false
+Interosseus metacarpal ligaments;Ligamenta metacarpea interossea;;1834;auto;false
+Interpubic disc;Discus interpubicus;;1856;auto;false
+Interspinales colli muscles;Musculi interspinales colli;;2293;auto;false
+Interspinales lumborum muscles;Musculi interspinales lumborum;;2291;auto;false
+Interspinales thoracis muscle;Musculi interspinales thoracis;;2292;auto;false
+Intervertebral disc C2-C3;Discus intervertebralis C2-C3;;;auto;false
+Intervertebral disc C3-C4;Discus intervertebralis C3-C4;;;auto;false
+Intervertebral disc C4-C5;Discus intervertebralis C4-C5;;;auto;false
+Intervertebral disc C5-C6;Discus intervertebralis C5-C6;;;auto;false
+Intervertebral disc C6-C7;Discus intervertebralis C6-C7;;;auto;false
+Intervertebral disc C7-T1;Discus intervertebralis C7-T1;;;auto;false
+Intervertebral disc L1-L2;Discus intervertebralis L1-L2;;;auto;false
+Intervertebral disc L2-L3;Discus intervertebralis L2-L3;;;auto;false
+Intervertebral disc L3-L4;Discus intervertebralis L3-L4;;;auto;false
+Intervertebral disc L4-L5;Discus intervertebralis L4-L5;;;auto;false
+Intervertebral disc L5-S1;Discus intervertebralis L5-S1;;;auto;false
+Intervertebral disc T1-T2;Discus intervertebralis T1-T2;;;auto;false
+Intervertebral disc T10-T11;Discus intervertebralis T10-T11;;;auto;false
+Intervertebral disc T11-T12;Discus intervertebralis T11-T12;;;auto;false
+Intervertebral disc T12-L1;Discus intervertebralis T12-L1;;;auto;false
+Intervertebral disc T2-T3;Discus intervertebralis T2-T3;;;auto;false
+Intervertebral disc T3-T4;Discus intervertebralis T3-T4;;;auto;false
+Intervertebral disc T4-T5;Discus intervertebralis T4-T5;;;auto;false
+Intervertebral disc T5-T6;Discus intervertebralis T5-T6;;;auto;false
+Intervertebral disc T6-T7;Discus intervertebralis T6-T7;;;auto;false
+Intervertebral disc T7-T8;Discus intervertebralis T7-T8;;;auto;false
+Intervertebral disc T8-T9;Discus intervertebralis T8-T9;;;auto;false
+Intervertebral disc T9-T10;Discus intervertebralis T9-T10;;;auto;false
+L1;Crus;Поясничный позвонок;163;auto;false
+L2;Crus;Поясничный позвонок;163;auto;false
+L3;Crus;Поясничный позвонок;163;auto;false
+L4;Crus;Поясничный позвонок;163;auto;false
+L5;Crus;Поясничный позвонок;163;auto;false
+Lacrimal bone;Os lacrimale;Слёзная кость;744;auto;false
+Lateral cuneiform bone;Os cuneiforme laterale;Латеральная клиновидная кость;1488;auto;false
+Lateral head of flexor hallucis brevis;Caput laterale flexoris brevis hallucis;;2675;auto;false
+Lateral head of flexor hallucis brevis on 1st metatarsal ba;;;;auto;false
+Lateral head of flexor hallucis brevis on 1st metatarsal base;;;;auto;false
+Lateral head of flexor hallucis brevis on medial cuneiform;;;;auto;false
+Lateral head of flexor hallucis brevis on medial cuneiform.;;;;auto;false
+Lateral head of flexor hallucis brevis on prox. phal. of 1s;;;;auto;false
+Lateral head of flexor hallucis brevis on prox. phal. of 1st;;;;auto;false
+Lateral head of gastrocnemius;Caput laterale musculi gastrocnemii;;2658;auto;false
+Lateral head of gastrocnemius on lat. supracondylar tubercl;;;;auto;false
+Lateral head of gastrocnemius on lat. supracondylar tubercle;;;;auto;false
+Lateral head of triceps brachii muscle;Caput laterale musculi tricipitis brachii;;2473;auto;false
+Lateral head of triceps brachii-Humeral insertion;;;;auto;false
+Lateral rectus muscle;Musculus rectus lateralis bulbi oculi;;2045;auto;false
+Latissimus dorsi muscle;Musculus latissimus dorsi;Широчайшая мышца спины;2231;auto;false
+Latissimus dorsi muscle';Musculus latissimus dorsi;Широчайшая мышца спины;2231;auto;false
+Latissimus dorsi on apex of the scapula;;;;auto;false
+Latissimus dorsi-Iliac insertion;;;;auto;false
+Levator anguli oris;Levator anguli oris;Мышца, поднимающая угол рта;2084;auto;false
+Levator ani-Pubic and ischiatic insertions;;;;auto;false
+Levator labii superioris;Levator labii superioris;Мышца, поднимающая верхнюю губу;2081;auto;false
+Levator nasolabialis;Levator nasolabialis;;2082;auto;false
+Levator palpebrae superioris;Levator palpebrae superioris;Мышца, поднимающая верхнее веко;2052;auto;false
+Levator scapulae;Levator scapulae;Мышца, поднимающая лопатку;2234;auto;false
+Levator scapulae-Scapular insertion;;;;auto;false
+Levatores breves costarum;Levatores breves costarum;;2310;auto;false
+Levatores longi costarum;Levatores longi costarum;;2309;auto;false
+Linea alba;Linea alba;Белая линия живота;2377;auto;false
+Long head of biceps brachii;Caput longum musculi bicipitis brachii;;2465;auto;false
+Long head of biceps brachii muscle;Caput longum musculi bicipitis brachii;;2465;auto;false
+Long head of biceps femoris muscle;;;;auto;false
+Long head of biceps femoris muscle-Ischiatic insertion;;;;auto;false
+Long head of biceps femoris on fibular head;;;;auto;false
+Long plantar ligament;Ligamentum plantare longum;Длинная подошвенная связка;1934;auto;false
+Long plantar ligament on 1st metatarsal base;;;;auto;false
+Long plantar ligament on 2d metatarsal base;;;;auto;false
+Long plantar ligament on 3rd metatarsal base;;;;auto;false
+Long plantar ligament on 4th metatarsal base;;;;auto;false
+Longissimus capitis;Musculus longissimus capitis;;2266;auto;false
+Longissimus colli muscle;Musculus longissimus colli;;2265;auto;false
+Longissimus thoracis;Musculus longissimus thoracis;;2263;auto;false
+Longissimus thoracis muscle;Musculus longissimus thoracis;;2263;auto;false
+Longus capitis muscle;Musculus longus capitis;Длинная мышца головы;2149;auto;false
+Longus colli muscle;Musculus longus colli;Длинная мышца шеи;2148;auto;false
+Lumbrical muscles of foot;Musculi lumbricales pedis;;2685;auto;false
+Lumbricals muscles of hand;Musculi lumbricales manus;Червеобразные мышцы кисти;2532;auto;false
+Lunate bone;Os lunatum;Полулунная кость;1252;auto;false
+Lunotriquetral interosseus ligament;Ligamentum lunotriquetrum interosseum;;1823;auto;false
+Mandible;Mandibula;Нижняя челюсть;835;auto;false
+Manubrium;Manubrium sterni;Рукоятка грудины;1130;auto;false
+Maxilla;Maxilla;Верхняя челюсть;756;auto;false
+Medial cuneiform bone;Os cuneiforme mediale;Медиальная клиновидная кость;1486;auto;false
+Medial head of biceps brachii muscle;Caput mediale musculi tricipitis caput brachii;;;auto;false
+Medial head of flexor hallucis brevis;Caput mediale flexoris brevis hallucis;;2674;auto;false
+Medial head of flexor hallucis brevis on prox phal of 1st;;;;auto;false
+Medial head of gastrocnemius;Caput mediale musculi gastrocnemii;;2659;auto;false
+Medial head of gastrocnemius on med. supracondylar tubercle;;;;auto;false
+Medial head of triceps brachii-Humeral insertion;;;;auto;false
+Medial pterygoid muscle;Musculus pterygoideus medialis;медиальная крыловидная мышца;2113;auto;false
+Medial rectus muscle;Musculus rectus medialis;;2044;auto;false
+Mentalis muscle;Musculus mentalis;Подбородочная мышца;2087;auto;false
+Middle glenohumeral ligament;Ligamentum glenohumerale medium;;1768;auto;false
+Middle phalanx of 2d finger;;;;auto;false
+Middle phalanx of 2d finger of foot;Phalanx media secundum digitorum pedis;;;auto;false
+Middle phalanx of 3rd finger;;;;auto;false
+Middle phalanx of 3rd finger of foot;Phalanx media tertium digitorum pedis;;;auto;false
+Middle phalanx of 4th finger;;;;auto;false
+Middle phalanx of 4th finger of foot;Phalanx media quartum digitorum pedis;;;auto;false
+Middle phalanx of 5th finger;;;;auto;false
+Middle phalanx of 5th finger of foot;Phalanx media quintum digitorum pedis;;;auto;false
+Multifidus colli muscle;Musculus multifidus colli;;2279;auto;false
+Multifidus lumborum;Musculus multifidus lumborum;;2277;auto;false
+Multifidus thoracis;Musculus multifidus thoracis;;2278;auto;false
+Mylohyoid muscle;Musculus mylohyoideus;Челюстно-подъязычная мышца;2165;auto;false
+Nasal bone;Os nasale;Носовая кость;748;auto;false
+Nasal cartilages;Cartilagines nasi;Хрящи носа;3136;auto;false
+Nasalis muscle;Musculus nasalis;Носовая мышца;2062;auto;false
+Navicular bone;Os naviculare;Ладьевидная кость стопы;1484;auto;false
+Oblique cord;Chorda obliqua;;1762;auto;false
+Oblique head of adductor hallucis;Caput obliquum adductoris hallucis;;2677;auto;false
+Oblique head of adductor hallucis on 3rd metatarsal base;;;;auto;false
+Oblique head of adductor hallucis on cuboid bone;;;;auto;false
+Oblique head of adductor policis brevis;;;;auto;false
+Obliquus inferior capitis muscle;Musculus obliquus inferior capitis;;2252;auto;false
+Obliquus superior capitis muscle;Musculus obliquus superior capitis;;2251;auto;false
+Obturator externus;Obturator externus;Наружная запирательная мышца;2636;auto;false
+Obturator externus on obturator membrane;;;;auto;false
+Obturator internus;Obturator internus;внутренняя запирательная мышца;2605;auto;false
+Obturator internus-Pelvic insertion;;;;auto;false
+Obturator membrane;Membrana obturatoria;Запирательная мембрана;1848;auto;false
+Occipital bone;Occipitalis;Затылочная кость;2057;auto;false
+Occipitalis;Musculus occipitalis;Затылочная мышца;2057;auto;false
+Omohyoid muscle;Musculus omohyoideus;Лопаточно-подъязычная мышца;2169;auto;false
+Opponens digiti minimi of foot;(Musculus opponens digiti minimi pedis);мышца, противопоставляющая мизинец стопы;2681;auto;false
+Opponens digiti minimi of foot on 5th metatarsal bone;;;;auto;false
+Opponens digiti minimi of hand;Musculus opponens digiti minimi manus;Мышца, противопоставляющая мизинец;2531;auto;false
+Opponens digiti minimi on tubercle of hamate bone;;;;auto;false
+Opponens pollicis muscle;Musculus opponens pollicis;Мышца, противопоставляющая большой палец кисти;2525;auto;false
+Orbicularis oris;Musculus orbicularis oris;Круговая мышца рта;2073;auto;false
+Orbital part of orbicularis oculi;Pars orbitalis musculi orbicularis oculi;;2070;auto;false
+Origin of articularis genus;;;;auto;false
+Origin of psoas minor on Iliac fossa;;;;auto;false
+Origin of vastus intermedius;;;;auto;false
+Origin of vastus lateralis;;;;auto;false
+Origin of vastus medialis;;;;auto;false
+Palatine bone;Os palatinum;Нёбная кость;798;auto;false
+Palmar capitohamate ligament;Ligamentum capitohamatum palmare;;1815;auto;false
+Palmar carpometacarpal ligaments;Ligamenta carpometacarpea palmaria;;1829;auto;false
+Palmar interossei muscles of hand;;;;auto;false
+Palmar interphalangeal ligaments;Ligamenta interphalangea palmaria;;1844;auto;false
+Palmar lunotriquetral ligament;Ligamentum lunotriquetrum palmare;;1817;auto;false
+Palmar metacarpal ligaments;Ligamenta metacarpea palmaria;;1833;auto;false
+Palmar radio-ulnar ligament;Ligamentum radioulnare palmare;;1785;auto;false
+Palmar scaphotriquetral ligament;Ligamentum scaphotriquetrum palmare;;1811;auto;false
+Palmar trapezoideocapitate ligament;Ligamentum trapezoideocapitatum palmare;;1816;auto;false
+Palmaris longus muscle;Musculus palmaris longus;Длинная ладонная мышца;2482;auto;false
+Palpebral part of orbicularis oculi;Pars palpebralis musculi orbicularis oculi;;2067;auto;false
+parietal bone;Os parietale;теменная кость;504;auto;false
+Parietal bone;Os parietale;Теменная кость;504;auto;false
+Patella;Patella;Надколенник;1390;auto;false
+Patellar tendon on anterior tibial tuberosity;;;;auto;false
+Patellar tendon on apex of patella;;;;auto;false
+Pectineus muscle;Musculus pectineus;Гребенчатая мышца;2627;auto;false
+Pectineus muscle on medial surface od femur;;;;auto;false
+Pectineus muscle-Pubic insertion;;;;auto;false
+Pectoralis major muscle-Clavicular insertion;;;;auto;false
+Pectoralis major muscle-Humeral insertion;;;;auto;false
+Pectoralis minor muscle;Musculus pectoralis minor;Малая грудная мышца;2305;auto;false
+Piriformis muscle;Musculus piriformis;Грушевидная мышца;2604;auto;false
+Pisiform bone;Os pisiforme;Гороховидная кость;1254;auto;false
+Pisohamate ligament;Ligamentum pisohamatum;;1825;auto;false
+Pisometacarpal ligament;Ligamentum pisometacarpeum;;1826;auto;false
+Pisotriquetral ligament;Ligamentum pisotriquetrum;;1814;auto;false
+Plantar interossei muscles;Musculi interossei plantares;подошвенные межкостные мышцы;2687;auto;false
+Plantar interossei muscles on 3rd metatarsal bone;;;;auto;false
+Plantar interossei muscles on 4th metatarsal bone;;;;auto;false
+Plantar interossei muscles on 5th metatarsal bone;;;;auto;false
+Plantaris muscle;Musculus plantaris;подошвенная мышца;2663;auto;false
+Plantaris muscle medially to the lateral gastrocnemius orig;;;;auto;false
+Plantaris muscle medially to the lateral gastrocnemius origin;;;;auto;false
+Platysma;Platysma;подкожная мышца шеи;2147;auto;false
+Popliteus above oblique line of tibia;;;;auto;false
+Popliteus muscle;Musculus popliteus;подколенная мышца;2665;auto;false
+Popliteus muscle in the groove for popliteus muscle;;;;auto;false
+Posterior belly of digastric muscle;Venter posterior musculi digastrici;;2163;auto;false
+Posterior sternoclavicular ligament;Ligamentum sternoclaviculare posterius;;1755;auto;false
+Procerus;Musculus procerus;Мышца гордецов;2061;auto;false
+Pronator quadratus;Pronator quadratus;Квадратный пронатор;2493;auto;false
+Pronator quadratus-Radial insertions;;;;auto;false
+Pronator quadratus-Ulnar insertion;;;;auto;false
+Pronator teres muscle-Humeral insertion;;;;auto;false
+Pronator teres-Radial insertion;;;;auto;false
+Pronator teres-Ulnar insertion;;;;auto;false
+Proximal phalanx of 1st finger;;;;auto;false
+Proximal phalanx of 1st finger of foot;Phalanx proximalis primum digitorum pedis;;;auto;false
+Proximal phalanx of 2d finger;;;;auto;false
+Proximal phalanx of 2d finger of foot;Phalanx proximalis secundum digitorum pedis;;;auto;false
+Proximal phalanx of 3rd finger;;;;auto;false
+Proximal phalanx of 3rd finger of foot;Phalanx proximalis tertium digitorum pedis;;;auto;false
+Proximal phalanx of 4th finger;;;;auto;false
+Proximal phalanx of 4th finger of foot;Phalanx proximalis quartum digitorum pedis;;;auto;false
+Proximal phalanx of 5th finger;;;;auto;false
+Proximal phalanx of 5th finger of foot;Phalanx proximalis quintum digitorum pedis;;;auto;false
+Proximal phalanx of hand-1st finger;;;;auto;false
+Psoas muscle;Pons;;5921;auto;false
+Pubic symphysis;Symphysis pubica;Лобковый симфиз;1855;auto;false
+Pubococcygeus muscle;Musculus pubococcygeus;Лобково-копчиковая мышца;2405;auto;false
+Puborectalis muscle;;;;auto;false
+Pyramidalis muscle;Musculus pyramidalis;Пирамидальная мышца;2363;auto;false
+Quadrate ligament;Ligamentum quadratum;;1779;auto;false
+Quadratus femoris ending on quadrate tubercle;;;;auto;false
+Quadratus femoris muscle;Musculus quadratus femoris;квадратная мышца бедра;2608;auto;false
+Quadratus femoris-Ischiatic insertion;;;;auto;false
+Quadratus lumborum muscle;Musculus quadratus lumborum;Квадратная мышца поясницы;2382;auto;false
+Quadratus plantae muscle;Musculus quadratus plantae;квадратная мышца подошвы;2684;auto;false
+Quadratus plantae muscle on plantar surface of calcaneus;;;;auto;false
+Quadriceps femoris on base of patella;;;;auto;false
+Radial collateral ligament;Ligamentum collaterale radiale cubiti;;1777;auto;false
+Radial collateral ligament of wrist joint;Ligamentum collaterale radiale carpi;;1801;auto;false
+Radial head of flexor digitorum superficialis;Caput radiale flexoris superficialis digitorum;;2488;auto;false
+Radiate carpal ligament;Ligamentum radiatum carpi;;1805;auto;false
+Radiocapitate ligament;Ligamentum radiocapitatum;;1790;auto;false
+Radioscaphocapitate ligament;Ligamentum radioscaphocapitatum;;1789;auto;false
+Radius;Radius;Лучевая кость;1210;auto;false
+Rectus abdominis muscle;Musculus rectus abdominis;Прямая мышца живота;2357;auto;false
+Rectus anterior capitis muscle;Musculus rectus anterior capitis;;2150;auto;false
+Rectus femoris muscle;Musculus rectus femoris;;2614;auto;false
+Rectus femoris muscle-Iliac insertion;;;;auto;false
+Rectus lateralis capitis muscle;Musculus rectus lateralis capitis;;2151;auto;false
+Rectus posterior major capitis muscle;Musculus rectus posterior major capitis;;2249;auto;false
+Rectus posterior minor capitis muscle;Musculus rectus posterior minor capitis;;2250;auto;false
+Rhomboid major muscle;Musculus rhomboideus major;большая ромбовидная мышца;2232;auto;false
+Rhomboid major muscle-Scapular insertion;;;;auto;false
+Rhomboid minor muscle;Musculus rhomboideus minor;Малая ромбовидная мышца;2233;auto;false
+Rhomboid minor muscle-Scapular insertion;;;;auto;false
+Risorius;Musculus risorius;Мышца смеха;2078;auto;false
+Sacrospinous ligament;Ligamentum sacrospinale;крестцово-остистая связка;1852;auto;false
+Sacrotuberous ligament;Ligamentum sacrotuberale;крестцово-бугорная связка;1850;auto;false
+Sacrum;Os sacrum;Крестец;1071;auto;false
+Sartorius muscle;Musculus sartorius;Портняжная мышца;2610;auto;false
+Sartorius muscle on upper anterior iliac spine;;;;auto;false
+Sartorius on 'patte d'oie';;;;auto;false
+Scalene anterior muscle;Musculus scalenus anterior;Передняя лестничная мышца;2152;auto;false
+Scalenus anterior and medius;;;;auto;false
+Scalenus posterior;Musculus scalenus posterior;Задняя лестничная мышца;2154;auto;false
+Scaphocapitate ligament;Ligamentum scaphocapitatum;;1810;auto;false
+Scaphoid bone;Os scaphoideum;Ладьевидная кость;1250;auto;false
+Scapholunate interosseus ligament;Ligamentum scapholunatum interosseum;;1819;auto;false
+Scaphotrapeziotrapezoidal ligament;Ligamentum scaphotrapeziotrapezoideum;;1809;auto;false
+Scapula;Scapula;Лопатка;1143;auto;false
+Scapular head of deltoid muscle-Scapular insertion;;;;auto;false
+Scapular part of deltoid uscle;;;;auto;false
+Sclera;Sclera;склера;6750;auto;false
+Semimembranosus muscle;Musculus semimembranosus;полуперепончатая мышца;2642;auto;false
+Semimembranosus muscle-Ischiatic insertion;;;;auto;false
+Semimembranosus on posterior surf. of med. condyle;;;;auto;false
+Semispinalis colli muscle;Musculus semispinalis colli;;2282;auto;false
+Semispinalis thoracis;Musculus semispinalis thoracis;;2281;auto;false
+Semitendinosus muscle;Musculus semitendinosus;полусухожильная мышца;2641;auto;false
+Semitendinosus muscle-Isciatic insertion;;;;auto;false
+Semitendinosus on 'patte d'oie';;;;auto;false
+Serratus anterior muscle;Musculus serratus anterior;Передняя зубчатая мышца;2307;auto;false
+Serratus anterior muscle-Scapular insertion;;;;auto;false
+Serratus posterior inferior muscle;Musculus serratus posterior inferior;Нижняя задняя зубчатая мышца;2235;auto;false
+Serratus posterior superior muscle;Musculus serratus posterior superior;Верхняя задняя зубчатая мышца;2236;auto;false
+Sesamoid bones of foot;Ossa sesamoidea pedis;;1514;auto;false
+Short head of biceps brachii;Caput breve musculi bicipitis brachii;;2466;auto;false
+Short head of biceps femoris muscle;Caput breve musculi bicipitis femoris;;2640;auto;false
+Short head of biceps femoris on lateral lip of linea aspera;;;;auto;false
+Solear on solear crest on fibular head;;;;auto;false
+Solear on solear crest on oblique line;;;;auto;false
+Soleus muscle;Musculus soleus;камбаловидная мышца;2660;auto;false
+Sphenoid bone;Os sphenoideum;Клиновидная кость;584;auto;false
+Spinalis capitis muscle;Musculus spinalis capitis;;2270;auto;false
+Spinalis colli muscle;Musculus spinalis colli;;2269;auto;false
+Spinalis thoracis muscle;Musculus spinalis thoracis;;2268;auto;false
+Splenius capitis muscle;Musculus splenius capitis;Ременная мышца головы;2273;auto;false
+Splenius colli muscle;Musculus splenius colli;;2274;auto;false
+Sternocleidomastoid muscle;Musculus sternocleidomastoideus;Грудино-ключично-сосцевидная мышца;2156;auto;false
+Sternocleidomastoid muscle-Clavicular insertion;;;;auto;false
+Sternocostal head of pectoralis major muscle;Pars sternocostalis musculi pectoralis majoris;;2303;auto;false
+Sternohyoid muscle;Musculus sternohyoideus;Грудино-подъязычная мышца;2168;auto;false
+Sternothyroid muscle;Musculus sternothyreoideus;Грудино-щитовидная мышца;2173;auto;false
+Stylohyoid muscle;Ligamentum stylohyoideum;Шилоподъязычная мышца;1567;auto;false
+Subclavius muscle;Musculus subclavius;Подключичная мышца;2306;auto;false
+Subclavius muscle-Clavicular insertion;;;;auto;false
+Subscapular muscle;Nervi subscapulares;;6427;auto;false
+Subscapularis muscle-Humeral insertion;;;;auto;false
+Subscapularis muscle-Scapular insertion;;;;auto;false
+Superficial head of flexor pollicis brevis;Caput superficiale flexoris brevis pollicis;;2523;auto;false
+Superficial head of pronator teres muscle;Caput superficiale pronatoris teretis;;2479;auto;false
+Superficial part of masseter;Pars superficialis masseteris;;2106;auto;false
+Superior gemellus muscle;Musculus gemellus superior;Верхняя близнецовая мышца;2606;auto;false
+Superior gemellus muscle-Ischiatic insertion;;;;auto;false
+Superior glenohumeral ligament;Ligamentum glenohumerale superius;;1767;auto;false
+Superior head of lateral pterygoid muscle;Caput superius musculi pterygoidei lateralis;;2110;auto;false
+Superior oblique muscle;Musculus obliquus superior bulbi oculi;;2048;auto;false
+Superior pubic ligament;Ligamentum pubicum superius;Верхняя лобковая связка;1857;auto;false
+Superior rectus muscle;Musculus rectus superior;;2042;auto;false
+Superior tarsus;Tarsus superior;;6827;auto;false
+Superior transverse scapular ligament;Ligamentum transversum superius scapulae;;1741;auto;false
+Supinator;Supinator;Супинатор;2512;auto;false
+Supinator-Radial insertion;;;;auto;false
+Supinator-Ulnar insertion;;;;auto;false
+Supraspinatus muscle;Musculus supraspinatus;надостная мышца;2457;auto;false
+Supraspinatus muscle-Humeral insertion;;;;auto;false
+Supraspinatus muscle-Scapular insertion;;;;auto;false
+T1;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T10;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T11;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T12;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T2;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T3;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T4;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T5;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T6;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T7;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T8;Vertebra thoracica;Грудной позвонок;1059;auto;false
+T9;Vertebra thoracica;Грудной позвонок;1059;auto;false
+Talus;Os tali;Таранная кость;1448;auto;false
+Temporal bone;Os temporale;Височная кость;641;auto;false
+Temporalis muscle;Musculus temporalis;Височная мышца;2108;auto;false
+Temporoparietalis muscle;Musculus temporoparietalis;Височно-теменная мышца;2058;auto;false
+Tensor fasciae latae;Tensor fasciae latae;напрягатель широкой фасции бедра;2602;auto;false
+Tensor fasciae latae on upper anterior iliac spine;;;;auto;false
+Teres major muscle;Musculus teres major;Большая круглая мышца;2462;auto;false
+Teres major muscle-Humeral insertion;;;;auto;false
+Teres major muscle-Scapular insertion;;;;auto;false
+Teres minor muscle;Musculus teres minor;Малая круглая мышца;2459;auto;false
+Teres minor muscle-Humeral insertion;;;;auto;false
+Teres minor muscle-Scapular insertion;;;;auto;false
+Thyrohyoid muscle;Musculus thyreohyoideus;Щитоподъязычная мышца;2174;auto;false
+Thyroid cartilage;Cartilago thyreoidea;Щитовидный хрящ;967;auto;false
+Tibia;Tibia;Большеберцовая кость;1397;auto;false
+Tibialis anterior muscle;Musculus tibialis anterior;передняя большеберцовая мышца;2644;auto;false
+Tibialis anterior on lateral surface of tibia;;;;auto;false
+Tibialis posterior muscle;Musculus tibialis posterior;задняя большеберцовая мышца;2666;auto;false
+Tibialis posterior on post. surface of interosseus membrane;;;;auto;false
+Tibialis posterior on post. surface of interosseus membrane.;;;;auto;false
+Transverse abdominal muscle-Iliac insertion;;;;auto;false
+Transverse head of adductor hallucis;Caput transversum adductoris hallucis;;2678;auto;false
+Transverse head of adductor hallucis on 3rd metatarsal head;;;;auto;false
+Transverse head of adductor hallucis on 4th metatarsal head;;;;auto;false
+Transverse head of adductor hallucis on 5th metatarsal head;;;;auto;false
+Transverse head of adductor pollicis brevis;;;;auto;false
+Transverse humeral ligament;Ligamentum transversum humeri;;1771;auto;false
+Transverse part of trapezius muscle;Pars transversa musculi trapezii;;2228;auto;false
+Transversus abdominis muscle;Musculus transversus abdominis;поперечная мышца живота;2375;auto;false
+Transversus thoracis muscle;Musculus transversus thoracis;поперечная мышца груди;2315;auto;false
+Trapeziotrapezoidal interosseus ligament;Ligamentum trapeziotrapezoideum interosseum;;1820;auto;false
+Trapezium bone;Os trapezium;Кость-трапеция;1255;auto;false
+Trapezoid bone;Os trapezoideum;Трапециевидная кость;1257;auto;false
+Trapezoid ligament;Os trapezoideum;Трапециевидная кость;1257;auto;false
+Trapezoideocapitate interosseus ligament;Ligamentum trapezoideocapitatum interosseum;;1822;auto;false
+Triceps brachii-Ulnar insertion;;;;auto;false
+Triceps surae on calcaneal tuberosity;;;;auto;false
+Triquetrocapitate ligament;Ligamentum triquetrocapitatum;;1812;auto;false
+Triquetrohamate ligament;Ligamentum triquetrohamatum;;1813;auto;false
+Triquetrum bone;Os triquetrum;Трёхгранная кость;1253;auto;false
+Trochlea of superior oblique muscle;Trochlea musculi obliqui superioris;;2049;auto;false
+Ulna;Ulna;Локтевая кость;1230;auto;false
+Ulnar collateral ligament;Ligamentum collaterale ulnare cubiti;;1776;auto;false
+Ulnar collateral ligament of wrist joint;Ligamentum collaterale ulnare carpi;;1800;auto;false
+Ulnar head of extensor carpi ulnaris;Caput ulnare extensoris ulnaris carpi;;2509;auto;false
+Ulnar head of flexor carpi ulnaris;Caput ulnare flexoris ulnaris carpi;;2485;auto;false
+Ulnar head of flexor carpi ulnaris-Ulnar insertion;;;;auto;false
+Ulnocapitate ligament;Ligamentum ulnocapitatum;;1796;auto;false
+Ulnolunate ligament;Ligamentum ulnolunatum;;1797;auto;false
+Ulnopisiform ligament;Ligamentum ulnopisiforme;;1799;auto;false
+Ulnotriquetral ligament;Ligamentum ulnotriquetrum;;1798;auto;false
+Vastus intermedius muscle;Musculus vastus intermedius;;2619;auto;false
+Vastus lateralis muscle;Musculus vastus lateralis;;2618;auto;false
+Vastus medialis muscle;Musculus vastus medialis;ватсус;2620;auto;false
+Ventral parts of lateral intertransversarii lumborum muscles;Partes vent. musculorum intertransversariorum lat. lumborum;;;auto;false
+Vomer;Vomer;Сошник;751;auto;false
+Xiphoid process;Processus xiphoideus;Мечевидный отросток;1135;auto;false
+Zygomatic bone;Os zygomaticum;Скуловая кость;818;auto;false
+Zygomaticus major muscle;Musculus zygomaticus major;Большая скуловая мышца;2079;auto;false
+Zygomaticus minor muscle;Musculus zygomaticus minor;Малая скуловая мышца;2080;auto;false

@@ -1,0 +1,121 @@
+concept;latin;ru;ta2;source;reviewed
+Frontal bone;Os frontale;Лобная кость;;seed-draft;false
+Parietal bone;Os parietale;Теменная кость;;seed-draft;false
+Occipital bone;Os occipitale;Затылочная кость;;seed-draft;false
+Temporal bone;Os temporale;Височная кость;;seed-draft;false
+Sphenoid bone;Os sphenoidale;Клиновидная кость;;seed-draft;false
+Ethmoid bone;Os ethmoidale;Решётчатая кость;;seed-draft;false
+Maxilla;Maxilla;Верхняя челюсть;;seed-draft;false
+Mandible;Mandibula;Нижняя челюсть;;seed-draft;false
+Zygomatic bone;Os zygomaticum;Скуловая кость;;seed-draft;false
+Nasal bone;Os nasale;Носовая кость;;seed-draft;false
+Lacrimal bone;Os lacrimale;Слёзная кость;;seed-draft;false
+Palatine bone;Os palatinum;Нёбная кость;;seed-draft;false
+Vomer;Vomer;Сошник;;seed-draft;false
+Inferior nasal concha bone;Concha nasalis inferior;Нижняя носовая раковина;;seed-draft;false
+Hyoid bone;Os hyoideum;Подъязычная кость;;seed-draft;false
+Nasal cartilages;Cartilagines nasi;Хрящи носа;;seed-draft;false
+Thyroid cartilage;Cartilago thyroidea;Щитовидный хрящ;;seed-draft;false
+Clavicle;Clavicula;Ключица;;seed-draft;false
+Scapula;Scapula;Лопатка;;seed-draft;false
+Humerus;Humerus;Плечевая кость;;seed-draft;false
+Radius;Radius;Лучевая кость;;seed-draft;false
+Ulna;Ulna;Локтевая кость;;seed-draft;false
+Scaphoid bone;Os scaphoideum;Ладьевидная кость;;seed-draft;false
+Lunate bone;Os lunatum;Полулунная кость;;seed-draft;false
+Triquetrum bone;Os triquetrum;Трёхгранная кость;;seed-draft;false
+Pisiform bone;Os pisiforme;Гороховидная кость;;seed-draft;false
+Trapezium bone;Os trapezium;Кость-трапеция;;seed-draft;false
+Trapezoid bone;Os trapezoideum;Трапециевидная кость;;seed-draft;false
+Capitate bone;Os capitatum;Головчатая кость;;seed-draft;false
+Hamate bone;Os hamatum;Крючковидная кость;;seed-draft;false
+Sacrum;Os sacrum;Крестец;;seed-draft;false
+Coccyx;Os coccygis;Копчик;;seed-draft;false
+Sternum;Sternum;Грудина;;seed-draft;false
+Manubrium;Manubrium sterni;Рукоятка грудины;;seed-draft;false
+Body of sternum;Corpus sterni;Тело грудины;;seed-draft;false
+Xiphoid process;Processus xiphoideus;Мечевидный отросток;;seed-draft;false
+Hip bone;Os coxae;Тазовая кость;;seed-draft;false
+Femur;Femur;Бедренная кость;;seed-draft;false
+Patella;Patella;Надколенник;;seed-draft;false
+Tibia;Tibia;Большеберцовая кость;;seed-draft;false
+Fibula;Fibula;Малоберцовая кость;;seed-draft;false
+Talus;Talus;Таранная кость;;seed-draft;false
+Calcaneus;Calcaneus;Пяточная кость;;seed-draft;false
+Navicular bone;Os naviculare;Ладьевидная кость стопы;;seed-draft;false
+Cuboid bone;Os cuboideum;Кубовидная кость;;seed-draft;false
+Medial cuneiform bone;Os cuneiforme mediale;Медиальная клиновидная кость;;seed-draft;false
+Intermediate cuneiform bone;Os cuneiforme intermedium;Промежуточная клиновидная кость;;seed-draft;false
+Lateral cuneiform bone;Os cuneiforme laterale;Латеральная клиновидная кость;;seed-draft;false
+1st rib;Costa I;I ребро;;seed-draft;false
+1st costal cartilage;Cartilago costalis I;Реберный хрящ I;;seed-draft;false
+2d rib;Costa II;II ребро;;seed-draft;false
+2d costal cartilage;Cartilago costalis II;Реберный хрящ II;;seed-draft;false
+3d rib;Costa III;III ребро;;seed-draft;false
+3d costal cartilage;Cartilago costalis III;Реберный хрящ III;;seed-draft;false
+4th rib;Costa IV;IV ребро;;seed-draft;false
+4th costal cartilage;Cartilago costalis IV;Реберный хрящ IV;;seed-draft;false
+5th rib;Costa V;V ребро;;seed-draft;false
+5th costal cartilage;Cartilago costalis V;Реберный хрящ V;;seed-draft;false
+6th rib;Costa VI;VI ребро;;seed-draft;false
+6th costal cartilage;Cartilago costalis VI;Реберный хрящ VI;;seed-draft;false
+7th rib;Costa VII;VII ребро;;seed-draft;false
+7th costal cartilage;Cartilago costalis VII;Реберный хрящ VII;;seed-draft;false
+8th rib;Costa VIII;VIII ребро;;seed-draft;false
+8th costal cartilage;Cartilago costalis VIII;Реберный хрящ VIII;;seed-draft;false
+9th rib;Costa IX;IX ребро;;seed-draft;false
+9th costal cartilage;Cartilago costalis IX;Реберный хрящ IX;;seed-draft;false
+10th rib;Costa X;X ребро;;seed-draft;false
+10th costal cartilage;Cartilago costalis X;Реберный хрящ X;;seed-draft;false
+11th rib;Costa XI;XI ребро;;seed-draft;false
+11th costal cartilage;Cartilago costalis XI;Реберный хрящ XI;;seed-draft;false
+12th rib;Costa XII;XII ребро;;seed-draft;false
+12th costal cartilage;Cartilago costalis XII;Реберный хрящ XII;;seed-draft;false
+C1;Atlas;Атлант (I шейный позвонок);;seed-draft;false
+C2;Axis;Осевой позвонок (II шейный);;seed-draft;false
+C3;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
+C4;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
+C5;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
+C6;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
+C7;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
+T1;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T2;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T3;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T4;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T5;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T6;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T7;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T8;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T9;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T10;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T11;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+T12;Vertebra thoracica;Грудной позвонок;;seed-draft;false
+L1;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
+L2;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
+L3;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
+L4;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
+L5;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
+1st metacarpal bone;Os metacarpale I;Пястная кость I;;seed-draft;false
+1st metatarsal bone;Os metatarsale I;Плюсневая кость I;;seed-draft;false
+2d metacarpal bone;Os metacarpale II;Пястная кость II;;seed-draft;false
+2d metatarsal bone;Os metatarsale II;Плюсневая кость II;;seed-draft;false
+3d metacarpal bone;Os metacarpale III;Пястная кость III;;seed-draft;false
+3d metatarsal bone;Os metatarsale III;Плюсневая кость III;;seed-draft;false
+4th metacarpal bone;Os metacarpale IV;Пястная кость IV;;seed-draft;false
+4th metatarsal bone;Os metatarsale IV;Плюсневая кость IV;;seed-draft;false
+5th metacarpal bone;Os metacarpale V;Пястная кость V;;seed-draft;false
+5th metatarsal bone;Os metatarsale V;Плюсневая кость V;;seed-draft;false
+11-Upper medial incisor;Dens incisivus medialis superior;Медиальный верхний резец;;seed-draft;false
+12-Upper lateral incisor;Dens incisivus lateralis superior;Латеральный верхний резец;;seed-draft;false
+13-Upper canine;Dens caninus superior;Верхний клык;;seed-draft;false
+14-Upper first premolar;Dens praemolaris primus superior;Первый верхний премоляр;;seed-draft;false
+15-Upper second premolar;Dens praemolaris secundus superior;Второй верхний премоляр;;seed-draft;false
+16-Upper first molar;Dens molaris primus superior;Первый верхний моляр;;seed-draft;false
+17-Upper second molar;Dens molaris secundus superior;Второй верхний моляр;;seed-draft;false
+31-Lower medial incisor;Dens incisivus medialis inferior;Медиальный нижний резец;;seed-draft;false
+32-Lower lateral incisor;Dens incisivus lateralis inferior;Латеральный нижний резец;;seed-draft;false
+33-Lower canine;Dens caninus inferior;Нижний клык;;seed-draft;false
+34-Lower first premolar;Dens praemolaris primus inferior;Первый нижний премоляр;;seed-draft;false
+35-Lower second premolar;Dens praemolaris secundus inferior;Второй нижний премоляр;;seed-draft;false
+36-Lower first molar;Dens molaris primus inferior;Первый нижний моляр;;seed-draft;false
+37-Lower second molar;Dens molaris secundus inferior;Второй нижний моляр;;seed-draft;false

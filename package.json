@@ -1,0 +1,10 @@
+{
+  "name": "anatomi",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "pnpm --filter @anatomi/web dev",
+    "build": "pnpm --filter @anatomi/web build",
+    "preview": "pnpm --filter @anatomi/web preview"
+  }
+}

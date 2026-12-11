@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+
+# рабочие материалы: скачанные модели, PDF, профили браузера, скриншоты
+_assets/
+
+# сгенерированные модели и каталог (собираются конвейером)
+apps/web/public/data/models/*.glb
+apps/web/public/data/catalog.json
+data/models/*.glb

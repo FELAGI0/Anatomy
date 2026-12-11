@@ -1,0 +1,927 @@
+latin_norm;latin;ru
+corpus vertebrae;corpus vertebrae;Тело позвонка
+arcus vertebrae;arcus vertebrae;Дуга позвонка
+incisura vertebralis superior;incisura vertebralis superior;Верхняя позвоночная вырезка
+incisura vertebralis inferior;incisura vertebralis inferior;Нижняя позвоночная вырезка
+foramen vertebrale;foramen vertebrale;Позвоночное отверстие
+processus spinosus;processus spinosus;Остистый отросток
+processus transversus;processus transversus;Поперечный отросток
+processus articularis superior;processus articularis superior;Верхний суставной отросток
+arcus anterior atlantis;arcus anterior atlantis;Передняя дуга 1 шейного позвонка
+fovea dentis atlantis;fovea dentis atlantis;Ямка зуба 1 шейного позвонка
+arcus posterior atlantis;arcus posterior atlantis;Задняя дуга 1 шейного позвонка
+dens axis;dens axis;Зуб осевого позвонка
+tuberculum caroticum;tuberculum caroticum;Сонный бугорок VI шейного позвонка
+basis ossis sacri;basis ossis sacri;Основание крестца
+facies auricularis ossis sacri;facies auricularis ossis sacri;Ушковидная поверхность крестца
+apex ossis sacri;apex ossis sacri;Верхушка крестца
+foramina sacralia pelvina;foramina sacralia pelvina;Тазовые крестцовые отверстия
+foramina sacralia dorsalia;foramina sacralia dorsalia;Дорсальные крестцовые отверстия
+canalis sacralis;canalis sacralis;Крестцовый канал
+caput costae;caput costae;Головка ребра
+collum costae;collum costae;Шейка ребра
+tuberculum costae;tuberculum costae;Бугорок ребра
+sulcus costae;sulcus costae;Борозда ребра
+tuberculum musculi scaleni anterioris;tuberculum musculi scaleni anterioris;Бугорок передней лестничной мышцы
+sulcus arteriae subclaviae;sulcus arteriae subclaviae;Борозда подключичной артерии (1 ребро)
+sulcus venae subclaviae;sulcus venae subclaviae;Борозда подключичной вены (1 ребро)
+manubrium sterni;manubrium sterni;Рукоятка грудины
+incisura sterni jugularis;incisura sterni jugularis;Яремная вырезка грудины
+corpus sterni;corpus sterni;Тело грудины
+processus xiphoideus;processus xiphoideus;Мечевидный отросток
+angulus sterni;angulus sterni;Угол грудины
+tuber frontale ossis frontalis;tuber frontale ossis frontalis;Лобный бугор лобной кости
+glabella ossis frontalis;glabella ossis frontalis;Глабелла лобной кости
+foramen incisura;foramen (incisura);Надглазничное отверстие (вырезка) лобной кости
+processus zygomaticus ossis frontalis;processus zygomaticus ossis frontalis;Скуловой отросток лобной кости
+fossa glandulae lacrimalis ossis frontalis;fossa glandulae lacrimalis ossis frontalis;Ямка слезной железы лобной кости
+corpus ossis sphenoidalis;corpus ossis sphenoidalis;Тело клиновидной кости
+sella turcica;sella turcica;Турецкое седло
+fossa hypophysialis;fossa hypophysialis;Гипофизарная ямка
+dorsum sellae ossis sphenoidalis;dorsum sellae ossis sphenoidalis;Спинка седла клиновидной кости
+ala minor ossis sphenoidalis;ala minor ossis sphenoidalis;Малое крыло клиновидной кости
+canalis opticus;canalis opticus;Зрительный канал
+ala major ossis sphenoidalis;ala major ossis sphenoidalis;Большое крыло клиновидной кости
+foramen rotundum;foramen rotundum;Круглое отверстие
+foramen ovale;foramen ovale;Овальное отверстие
+foramen spinosum;foramen spinosum;Остистое отверстие
+os lacrimale;os lacrimale;Слезная кость
+vomer;vomer;Сошник
+os nasale;os nasale;Носовая кость
+processus pterygoideus ossis;processus pterygoideus ossis;Крыловидный отросток клиновидной кости
+canalis pterygoideus ossis;canalis pterygoideus ossis;Крыловидный канал клиновидный кости
+fossa;fossa;Крыловидная ямка крыловидного отростка клиновидной кости
+pars basilaris ossis occipitalis;pars basilaris ossis occipitalis;Базилярная часть затылочной кости
+tuberculum pharyngeum ossis;tuberculum pharyngeum ossis;Глоточный бугорок затылочной кости
+pars lateralis ossis occipitalis;pars lateralis ossis occipitalis;Латеральная часть затылочной кости
+condylus occipitalis;condylus occipitalis;Затылочный мыщелок
+canalis nervi hypoglossi;canalis nervi hypoglossi;Канал подъязычного нерва
+protuberantia occipitalis externa;protuberantia occipitalis externa;Наружный затылочный выступ
+protuberantia occipitalis interna;protuberantia occipitalis interna;Внутренний затылочный выступ
+foramen occipitale magnum;foramen occipitale magnum;Большое затылочное отверстие
+pyramis ossis temporalis;pyramis ossis temporalis;Пирамида (каменистая часть) височной кости
+processus mastoideus ossis temporalis;processus mastoideus ossis temporalis;Сосцевидный отросток височной кости
+tegmen cavi tympani ossis;tegmen cavi tympani ossis;Крыша барабанной полости височной кости
+porus;porus;Внутреннее слуховое отверстие и внутренний слуховой проход
+processus zygomaticus ossis temporalis;processus zygomaticus ossis temporalis;Скуловой отросток височной кости
+fossa mandibularis ossis temporalis;fossa mandibularis ossis temporalis;Нижнечелюстная ямка височной кости
+canalis caroticus ossis temporalis;canalis caroticus ossis temporalis;Сонный канал височной кости
+foramen externum canalis carotici;foramen externum canalis carotici;Наружное отверстие сонного канала
+foramen internum canalis carotici;foramen internum canalis carotici;Внутреннее отверстие сонного канала
+lamina orbitalis ossis ethmoidalis;lamina orbitalis ossis ethmoidalis;Глазничная пластина решетчатой кости
+fissura orbitalis superior;fissura orbitalis superior;Верхняя глазничная щель
+fissura orbitalis inferior;fissura orbitalis inferior;Нижняя глазничная щель
+corpus maxillae;corpus maxillae;Тело верхней челюсти
+facies orbitalis maxillae;facies orbitalis maxillae;Глазничная поверхность верхней челюсти
+sulcus infraorbitalis maxillae;sulcus infraorbitalis maxillae;Подглазничная борозда верхней челюсти
+foramen infraorbitale maxillae;foramen infraorbitale maxillae;Подглазничное отверстие верхней челюсти
+tuber maxillae;tuber maxillae;Бугор верхней челюсти
+sulcus lacrimalis maxillae;sulcus lacrimalis maxillae;Слезная борозда верхней челюсти
+hiatus;hiatus;Расщелина верхнечелюстной пазухи (вход в Гайморову пазуху)
+processus frontalis maxillae;processus frontalis maxillae;Лобный отросток верхней челюсти
+processus zygomaticus maxillae;processus zygomaticus maxillae;Скуловой отросток верхней челюсти
+processus palatinus maxillae;processus palatinus maxillae;Небный отросток верхней челюсти
+lamina;lamina;Перпендикулярная пластина небной кости ( на черепе)
+lamina horizontalis ossis;lamina horizontalis ossis;Горизонтальная пластинка небной кости на черепе
+corpus mandibulae;corpus mandibulae;Тело нижней челюсти
+protuberantia mentalis mandibulae;protuberantia mentalis mandibulae;Подбородочный выступ нижней челюсти
+fossa digastrica mandibulae;fossa digastrica mandibulae;Двубрюшная ямка нижней челюсти
+arcus alveolaris mandibulae;arcus alveolaris mandibulae;Альвеолярная дуга нижней челюсти
+alveoli dentales mandibulae;alveoli dentales mandibulae;Зубные альвеолы нижней челюсти
+angulus mandibulae;angulus mandibulae;Угол нижней челюсти
+ramus mandibulae;ramus mandibulae;Ветвь нижней челюсти
+tuberositas masseterica;tuberositas masseterica;Жевательная бугристость нижней челюсти
+tuberositas pterygoidea;tuberositas pterygoidea;Крыловидная бугристость нижней челюсти
+incisura mandibulae;incisura mandibulae;Вырезка нижней челюсти
+processus condylaris mandibulae;processus condylaris mandibulae;Мыщелковый отросток нижней челюсти
+fovea pterygoidea mandibulae;fovea pterygoidea mandibulae;Крыловидная ямочка нижней челюсти
+processus coronoideus mandibulae;processus coronoideus mandibulae;Венечный отросток нижней челюсти
+foramen mandibulae;foramen mandibulae;Отверстие нижней челюсти
+corpus ossis hyoidei;corpus ossis hyoidei;Тело подъязычной кости
+cornu minus ossis hyoidei;cornu minus ossis hyoidei;Малый рог подъязычной кости
+cornu majus ossis hyoidei;cornu majus ossis hyoidei;Большой рог подъязычной кости
+foramen lacerum;foramen lacerum;Рваное отверстие на черепе
+foramen cranii jugulare;foramen cranii jugulare;Яремное отверстие на черепе
+fossa cranii anterior;fossa cranii anterior;Передняя черепная ямка
+impressio digitata;impressio digitata;Пальцевое вдавление на черепе
+fossa cranii media;fossa cranii media;Средняя черепная ямка
+fossa cranii posterior;fossa cranii posterior;Задняя черепная ямка
+clivus;clivus;Скат на черепе
+sulcus sinus sagittalis superioris;sulcus sinus sagittalis superioris;Борозда верхнего сагиттального синуса
+sulcus sinus transversi;sulcus sinus transversi;Борозда поперечного синуса
+sulcus sinus sigmoidei;sulcus sinus sigmoidei;Борозда сигмовидного синуса
+choanae;choanae;Хоаны
+palatum durum osseum;palatum (durum) osseum;Твердое небо
+canalis incisivus;canalis incisivus;Резцовый канал
+fossa infratemporalis;fossa infratemporalis;Подвисочная ямка
+fossa temporalis;fossa temporalis;Височная ямка
+acromion;acromion;Акромион
+cavitas glenoidalis scapulae;cavitas glenoidalis scapulae;Суставная впадина лопатки
+tuberculum supraglenoidale;tuberculum supraglenoidale;Надсуставной бугорок лопатки
+tuberculum infraglenoidale;tuberculum infraglenoidale;Подсуставной бугорок лопатки
+collum scapulae;collum scapulae;Шейка лопатки
+processus coracoideus scapulae;processus coracoideus scapulae;Клювовидный отросток лопатки
+collum anatomicum humeri;collum anatomicum humeri;Анатомическая шейка плечевой кости
+tuberculum majus humeri;tuberculum majus humeri;Большой бугорок плечевой кости
+tuberculum minus humeri;tuberculum minus humeri;Малый бугорок плечевой кости
+sulcus intertubercularis humeri;sulcus intertubercularis humeri;Межбугорковая борозда плечевой кости
+collum chirurgicum humeri;collum chirurgicum humeri;Хирургическая шейка плечевой кости
+tuberositas deltoidea humeri;tuberositas deltoidea humeri;Дельтовидная бугристость плечевой кости
+sulcus nervi radialis humeri;sulcus nervi radialis humeri;Борозда лучевого нерва плечевой кости
+epicondylus lateralis humeri;epicondylus lateralis humeri;Латеральный надмыщелок плечевой кости
+epicondylus medialis humeri;epicondylus medialis humeri;Медиальный надмыщелок плечевой кости
+sulcus nervi ulnaris humeri;sulcus nervi ulnaris humeri;Борозда локтевого нерва плечевой кости
+trochlea humeri;trochlea humeri;Блок плечевой кости
+fossa olecrani humeri;fossa olecrani humeri;Ямка локтевого отростка плечевой кости
+fossa coronoidea humeri;fossa coronoidea humeri;Венечная ямка плечевой кости
+caput radii;caput radii;Головка лучевой кости
+circumferentia articularis radii;circumferentia articularis radii;Суставная окружность лучевой кости
+collum radii;collum radii;Шейка лучевой кости
+processus styloideus radii;processus styloideus radii;Шиловидный отросток лучевой кости
+olecranon ulnae;olecranon ulnae;Локтевой отросток локтевой кости
+processus coronoideus ulnae;processus coronoideus ulnae;Венечный отросток локтевой кости
+tuberositas ulnae;tuberositas ulnae;Бугристость локтевой кости
+caput ulnae;caput ulnae;Головка локтевой кости
+processus styloideus ulnae;processus styloideus ulnae;Шиловидный отросток локтевой кости
+phalanx;phalanx;Проксимальная, средняя и дистальная фаланги пальцев кисти
+foramen obturatum ossis coxae;foramen obturatum ossis coxae;Запирательное отверстие тазовой кости
+acetabulum ossis coxae;acetabulum ossis coxae;Вертлужная впадина тазовой кости
+facies lunata ossis coxae;facies lunata ossis coxae;Полулунная поверхность тазовой кости
+incisura acetabuli ossis coxae;incisura acetabuli ossis coxae;Вырезка вертлужной впадины тазовой кости
+crista iliaca;crista iliaca;Подвздошный гребень
+spina iliaca anterior superior;spina iliaca anterior superior;Верхняя передняя подвздошная ость
+spina iliaca anterior inferior;spina iliaca anterior inferior;Нижняя передняя подвздошная ость
+spina iliaca posterior superior;spina iliaca posterior superior;Верхняя задняя подвздошная ость
+spina iliaca posterior inferior;spina iliaca posterior inferior;Нижняя задняя подвздошная ость
+incisura ischiadica major;incisura ischiadica major;Большая седалищная вырезка
+incisura ischiadica minor;incisura ischiadica minor;Малая седалищная вырезка
+tuber ischiadicum;tuber ischiadicum;Седалищный бугор
+spina ischiadica;spina ischiadica;Седалищная ость
+tuberculum pubicum;tuberculum pubicum;Лобковый бугорок
+sulcus obturatorius;sulcus obturatorius;Запирательная борозда
+caput ossis femoris;caput ossis femoris;Головка бедренной кости
+collum ossis femoris;collum ossis femoris;Шейка бедренной кости
+trochanter minor;trochanter minor;Малый вертел бедренной кости
+trochanter major;trochanter major;Большой вертел бедренной кости
+crista intertrochanterica;crista intertrochanterica;Межвертельный гребень
+linea intertrochanterica;linea intertrochanterica;Межвертельная линия
+linea aspera ossis femoris;linea aspera ossis femoris;Шероховатая линия бедренной кости
+condylus medialis ossis femoris;condylus medialis ossis femoris;Медиальный мыщелок бедренной кости
+epicondylus medialis ossis;epicondylus medialis ossis;Медиальный надмыщелок бедренной кости
+condylus lateralis ossis femoris;condylus lateralis ossis femoris;Латеральный мыщелок бедренной кости
+epicondylus lateralis ossis;epicondylus lateralis ossis;Латеральный надмыщелок бедренной кости
+patella;patella;Надколенник
+condylus medialis tibiae;condylus medialis tibiae;Медиальный мыщелок большеберцовой кости
+condylus lateralis tibiae;condylus lateralis tibiae;Латеральный мыщелок большеберцовой кости
+tuberositas tibiae;tuberositas tibiae;Бугристость большеберцовой кости
+malleolus medialis tibiae;malleolus medialis tibiae;Медиальная лодыжка большеберцовой кости
+malleolus lateralis fibulae;malleolus lateralis fibulae;Латеральная лодыжка малоберцовой кости
+tuber calcanei;tuber calcanei;Пяточный бугор
+caput tali;caput tali;Головка таранной кости
+sustentaculum tali;sustentaculum tali;Опора таранной кости
+os naviculare tarsi;os naviculare tarsi;Ладьевидная кость предплюсны
+os cuboideum;os cuboideum;Кубовидная кость
+os cuneiforme mediale;os cuneiforme mediale;Медиальная клиновидная кость
+os cuneiforme intermedium;os cuneiforme intermedium;Промежуточная клиновидная кость
+os cuneiforme laterale;os cuneiforme laterale;Латеральная клиновидная кость
+sutura coronalis;sutura coronalis;Венечный шов (черепа)
+sutura sagittalis;sutura sagittalis;Сагиттальный шов (черепа)
+sutura lambdoidea;sutura lambdoidea;Ламбдовидный шов (черепа)
+discus intervertebralis;discus intervertebralis;Межпозвоночный диск
+anulus fibrosus;anulus fibrosus;Фиброзное кольцо (межпозвоночного диска)
+nucleus pulposus;nucleus pulposus;Студенистое ядро (межпозвоночного диска)
+ligamentum longitudinale;ligamentum longitudinale;Передняя продольная связка (позвоночника)
+ligamentum longitudinale posterius;ligamentum longitudinale posterius;Задняя продольная связка (позвоночника)
+ligamentum interspinale;ligamentum interspinale;Межостистая связка
+ligamentum flavum;ligamentum flavum;Желтая связка (позвоночника)
+ligamentum supraspinale;ligamentum supraspinale;Надостная связка (позвоночника)
+articulatio capitis costae;articulatio capitis costae;Сустав головки ребра
+ligamentum interclaviculare;ligamentum interclaviculare;Межключичная связка
+capsula articularis articulationis humeri;capsula articularis articulationis humeri;Суставная капсула плечевого сустава
+labrum glenoidale articulationis humeri;labrum glenoidale articulationis humeri;Суставная губа плечевого сустава
+ligamentum collaterale ulnare;ligamentum collaterale ulnare;Локтевая коллатеральная связка
+ligamentum collaterale radiale;ligamentum collaterale radiale;Лучевая коллатеральная связка
+ligamentum anulare radii;ligamentum anulare radii;Кольцевая связка лучевой кости
+membrana interossea antebrachii;membrana interossea antebrachii;Межкостная перепонка предплечья
+articulatio radiocarpea;articulatio radiocarpea;Лучезапястный сустав
+articulatio mediocarpea;articulatio mediocarpea;Среднезапястный сустав
+ligamentum collaterale carpi radiale;ligamentum collaterale carpi radiale;Лучевая коллатеральная связка запястья
+ligamentum collaterale carpi ulnare;ligamentum collaterale carpi ulnare;Локтевая коллатеральная связка запястья
+canalis carpi;canalis carpi;Канал запястья
+membrana obturatoria;membrana obturatoria;Запирательная мембрана
+canalis obturatorius;canalis obturatorius;Запирательный канал
+foramen ischiadicum majus;foramen ischiadicum majus;Большое седалищное отверстие
+foramen ischiadicum minus;foramen ischiadicum minus;Малое седалищное отверстие
+symphysis pubica;symphysis pubica;Лобковый симфиз
+ligamentum pubicum superius;ligamentum pubicum superius;Верхняя лобковая связка
+labrum acetabulare articulationis;labrum acetabulare articulationis;Вертлужная губа тазобедренного сустава
+ligamentum capitis femoris;ligamentum capitis femoris;Связка головки бедренной кости
+ligamentum;ligamentum;Малоберцовая коллатеральная связка (коленного сустава)
+ligamentum patellae;ligamentum patellae;Связка надколенника
+ligamentum transversum genus;ligamentum transversum genus;Поперечная связка колена
+meniscus lateralis articulationis;meniscus lateralis articulationis;Латеральный мениск коленного сустава
+meniscus medialis articulationis;meniscus medialis articulationis;Медиальный мениск коленного сустава
+ligamentum cruciatum anterius genus;ligamentum cruciatum anterius genus;Передняя крестообразная связка колена
+ligamentum cruciatum posterius genus;ligamentum cruciatum posterius genus;Задняя крестообразная связка колена
+membrana interossea cruris;membrana interossea cruris;Межкостная перепонка голени
+ligamentum mediale deltoideum;ligamentum mediale (deltoideum);Медиальная связка голеностопного сустава
+ligamentum laterale;ligamentum laterale;Латеральная связка голеностопного сустава
+articulatio tarsi;articulatio tarsi;Поперечный сустав предплюсны (Шопаров сустав)
+ligamentum bifurcatum pedis;ligamentum bifurcatum pedis;Раздвоенная связка стопы
+ligamentum plantare longum;ligamentum plantare longum;Длинная подошвенная связка
+musculus trapezius;musculus trapezius;Трапециевидная мышца
+musculus latissimus dorsi;musculus latissimus dorsi;Широчайшая мышца спины
+musculus rhomboideus;musculus rhomboideus;Ромбовидная мышца
+musculus levator scapulae;musculus levator scapulae;Мышца поднимающая лопатку
+musculus erector spinae;musculus erector spinae;Мышца выпрямляющая позвоночник
+musculus pectoralis minor;musculus pectoralis minor;Малая грудная мышца
+musculus serratus anterior;musculus serratus anterior;Передняя зубчатая мышца
+pars lumbalis diaphragmatis;pars lumbalis diaphragmatis;Поясничная часть диафрагмы
+pars costalis diaphragmatis;pars costalis diaphragmatis;Реберная часть диафрагмы
+pars sternalis diaphragmatis;pars sternalis diaphragmatis;Грудинная часть диафрагмы
+hiatus aorticus diaphragmatis;hiatus aorticus diaphragmatis;Аортальное отверстие диафрагмы
+foramen venae cavae inferioris;foramen venae cavae inferioris;Отверстие нижней полой вены
+lamina anterior;lamina anterior;Передняя пластинка влагалища прямой мышцы живота
+musculus rectus abdominis;musculus rectus abdominis;Прямая мышца живота
+ligamentum inguinale;ligamentum inguinale;Паховая связка
+anulus inguinalis superficialis;anulus inguinalis superficialis;Поверхностное кольцо пахового канала
+musculus obliquus externus abdominis;musculus obliquus externus abdominis;Наружная косая мышца живота
+musculus obliquus internus abdominis;musculus obliquus internus abdominis;Внутренняя косая мышца живота
+musculus transversus abdominis;musculus transversus abdominis;Поперечная мышца живота
+trigonum submandibulare;trigonum submandibulare;Поднижнечелюстной треугольник
+musculus stylohyoideus;musculus stylohyoideus;Шилоподъязычная мышца
+musculus digastricus;musculus digastricus;Двубрюшная мышца
+trigonum caroticum;trigonum caroticum;Сонный треугольник
+musculus scalenus anterior;musculus scalenus anterior;Передняя лестничная мышца
+musculus scalenus medius;musculus scalenus medius;Средняя лестничная мышца
+musculus scalenus posterior;musculus scalenus posterior;Задняя лестничная мышца
+aponeurosis epicranialis galea;aponeurosis epicranialis (galea;Надчерепной апоневроз (сухожильный шлем)
+musculus orbicularis oculi;musculus orbicularis oculi;Круговая мышца глаза
+musculus zygomaticus major;musculus zygomaticus major;Большая скуловая мышца
+musculus levator labii superioris;musculus levator labii superioris;Мышца, поднимающая верхнюю губу
+musculus buccinator;musculus buccinator;Щёчная мышца
+musculus temporalis;musculus temporalis;Височная мышца
+musculus masseter;musculus masseter;Жевательная мышца
+musculus pterygoideus lateralis;musculus pterygoideus lateralis;Латеральная крыловидная мышца
+musculus pterygoideus medialis;musculus pterygoideus medialis;Медиальная крыловидная мышца
+musculus deltoideus;musculus deltoideus;Дельтовидная мышца
+musculus supraspinatus;musculus supraspinatus;Надостная мышца
+musculus infraspinatus;musculus infraspinatus;Подостная мышца
+musculus subscapularis;musculus subscapularis;Подлопаточная мышца
+musculus teres minor;musculus teres minor;Малая круглая мышца
+musculus teres major;musculus teres major;Большая круглая мышца
+caput longum musculi bicipitis;caput longum musculi bicipitis;Длинная головка двухглавой мышцы плеча
+cavum axillare;cavum axillare;Подмышечная полость
+foramen trilaterum;foramen trilaterum;Трехстороннее отверстие
+foramen quadrilaterum;foramen quadrilaterum;Четырехстороннее отверстие
+fossa cubiti;fossa cubiti;Локтева ямка
+musculus anconeus;musculus anconeus;Локтевая мышца
+musculus flexor carpi radialis;musculus flexor carpi radialis;Лучевой сгибатель запястья
+musculus pronator teres;musculus pronator teres;Круглый пронатор
+musculus flexor carpi ulnaris;musculus flexor carpi ulnaris;Локтевой сгибатель запястья
+musculus flexor digitorum;musculus flexor digitorum;Поверхностный сгибатель пальцев (кисти)
+musculus flexor digitorum profundus;musculus flexor digitorum profundus;Глубокий сгибатель пальцев (кисти)
+musculus flexor pollicis longus;musculus flexor pollicis longus;Длинный сгибатель большого пальца
+musculus pronator quadratus;musculus pronator quadratus;Квадратный пронатор
+retinaculum flexorum;retinaculum flexorum;Удерживатель сгибателей
+musculus extensor carpi radialis;musculus extensor carpi radialis;Длинный лучевой разгибатель запястья
+musculus extensor digitorum manus;musculus extensor digitorum (manus);Разгибатель пальцев (кисти)
+musculus extensor carpi ulnaris;musculus extensor carpi ulnaris;Локтевой разгибатель запястья
+musculus supinator;musculus supinator;Супинатор
+musculus abductor;musculus abductor;Длинная мышца, отводящая большой палец (кисти)
+musculus extensor pollicis;musculus extensor pollicis;Короткий разгибатель большого пальца (кисти)
+musculus flexor pollicis brevis;musculus flexor pollicis brevis;Короткий сгибатель большого пальца (кисти)
+musculus adductor pollicis;musculus adductor pollicis;Мышца, приводящая большой палец (кисти)
+musculus flexor digiti minimi brevis;musculus flexor digiti minimi brevis;Короткий сгибатель мизинца (кисти)
+musculus opponens digiti;musculus opponens digiti;Мышца, противопоставляющая мизинец (кисти)
+musculi lumbricales;musculi lumbricales;Червеобразные мышцы
+musculi interossei;musculi interossei;Межкостные мышцы
+retinaculum extensorum;retinaculum extensorum;Удерживатель разгибателей
+lacuna musculorum;lacuna musculorum;Мышечная лакуна (на бедре)
+lacuna vasorum;lacuna vasorum;Сосудистая лакуна (на бедре)
+canalis femoralis;canalis femoralis;Бедренный канал
+musculus tensor fasciae latae;musculus tensor fasciae latae;Мышца, напрягающая широкую фасцию
+musculus gluteus maximus;musculus gluteus maximus;Большая ягодичная мышца
+musculus gluteus medius;musculus gluteus medius;Средняя ягодичная мышца
+musculus gluteus minimus;musculus gluteus minimus;Малая ягодичная мышца
+musculus piriformis;musculus piriformis;Грушевидная мышца
+foramen suprapiriforme;foramen suprapiriforme;Надгрушевидное отверстие
+foramen infrapiriforme;foramen infrapiriforme;Подгрушевидное отверстие
+musculus sartorius;musculus sartorius;Портняжная мышца
+musculus rectus femoris musculus;musculus rectus femoris (musculus;Прямая мышца (четырехглавая мышца)
+musculus adductor longus;musculus adductor longus;Длинная приводящая мышца бедра
+musculus gracilis;musculus gracilis;Тонкая мышца
+musculus adductor femoris magnus;musculus adductor femoris magnus;Большая приводящая мышца бедра
+musculus pectineus;musculus pectineus;Гребенчатая мышца
+fascia lata femoris;fascia lata femoris;Широкая фасция бедра
+canalis adductorius;canalis adductorius;Приводящий канал
+hiatus saphenus;hiatus saphenus;Подкожная щель (бедренного канала)
+musculus biceps femoris;musculus biceps femoris;Двуглавая мышца бедра
+musculus semitendinosus;musculus semitendinosus;Полусухожильная мышца
+musculus semimembranosus;musculus semimembranosus;Полуперепончатая мышца
+musculus tibialis anterior;musculus tibialis anterior;Передняя большеберцовая мышца
+musculus extensor digitorum longus;musculus extensor digitorum longus;Длинный разгибатель пальцев (стопы)
+musculus extensor hallucis;musculus extensor hallucis;Длинный разгибатель большого пальца (стопы)
+musculus peroneus longus;musculus peroneus longus;Длинная малоберцовая мышца
+musculus peroneus brevis;musculus peroneus brevis;Короткая малоберцовая мышца
+musculus triceps surae;musculus triceps surae;Трехглавая мышца голени
+musculus gastrocnemius;musculus gastrocnemius;Икроножная мышца
+musculus soleus;musculus soleus;Камбаловидная мышца
+musculus flexor digitorum longus;musculus flexor digitorum longus;Длинный сгибатель пальцев (стопы)
+musculus flexor hallucis longus;musculus flexor hallucis longus;Длинный сгибатель большого пальца (стопы)
+retinaculum;retinaculum;Верхний удерживатель сухожилий разгибателей (стопы)
+musculus extensor digitorum;musculus extensor digitorum;Короткий разгибатель пальцев (стопы)
+musculus flexor digitorum pedis brevis;musculus flexor digitorum pedis brevis;Короткий сгибатель пальцев (стопы)
+aponeurosis plantaris;aponeurosis plantaris;Подошвенный апонервоз
+glandula salivaria sublingualis;glandula salivaria sublingualis;Подъязычная слюнная железа
+glandula salivaria submandibularis;glandula salivaria submandibularis;Поднижнечелюстная слюнная железа
+glandula salivaria parotis;glandula salivaria parotis;Околоушная слюнная железа
+corona dentis;corona dentis;Коронка зуба
+cervix dentis;cervix dentis;Шейка зуба
+radix dentis;radix dentis;Корень зуба
+dentes incisivi;dentes incisivi;Резцы
+dentes canini;dentes canini;Kлыки
+dentes premolares;dentes premolares;Малые коренные зубы
+dentes molares;dentes molares;Большие коренные зубы
+dens serotinus;dens serotinus;Зуб мудрости
+corpus linguae;corpus linguae;Тело языка
+radix linguae;radix linguae;Корень языка
+dorsum linguae;dorsum linguae;Спинка языка
+papillae linguae fungiformes;papillae linguae fungiformes;Грибовидные сосочки языка
+papillae linguae vallatae;papillae linguae vallatae;Желобовидные сосочки языка
+papillae linguae foliatae;papillae linguae foliatae;Листовидные сосочки языка
+foramen linguae caecum;foramen linguae caecum;Слепое отверстие языка
+tonsilla lingualis;tonsilla lingualis;Язычная миндалина
+palatum molle;palatum molle;Мягкое небо
+torus tubarius;torus tubarius;Трубный валик
+fornix pharyngis;fornix pharyngis;Свод глотки
+tonsilla pharyngealis;tonsilla pharyngealis;Глоточная миндалина
+ostium pharyngeum tubae auditivae;ostium pharyngeum tubae auditivae;Глоточное отверстие слуховой трубы
+musculus constrictor pharyngis superior;musculus constrictor pharyngis superior;Верхний констриктор глотки
+musculus constrictor pharyngis medius;musculus constrictor pharyngis medius;Средний констриктор глотки
+musculus constrictor pharyngis inferior;musculus constrictor pharyngis inferior;Нижний констриктор глотки
+pars cervicalis oesophagi;pars cervicalis oesophagi;Шейная часть пищевода
+pars thoracica oesophagi;pars thoracica oesophagi;Грудная часть пищевода
+pars abdominalis oesophagi;pars abdominalis oesophagi;Брюшная часть пищевода
+paries anterior ventriculi;paries anterior ventriculi;Передняя стенка желудка
+paries posterior ventriculi;paries posterior ventriculi;Задняя стенка желудка
+curvatura ventriculi major;curvatura ventriculi major;Большая кривизна желудка
+curvatura ventriculi minor;curvatura ventriculi minor;Малая кривизна желудка
+pars cardiaca ventriculi;pars cardiaca ventriculi;Кардиальна часть желудка
+fundus ventriculi;fundus ventriculi;Дно желудка
+corpus ventriculi;corpus ventriculi;Тело желудка
+pars pylorica ventriculi;pars pylorica ventriculi;Привратниковая часть желудка
+musculus sphincter pylori;musculus sphincter pylori;Привратниковый сфинктер
+plicae circulares intestini tenuis;plicae circulares intestini tenuis;Круговые складки тонкой кишки
+pars superior duodeni;pars superior duodeni;Верхняя часть двенадцатиперстной кишки
+pars descendens duodeni;pars descendens duodeni;Нисходящая часть двенадцатиперстной кишки
+papilla duodeni major;papilla duodeni major;Большой сосочек двенадцатиперстной кишки
+papilla duodeni minor;papilla duodeni minor;Малый сосочек двенадцатиперстной кишки
+jejunum;jejunum;Тощая кишка
+ileum;ileum;Подвздошная кишка
+caecum cecum;caecum (cecum);Слепая кишка
+appendix vermiformis;appendix vermiformis;Червеобразный отросток
+colon ascendens;colon ascendens;Восходящая ободочная кишка
+flexura coli dextra;flexura coli dextra;Правый изгиб ободочной кишки
+colon transversum;colon transversum;Поперечная ободочная кишка
+flexura coli sinistra;flexura coli sinistra;Левый изгиб ободочной кишки
+colon descendens;colon descendens;Нисходящая ободочная кишка
+colon sigmoideum;colon sigmoideum;Сигмовидная ободочная кишка
+haustra coli;haustra coli;Гаустры
+appendices epiploicae omentales;appendices epiploicae (omentales);Сальниковые отростки
+taenia mesocolica;taenia mesocolica;Брыжеечная лента ободочной кишки
+taenia coli omentalis;taenia coli omentalis;Сальниковая лента ободочная кишка
+taenia coli libera;taenia coli libera;Свободная лента ободочной кишки
+plicae coli semilunares;plicae coli semilunares;Полулунные складки ободочной кишки
+rectum;rectum;Прямая кишка
+facies diaphragmatica hepatis;facies diaphragmatica hepatis;Диафрагмальная поверхность печени
+facies visceralis hepatis;facies visceralis hepatis;Висцеральная поверхность печени
+fossa vesicae felleae;fossa vesicae felleae;Ямка желчного пузыря
+porta hepatis;porta hepatis;Ворота печени
+impressio gastrica;impressio gastrica;Желудочное вдавление (на печени)
+impressio renalis;impressio renalis;Почечное вдавление (на печени)
+lobus hepatis dexter;lobus hepatis dexter;Правая доля печени
+lobus hepatis sinister;lobus hepatis sinister;Левая доля печени
+lobus quadratus hepatis;lobus quadratus hepatis;Квадратная доля печени
+lobus caudatus hepatis;lobus caudatus hepatis;Хвостатая доля печени
+sulcus venae cavae hepatis;sulcus venae cavae (hepatis);Борозда нижней полой вены (печени)
+fissura ligamenti teretis hepatis;fissura ligamenti teretis (hepatis);Щель круглой связки печени
+ligamentum teres hepatis;ligamentum teres hepatis;Круглая связка печени
+ductus hepaticus communis;ductus hepaticus communis;Общий печеночный проток
+ductus hepaticus dexter;ductus hepaticus dexter;Правый печеночный проток
+ductus hepaticus sinister;ductus hepaticus sinister;Левый печеночный проток
+fundus vesicae felleae;fundus vesicae felleae;Дно желчного пузыря
+corpus vesicae felleae;corpus vesicae felleae;Тело желчного пузыря
+collum vesicae felleae;collum vesicae felleae;Шейка желчного пузыря
+ductus cysticus;ductus cysticus;Пузырный проток
+ductus choledochus;ductus choledochus;Общий желчный проток
+caput pancreatis;caput pancreatis;Головка поджелудочной железы
+corpus pancreatis;corpus pancreatis;Тело поджелудочной железы
+cauda pancreatis;cauda pancreatis;Хвост поджелудочной железы
+mesenterium;mesenterium;Брыжейка тонкой кишки
+mesocolon sigmoideum;mesocolon sigmoideum;Брыжейка сигмовидной кишки
+omentum majus;omentum majus;Большой сальник
+omentum minus;omentum minus;Малый сальник
+foramen epiploicum omentale;foramen epiploicum (omentale);Сальниковое отверстие
+mesoappendix;mesoappendix;Брыжейка аппендикса
+bursa hepatica;bursa hepatica;Печеночная сумка
+bursa pregastrica;bursa pregastrica;Преджелудочная сумка
+bursa omentalis;bursa omentalis;Сальниковая сумка
+sinus mesentericus dexter;sinus mesentericus dexter;Правый брыжеечный синус (брюшины)
+sinus mesentericus sinister;sinus mesentericus sinister;Левый брыжеечный синус ( брюшины)
+septum nasi;septum nasi;Перегородка носа
+concha nasalis superior;concha nasalis superior;Верхняя носовая раковина
+concha nasalis media;concha nasalis media;Средняя носовая раковина
+concha nasalis inferior;concha nasalis inferior;Нижняя носовая раковина
+meatus nasi superior;meatus nasi superior;Верхний носовой ход
+meatus nasi medius;meatus nasi medius;Средний носовой ход
+meatus nasi inferior;meatus nasi inferior;Нижний носовой ход
+larynx;larynx;Гортань (на трупе)
+prominentia laryngea;prominentia laryngea;Выступ гортани
+cartilago thyroidea laryngis;cartilago thyroidea laryngis;Щитовидный хрящ гортани
+cornu superius cartilaginis thyroideae;cornu superius cartilaginis thyroideae;Верхний рог щитовидного хряща
+cornu inferius cartilaginis thyroideae;cornu inferius cartilaginis thyroideae;Нижний рог щитовидного хряща
+arcus cartilaginis cricoideae;arcus cartilaginis cricoideae;Дуга перстневидного хряща
+lamina cartilaginis cricoideae;lamina cartilaginis cricoideae;Пластинка перстневидного хряща
+cartilago arytenoidea;cartilago arytenoidea;Черпаловидный хрящ
+processus muscularis;processus muscularis;Мышечный отросток черпаловидного хряща
+processus vocalis cartilaginis;processus vocalis cartilaginis;Голосовой отросток черпаловидного хряща
+apex cartilaginis arytenoideae;apex cartilaginis arytenoideae;Верхушка черпаловидного хряща
+epiglottis;epiglottis;Надгортанник
+incisura interarytenoidea;incisura interarytenoidea;Межчерпаловидная вырезка
+aditus laryngis;aditus laryngis;Вход в гортань
+vestibulum laryngis;vestibulum laryngis;Преддверие гортани
+plica vocalis;plica vocalis;Голосовая связка гортани
+plica vestibularis;plica vestibularis;Складка преддверия (гортани)
+ventriculus laryngis;ventriculus laryngis;Желудочек гортани
+cavitas infraglottica laryngis;cavitas infraglottica laryngis;Подголосовая полость гортани
+rima glottidis;rima glottidis;Голосовая щель
+pars intermembranacea rimae;pars intermembranacea rimae;Межперепончатая часть голосовой щели
+pars intercartilaginea rimae glottidis;pars intercartilaginea rimae glottidis;Межхрящевая часть голосовой щели
+musculus cricothyroideus;musculus cricothyroideus;Перстнещитовидная мышца
+musculus arytenoideus transversus;musculus arytenoideus transversus;Поперечная черпаловидная мышца
+musculus arytenoideus obliquus;musculus arytenoideus obliquus;Косая черпаловидная мышца
+trachea;trachea;Трахея
+cartilagines tracheales;cartilagines tracheales;Хрящи трахеи
+ligamenta anularia tracheae;ligamenta anularia tracheae;Кольцевые связки трахеи
+paries membranaceus;paries membranaceus;Перепончатая стенка трахеи
+bifurcatio tracheae;bifurcatio tracheae;Бифуркация трахеи
+bronchus principalis dexter;bronchus principalis dexter;Правый главный бронх
+bronchus principalis sinister;bronchus principalis sinister;Левый главный бронх
+basis pulmonis;basis pulmonis;Основание легкого
+apex pulmonis;apex pulmonis;Верхушка легкого
+facies costalis pulmonis;facies costalis pulmonis;Реберная поверхность легкого
+facies medialis pulmonis;facies medialis pulmonis;Медиальная поверхность легкого
+facies diaphragmatica pulmonis;facies diaphragmatica pulmonis;Диафрагмальная поверхность легкого
+margo anterior pulmonis;margo anterior pulmonis;Передний край легкого
+lingula pulmonis sinistri;lingula pulmonis sinistri;Язычок левого легкого
+incisura cardiaca pulmonis sinistri;incisura cardiaca pulmonis sinistri;Сердечная вырезка левого легкого
+margo inferior pulmonis sinistri;margo inferior pulmonis sinistri;Нижний край левого легкого
+hilum pulmonis;hilum pulmonis;Ворота легкого
+radix pulmonis;radix pulmonis;Корень легкого
+lobus medius pulmonis dextri;lobus medius pulmonis dextri;Средняя доля правого легкого
+fissura obliqua pulmonis;fissura obliqua pulmonis;Косая щель легкого
+fissura horizontalis pulmonis dextri;fissura horizontalis pulmonis dextri;Горизонтальная щель правого легкого
+cavitas pleuralis;cavitas pleuralis;Плевральная полость
+cupula pleurae;cupula pleurae;Купол плевры
+pleura visceralis pulmonalis;pleura visceralis (pulmonalis);Висцеральная (легочная) плевра
+pleura parietalis;pleura parietalis;Париетальная плевра
+pleura mediastinalis;pleura mediastinalis;Медиастинальная плевра
+pleura diaphragmatica;pleura diaphragmatica;Диафрагмальная плевра
+hilum renalis;hilum renalis;Почечные ворота
+sinus renalis;sinus renalis;Почечная пазуха
+capsula fibrosa renis;capsula fibrosa renis;Фиброзная капсула почки
+cortex renis;cortex renis;Корковое вещество почки
+medulla renis;medulla renis;Мозговое вещество почки
+pyramis renalis;pyramis renalis;Почечная пирамида
+papilla renalis;papilla renalis;Почечный сосочек
+pelvis renalis;pelvis renalis;Почечная лоханка
+calyx renalis major;calyx renalis major;Большая почечная чашка
+calyx renalis minor;calyx renalis minor;Малая почечная чашка
+vesica urinaria;vesica urinaria;Мочевой пузырь
+fundus vesicae urinariae;fundus vesicae urinariae;Дно мочевого пузыря
+cervix vesicae urinariae;cervix vesicae urinariae;Шейка мочевого пузыря
+trigonum vesicae urinariae;trigonum vesicae urinariae;Мочепузырный треугольник
+ostium ureteris;ostium ureteris;Мочеточниковое отверстие
+ostium urethrae internum;ostium urethrae internum;Внутреннее отверстие мочеиспускательного канала
+testis;testis;Яичко
+tunica albuginea testis;tunica albuginea testis;Белочная оболочка яичка
+epididymis;epididymis;Придаток яичка
+caput epididymidis;caput epididymidis;Головка придатка яичка
+corpus epididymidis;corpus epididymidis;Тело придатка яичка
+ductus deferens;ductus deferens;Семявыносящий проток
+ampulla ductus deferentis;ampulla ductus deferentis;Ампула семявыносящего протока
+vesicula seminalis;vesicula seminalis;Семенной пузырек
+colliculus seminalis;colliculus seminalis;Семенной бугорок
+funiculus spermaticus;funiculus spermaticus;Семенной канатик
+prostata;prostata;Предстательная железа
+isthmus prostatae lobus;isthmus prostatae (lobus;Перешеек предстательной железы (средняя доля)
+glans penis;glans penis;Головка полового члена
+preputium penis;preputium penis;Крайняя плоть полового члена
+corpus cavernosum penis;corpus cavernosum penis;Пещеристое тело полового члена
+corpus spongiosum penis;corpus spongiosum penis;Губчатое тело полового члена
+pars prostatica;pars prostatica;Предстательная часть мужского мочеиспускательного канала
+pars;pars;Перепончатая часть мужского мочеиспускательного канала
+pars spongiosa;pars spongiosa;Губчатая часть мужского мочеиспускательного канала
+scrotum;scrotum;Мошонка
+centrum tendineum perinei;centrum tendineum perinei;Сухожильный центр промежности
+diaphragma pelvis;diaphragma pelvis;Диафрагма таза
+musculus levator ani;musculus levator ani;Мышца, поднимающая задний проход
+musculus sphincter ani externus;musculus sphincter ani externus;Наружный сфинктер заднего прохода
+ovarium;ovarium;Яичник
+margo liber ovarii;margo liber ovarii;Свободный край яичника
+margo mesovaricus ovarii;margo mesovaricus ovarii;Брыжеечный край яичника
+ligamentum ovarii proprium;ligamentum ovarii proprium;Собственная связка яичника
+ligamentum suspensorium ovarii;ligamentum suspensorium ovarii;Поддерживающая связка яичника
+tuba uterina;tuba uterina;Маточная труба
+fimbriae tubae uterinae;fimbriae tubae uterinae;Бахромки маточной трубы
+infundibulum tubae uterinae;infundibulum tubae uterinae;Воронка маточной трубы
+ampulla tubae uterinae;ampulla tubae uterinae;Ампула маточной трубы
+isthmus tubae uterinae;isthmus tubae uterinae;Перешеек маточной трубы
+corpus uteri;corpus uteri;Тело матки
+fundus uteri;fundus uteri;Дно матки
+cervix uteri;cervix uteri;Шейка матки
+portio supravaginalis cervicis uteri;portio supravaginalis cervicis uteri;Надвлагалищная часть шейки матки
+portio vaginalis cervicis uteri;portio vaginalis cervicis uteri;Влагалищная часть шейки матки
+ligamentum uteri latum;ligamentum uteri latum;Широкая связка матки
+ligamentum uteri teres;ligamentum uteri teres;Круглая связка матки
+fornix vaginae posterior;fornix vaginae posterior;Задний свод влагалища
+labium pudendi majus;labium pudendi majus;Большая половая губа
+labium pudendi minus;labium pudendi minus;Малая половая губа
+vestibulum vaginae;vestibulum vaginae;Преддверие влагалища
+clitoris;clitoris;Клитор
+ostium externum;ostium externum;Наружное отверстие женского мочеиспускательного канала
+basis cordis;basis cordis;Основание сердца
+apex cordis;apex cordis;Верхушка сердца
+facies diaphragmatica;facies diaphragmatica;Диафрагмальная (нижняя) поверхность сердца
+atrium cordis dextrum;atrium cordis dextrum;Правое предсердие
+atrium cordis sinistrum;atrium cordis sinistrum;Левое предсердие
+auricula cordis dextra;auricula cordis dextra;Правое ушко сердца
+auricula cordis sinistra;auricula cordis sinistra;Левое ушко сердца
+sulcus cordis coronalis;sulcus cordis coronalis;Венечная борозда сердца
+sulcus interventricularis cordis;sulcus interventricularis cordis;Передняя межжелудочковая борозда
+ventriculus dexter;ventriculus dexter;Правый желудочек сердца
+ventriculus sinister;ventriculus sinister;Левый желудочек сердца
+ostium aortae;ostium aortae;Отверстие аорты ( в сердце)
+valva trunci pulmonalis;valva trunci pulmonalis;Клапан легочного ствола
+musculi pectinati;musculi pectinati;Гребенчатые мышцы (предсердий)
+fossa ovalis;fossa ovalis;Овальная ямка (предсердия)
+ostium venae cavae superioris;ostium venae cavae superioris;Отверстие верхней полой вены (в сердце)
+ostium venae cavae inferioris;ostium venae cavae inferioris;Отверстие нижней полой вены (в сердце)
+trabeculae carneae;trabeculae carneae;Мясистые трабекулы
+musculi papillares;musculi papillares;Сосочковые мышцы
+chordae tendineae;chordae tendineae;Сухожильные хорды
+pericardium;pericardium;Перикард
+sinus transversus pericardii;sinus transversus pericardii;Поперечный синус перикарда
+sinus obliquus pericardii;sinus obliquus pericardii;Косой синус перикарда
+arteria coronaria dextra;arteria coronaria dextra;Правая венечная артерия
+arteria coronaria sinistra;arteria coronaria sinistra;Левая венечная артерия
+ramus interventricularis anterior;ramus interventricularis anterior;Передняя межжелудочковая ветвь
+sinus coronarius cordis;sinus coronarius cordis;Венечный синус сердца
+truncus pulmonalis;truncus pulmonalis;Легочный ствол
+arteria pulmonalis dextra;arteria pulmonalis dextra;Правая легочная артерия
+arteria pulmonalis sinistra;arteria pulmonalis sinistra;Левая легочная артерия
+bulbus aortae;bulbus aortae;Луковица аорты
+pars ascendens aortae;pars ascendens aortae;Восходящая часть аорты
+arcus aortae;arcus aortae;Дуга аорты
+truncus brachiocephalicus;truncus brachiocephalicus;Плечеголовной ствол
+arteria carotis communis sinistra;arteria carotis communis sinistra;Левая общая сонная артерия
+arteria carotis communis dextra;arteria carotis communis dextra;Правая общая сонная артерия
+arteria carotis externa;arteria carotis externa;Наружняя сонная артерия
+arteria thyroidea superior;arteria thyroidea superior;Верхняя щитовидная артерия
+arteria lingualis;arteria lingualis;Язычная артерия
+arteria facialis;arteria facialis;Лицевая артерия
+arteria occipitalis;arteria occipitalis;Затылочная артерия
+arteria auricularis pasterior;arteria auricularis pasterior;Задняя ушная артерия
+arteria pharyngea ascendens;arteria pharyngea ascendens;Восходящая глоточная артерия
+arteria temporalis superficialis;arteria temporalis superficialis;Поверхностная височная артерия
+arteria maxillaris;arteria maxillaris;Верхнечелюстная артерия
+arteria alveolaris inferior;arteria alveolaris inferior;Нижняя альвеолярная артерия
+arteria meningea media;arteria meningea media;Средняя менингеальная артерия
+arteria carotis interna;arteria carotis interna;Внутренняя сонная артерия
+arteria ophthalmica;arteria ophthalmica;Глазная артерия
+arteria cerebri anterior;arteria cerebri anterior;Передняя мозговая артерия
+arteria cerebri media;arteria cerebri media;Средняя мозговая артерия
+arteria subclavia;arteria subclavia;Подключичная артерия
+arteria vertebralis;arteria vertebralis;Позвоночная артерия
+arteria basilaris;arteria basilaris;Базилярная артерия
+arteria cerebri posterior;arteria cerebri posterior;Задняя мозговая артерия
+circulis arteriosus cerebri;circulis arteriosus cerebri;Артериальный (виллизиев) круг большого мозга
+arteria thoracica interna;arteria thoracica interna;Внутренняя грудная артерия
+arteria thyroidea inferior;arteria thyroidea inferior;Нижняя щитовидная артерия
+arteria suprascapularis;arteria suprascapularis;Надлопаточная артерия
+arteria transversa colli;arteria transversa colli;Поперечная артерия шеи
+arteria axillaris;arteria axillaris;Подмышечная артерия
+arteria thoracica lateralis;arteria thoracica lateralis;Латеральная грудная артерия
+arteria subscapularis;arteria subscapularis;Подлопаточная артерия
+arteria circumflexa scapulae;arteria circumflexa scapulae;Артерия, огибающая лопатку
+arteria circumflexa humeri;arteria circumflexa humeri;Задняя артерия, огибающая плечевую кость
+arteria brachialis;arteria brachialis;Плечевая артерия
+arteria profunda brachii;arteria profunda brachii;Глубокая артерия плеча
+arteria collateralis ulnaris superior;arteria collateralis ulnaris superior;Верхняя локтевая коллатеральная артерия
+arteria collateralis ulnaris inferior;arteria collateralis ulnaris inferior;Нижняя локтевая коллатеральная артерия
+arteria radialis;arteria radialis;Лучевая артерия
+arteria ulnaris;arteria ulnaris;Локтевая артерия
+arcus palmaris superficialis;arcus palmaris superficialis;Поверхностная ладонная дуга
+arcus palmaris profundus;arcus palmaris profundus;Глубокая ладонная дуга
+arteriae digitales palmares communes;arteriae digitales palmares communes;Общие ладонные пальцевые артерии
+arteria princeps pollicis;arteria princeps pollicis;Артерия большого пальца кисти
+arteriae metacarpeae metacarpales palmares;arteriae metacarpeae (metacarpales) palmares;Ладонные пястные артерии
+aorta thoracica pars thoracica aortae;aorta thoracica (pars thoracica aortae);Грудная аорта
+arteriae intercostales posteriores;arteriae intercostales posteriores;Задние межреберные артерии
+aorta abdominalis pars abdominalis aortae;aorta abdominalis (pars abdominalis aortae);Брюшная аорта
+arteriae lumbales;arteriae lumbales;Поясничные артерии
+arteria phrenica inferior;arteria phrenica inferior;Нижняя диафрагмальная артерия
+truncus coeliacus celiacus;truncus coeliacus (celiacus);Чревный ствол
+arteria lienalis splenica;arteria lienalis (splenica);Селезеночная артерия
+arteria gastrica sinistra;arteria gastrica sinistra;Левая желудочная артерия
+arteria hepatica communis;arteria hepatica communis;Общая печеночная артерия
+arteria hepatica propria;arteria hepatica propria;Собственная печеночная артерия
+arteria mesenterica superior;arteria mesenterica superior;Верхняя брыжеечная артерия
+arteria colica dextra;arteria colica dextra;Правая ободочная артерия
+arteria colica media;arteria colica media;Средняя ободочная артерия
+arteria mesenterica inferior;arteria mesenterica inferior;Нижняя брыжеечная артерия
+arteria colica sinistra;arteria colica sinistra;Левая ободочная артерия
+arteriae sigmoideae;arteriae sigmoideae;Сигмовидные артерии
+arteria rectalis superior;arteria rectalis superior;Верхняя прямокишечная артерия
+arteria suprarenalis media;arteria suprarenalis media;Средняя надпочечниковая артерия
+arteria renalis;arteria renalis;Почечная артерия
+arteria suprarenalis inferior;arteria suprarenalis inferior;Нижняя надпочечниковая артерия
+arteria testicularis ovarica;arteria testicularis (ovarica);Яичковая (яичниковая) артерия
+arteria iliaca communis;arteria iliaca communis;Общая подвздошная артерия
+arteria glutea superior;arteria glutea superior;Верхняя ягодичная артерия
+arteria umbilicalis;arteria umbilicalis;Пупочная артерия
+arteria obturatoria;arteria obturatoria;Запирательная артерия
+arteria uterina;arteria uterina;Маточная артерия
+arteriae vesicales;arteriae vesicales;Мочепузырные артерия
+arteria iliaca externa;arteria iliaca externa;Наружная подвздошная артерия
+arteria epigastrica inferior;arteria epigastrica inferior;Нижняя надчревная артерия
+arteria femoralis;arteria femoralis;Бедренная артерия
+arteria profunda femoris;arteria profunda femoris;Глубокая артерия бедра
+arteria circumflexa;arteria circumflexa;Медиальная артерия, огибающая бедренную кость
+arteria genus descendens;arteria genus descendens;Нисходящая коленная артерия
+arteria poplitea;arteria poplitea;Подколенная артерия
+arteria genus media;arteria genus media;Средняя артерия колена
+arteria tibialis posterior;arteria tibialis posterior;Задняя большеберцовая артерия
+arteria plantaris lateralis;arteria plantaris lateralis;Латеральная подошвенная артерия
+arteria plantaris medialis;arteria plantaris medialis;Медиальная подошвенная артерия
+arteria tibialis anterior;arteria tibialis anterior;Передняя большеберцовая артерия
+arteria dorsalis pedis;arteria dorsalis pedis;Тыльная артерия стопы
+arcus arteriosus dorsalis;arcus arteriosus dorsalis;Тыльная артериальная дуга (стопы)
+vena cava superior;vena cava superior;Верхняя полая вена
+vena azygos;vena azygos;Непарная вена
+vena hemiazygos;vena hemiazygos;Полунепарная вена
+vena hemiazygos accessoria;vena hemiazygos accessoria;Добавочная полунепарная вена
+venae intercostales posteriores;venae intercostales posteriores;Задние межреберные вены
+vena brachiocephalica dextra;vena brachiocephalica dextra;Правая плечеголовная вена
+vena brachiocephalica sinistra;vena brachiocephalica sinistra;Левая плечеголовная вена
+vena jugularis interna;vena jugularis interna;Внутренняя яремная вена
+vena jugularis externa;vena jugularis externa;Наружная яремная вена
+vena subclavia;vena subclavia;Подключичная вена
+vena cephalica;vena cephalica;Латеральная подкожная вена руки
+vena basilica;vena basilica;Медиальная подкожная вена руки
+vena axillaris;vena axillaris;Подмышечная вена
+vena brachialis;vena brachialis;Плечевая вена
+vena ulnaris;vena ulnaris;Локтевая вена
+vena radialis;vena radialis;Лучевая вена
+vena cava inferior;vena cava inferior;Нижняя полая вена
+venae lumbales;venae lumbales;Поясничные вены
+vena testicularis ovarica;vena testicularis (ovarica);Яичковая (яичниковая) вена
+vena renalis;vena renalis;Почечная вена
+vena suprarenalis;vena suprarenalis;Надпочечниковая вена
+vena portae portalis;vena portae (portalis);Воротная вена
+vena mesenterica superior;vena mesenterica superior;Верхняя брыжеечная вена
+vena mesenterica inferior;vena mesenterica inferior;Нижняя брыжеечная вена
+vena lienalis;vena lienalis;Селезеночная вена
+vena iliaca communis;vena iliaca communis;Общая подвздошная вена
+vena iliaca interna;vena iliaca interna;Внутренняя подвздошная вена
+vena iliaca externa;vena iliaca externa;Наружная подвздошная вена
+vena saphena magna;vena saphena magna;Большая подкожная вена ноги
+vena saphena parva;vena saphena parva;Малая подкожная вена ноги
+vena femoralis;vena femoralis;Бедренная вена
+vena poplitea;vena poplitea;Подколенная вена
+vena tibialis anterior;vena tibialis anterior;Передняя большеберцовая вена
+vena tibialis posterior;vena tibialis posterior;Задняя большеберцовая вена
+ductus thoracicus;ductus thoracicus;Грудной лимфатический проток
+nodi lymphatici submandibulares;nodi lymphatici submandibulares;Поднижнечелюстные лимфатические узлы
+nodi lymphatici lumbales;nodi lymphatici lumbales;Поясничные лимфатические узлы
+nodi lymphatici gastrici sinistri;nodi lymphatici gastrici sinistri;Левые желудочные лимфатические узлы
+nodi lymphatici gastrici dextri;nodi lymphatici gastrici dextri;Правые желудочные лимфатические узлы
+nodi lymphatici mesenterici;nodi lymphatici mesenterici;Верхние брыжеечные лимфатические узлы
+nodi lymphatici axillares;nodi lymphatici axillares;Подмышечные лимфатические узлы
+nodi lymphatici inguinales;nodi lymphatici inguinales;Паховые лимфатические узлы
+thymus;thymus;Тимус
+tonsilla palatina;tonsilla palatina;Небная миндалина
+lien splen;lien (splen);Селезенка
+hilum lienis;hilum lienis;Ворота селезенки
+fissura mediana anterior medullae;fissura mediana anterior medullae;Передняя срединная щель спинного мозга
+sulcus medianus posterior medullae;sulcus medianus posterior medullae;Задняя срединная борозда спинного мозга
+funiculus;funiculus;Задний канатик спинного мозга (на разрезе или на целом мозге)
+cornu anterius medullae spinalis;cornu anterius medullae spinalis;Передний рог спинного мозга (на разрезе)
+cornu posterius medullae spinalis;cornu posterius medullae spinalis;Задний рог спинного мозга (на разрезе)
+falx cerebri;falx cerebri;Серп большого мозга (твердая оболочка головного мозга)
+tentorium cerebelli;tentorium cerebelli;Намет мозжечка
+sinus sagittalis;sinus sagittalis;Верхний сагиттальный синус (твердой мозговой оболочки)
+sinus sagittalis inferior;sinus sagittalis inferior;Нижний сагиттальный синус
+sinus transversus;sinus transversus;Поперечный синус
+sinus sigmoideus;sinus sigmoideus;Сигмовидный синус
+sinus petrosus superior;sinus petrosus superior;Верхний каменистый синус
+sinus cavernosus;sinus cavernosus;Пещеристый синус
+pyramis medullae oblongatae;pyramis medullae oblongatae;Пирамида продолговатого мозга
+decussatio pyramidum;decussatio pyramidum;Перекрест пирамид
+oliva medullae oblongatae;oliva medullae oblongatae;Олива продолговатого мозга
+sulcus basilaris pontis;sulcus basilaris (pontis);Базилярная борозда (моста)
+pedunculus cerebellaris medius;pedunculus cerebellaris medius;Средняя мозжечковая ножка
+pedunculus cerebellaris inferior;pedunculus cerebellaris inferior;Нижняя мозжечковая ножка
+pedunculus cerebellaris superior;pedunculus cerebellaris superior;Верхняя мозжечковая ножка
+pars dorsalis;pars dorsalis;Задняя часть моста (покрышка моста на поперечном разрезе)
+corpus trapezoideum;corpus trapezoideum;Трапециевидное тело (на поперечном разрезе моста)
+pars basilaris;pars basilaris;Передняя (базилярная) часть моста на поперечном разрезе
+ventriculus quartus;ventriculus quartus;IV желудочек (на сагиттальном разрезе)
+fossa rhomboidea;fossa rhomboidea;Ромбовидная ямка
+recessus lateralis ventriculi quarti;recessus lateralis ventriculi quarti;Латеральный карман (IV желудочка)
+sulcus medianus fossa rhomboidea;sulcus medianus (fossa rhomboidea);Срединная борозда (ромбовидная ямка)
+eminentia medialis fossa;eminentia medialis (fossa;Медиальное возвышение (ромбовидная ямка)
+colliculus facialis fossa rhomboidea;colliculus facialis (fossa rhomboidea);Лицевой бугорок (ромбовидная ямка)
+sulcus terminalis fossa;sulcus terminalis (fossa;Пограничная борозда (ромбовидная ямка)
+area vestibularis fossa rhomboidea;area vestibularis (fossa rhomboidea);Вестибулярное поле (ромбовидная ямка)
+striae medullares fossa rhomboidea;striae medullares (fossa rhomboidea);Мозговые полоски (ромбовидная ямка)
+trigonum nervi;trigonum nervi;Треугольник подъязычного нерва (ромбовидная ямка)
+trigonum nervi vagi;trigonum nervi vagi;Треугольник блуждающего нерва (ромбовидная ямка)
+velum medullare superius;velum medullare superius;Верхний мозговой парус
+velum medullare inferius;velum medullare inferius;Нижний мозговой парус
+hemispherium;hemispherium;Полушарие мозжечка "Древо жизни" (на разрезе мозжечка)
+nucleus dentatus;nucleus dentatus;Зубчатое ядро (на разрезе мозжечка)
+pedunculus cerebri;pedunculus cerebri;Ножка мозга
+fossa interpeduncularis mesencephalon;fossa interpeduncularis (mesencephalon);Межножковая ямка (средний мозг)
+substantia perforata posterior;substantia perforata posterior;Заднее продырявленное вещество
+pars ventralis basis;pars ventralis (basis);Передняя часть (основание) среднего мозга
+pars dorsalis tegmentum;pars dorsalis (tegmentum);Задняя часть (покрышка) среднего мозга
+tectum mesencephali;tectum mesencephali;Крыша среднего мозга (пластинка четверохолмия)
+colliculi superiores tecti;colliculi superiores tecti;Верхние холмики крыши среднего мозга
+brachium colliculi inferioris;brachium colliculi inferioris;Ручка нижнего холмика крыши среднего мозга
+brachium colliculi superioris;brachium colliculi superioris;Ручка верхнего холмика
+aquaeductus;aquaeductus;Водопровод среднего мозга (на разрезе среднего мозга)
+nucleus ruber;nucleus ruber;Красное ядро (на разрезе среднего мозга)
+substantia nigra;substantia nigra;Черное вещество (на разрезе среднего мозга)
+diencephalon;diencephalon;Промежуточный мозг
+corpus pineale;corpus pineale;Шишковидное тело
+thalamus;thalamus;Таламус
+corpus geniculatum mediale;corpus geniculatum mediale;Медиальное коленчатое тело
+corpus geniculatum laterale;corpus geniculatum laterale;Латеральное коленчатое тело
+chiasma opticum;chiasma opticum;Зрительный перекрест
+corpus mamillare;corpus mamillare;Сосцевидное тело
+tuber cinereum;tuber cinereum;Серый бугор
+infundibulum;infundibulum;Воронка
+ventriculus tertius;ventriculus tertius;III желудочек
+sulcus hypothalamicus;sulcus hypothalamicus;Гипоталамическая борозда
+foramen interventriculare;foramen interventriculare;Межжелудочковое отверстие
+fissura longitudinalis cerebri;fissura longitudinalis cerebri;Продольная щель большого мозга
+fissura transversa cerebri;fissura transversa cerebri;Поперечная щель большого мозга
+fossa lateralis cerebri;fossa lateralis cerebri;Латеральная ямка большого мозга
+sulcus centralis cerebri;sulcus centralis cerebri;Центральная борозда полушария большого мозга
+sulcus lateralis cerebri;sulcus lateralis cerebri;Латеральная борозда полушария большого мозга
+sulcus precentralis;sulcus precentralis;Предцентральная борозда
+sulcus frontalis superior;sulcus frontalis superior;Верхняя лобная борозда
+sulcus frontalis inferior;sulcus frontalis inferior;Нижняя лобная борозда
+sulcus postcentralis;sulcus postcentralis;Постцентральная борозда
+sulcus intraparietalis;sulcus intraparietalis;Внутритеменная борозда
+sulcus temporalis superior;sulcus temporalis superior;Верхняя височная борозда
+sulcus temporalis inferior;sulcus temporalis inferior;Нижняя височная борозда
+sulcus corporis callosi;sulcus corporis callosi;Борозда мозолистого тела
+sulcus cinguli;sulcus cinguli;Поясная борозда
+sulcus calcarinus;sulcus calcarinus;Шпорная борозда
+sulcus hippocampi;sulcus hippocampi;Борозда гиппокампа
+sulcus collateralis;sulcus collateralis;Коллатеральная борозда
+sulcus olfactorius;sulcus olfactorius;Обонятельная борозда
+sulci orbitales;sulci orbitales;Глазничные борозды
+gyrus precentralis;gyrus precentralis;Предцентральная извилина
+gyrus frontalis superior;gyrus frontalis superior;Верхняя лобная извилина
+gyrus frontalis medius;gyrus frontalis medius;Средняя лобная извилина
+gyrus frontalis inferior;gyrus frontalis inferior;Нижняя лобная извилина
+gyrus postcentralis;gyrus postcentralis;Постцентральная извилина
+lobulus parietalis superior;lobulus parietalis superior;Верхняя теменная долька
+lobulus parietalis inferior;lobulus parietalis inferior;Нижняя теменная долька
+gyrus temporalis superior;gyrus temporalis superior;Верхняя височная извилина
+gyrus temporalis medius;gyrus temporalis medius;Средняя височная извилина
+gyrus temporalis inferior;gyrus temporalis inferior;Нижняя височная извилина
+gyri insulae;gyri insulae;Извилины островка
+lobulus insularis cerebri;lobulus insularis cerebri;Островковая доля большого мозга (островок)
+gyrus cinguli;gyrus cinguli;Поясная извилина
+isthmus gyri cinguli;isthmus gyri cinguli;Перешеек поясной извилины
+lobulus paracentralis;lobulus paracentralis;Парацентральная долька
+precuneus;precuneus;Предклинье
+cuneus;cuneus;Клин
+gyrus parahippocampalis;gyrus parahippocampalis;Парагиппокампальная извилина
+uncus;uncus;Крючок
+gyrus lingualis;gyrus lingualis;Язычная извилина
+gyrus rectus;gyrus rectus;Прямая извилина
+bulbus olfactorius;bulbus olfactorius;Обонятельная луковица
+tractus olfactorius;tractus olfactorius;Обонятельный тракт
+trigonum olfactorium;trigonum olfactorium;Обонятельный треугольник
+substantia perforata anterior;substantia perforata anterior;Переднее продырявленное вещество
+corpus callosum;corpus callosum;Мозолистое тело
+splenium corporis callosi;splenium corporis callosi;Валик мозолистого тела
+truncus corporis callosi;truncus corporis callosi;Ствол мозолистого тела
+genu corporis callosi;genu corporis callosi;Колено мозолистого тела
+rostrum corporis callosi;rostrum corporis callosi;Клюв мозолистого тела
+commissura cerebri anterior;commissura cerebri anterior;Передняя спайка (мозга)
+fornix cerebri;fornix cerebri;Свод мозга
+septum pellucidum cerebri;septum pellucidum (cerebri);Прозрачная перегородка (мозга)
+pars centralis ventriculi lateralis;pars centralis ventriculi lateralis;Центральная часть бокового желудочка
+cornu anterius ventriculi lateralis;cornu anterius ventriculi lateralis;Передний рог бокового желудочка
+cornu posterius ventriculi lateralis;cornu posterius ventriculi lateralis;Задний рог бокового желудочка
+cornu inferius ventriculi lateralis;cornu inferius ventriculi lateralis;Нижний рог бокового желудочка
+eminentia collateralis;eminentia collateralis;Коллатеральное возвышение бокового желудочка
+caput nuclei caudati;caput nuclei caudati;Головка хвостатого ядра
+corpus nuclei caudati;corpus nuclei caudati;Тело хвостатого ядра
+cauda nuclei caudati;cauda nuclei caudati;Хвост хвостатого ядра
+nucleus lentiformis;nucleus lentiformis;Чечевицеобразное ядро
+claustrum;claustrum;Ограда
+capsula extrema telencephalon;capsula extrema (telencephalon);Самая наружная капсула (конечный мозг)
+capsula externa telencephalon;capsula externa (telencephalon);Наружная капсула (конечный мозг)
+capsula interna telencephalon;capsula interna (telencephalon);Внутренняя капсула (конечный мозг)
+crus anterius capsulae internae;crus anterius capsulae internae;Передняя ножка внутренней капсулы
+genu capsulae internae;genu capsulae internae;Колено внутренней капсулы
+crus posterius capsulae internae;crus posterius capsulae internae;Задняя ножка внутренней капсулы
+nervus opticus;nervus opticus;Зрительный нерв (П пара)
+nervus oculomotorius;nervus oculomotorius;Глазодвигательный нерв (Ш пара)
+nervus trochlearis;nervus trochlearis;Блоковой нерв (IV пара)
+nervus trigeminus;nervus trigeminus;Тройничный нерв (V пара)
+ganglion trigeminale;ganglion trigeminale;Тройничный узел
+nervus ophthalmicus;nervus ophthalmicus;Глазной нерв
+nervus maxillaris;nervus maxillaris;Верхнечелюстной нерв
+nervus mandibularis;nervus mandibularis;Нижнечелюстной нерв
+nervus lingualis;nervus lingualis;Язычный нерв
+nervus alveolaris inferior;nervus alveolaris inferior;Нижний альвеолярный нерв
+nervus abducens;nervus abducens;Отводящий нерв (VI пара)
+nervus glossopharyngeus;nervus glossopharyngeus;Языкоглоточный нерв (IX пара)
+nervus vagus;nervus vagus;Блуждающий нерв (X пара)
+nervus laryngeus superior;nervus laryngeus superior;Верхний гортанный нерв
+nervus laryngeus recurrens;nervus laryngeus recurrens;Возвратный гортанный нерв
+truncus vagalis anterior;truncus vagalis anterior;Передний блуждающий ствол
+truncus vagalis dorsalis;truncus vagalis dorsalis;Задний блуждающий ствол
+nervus accessorius;nervus accessorius;Добавочный нерв (XI пара)
+nervus hypoglossus;nervus hypoglossus;Подъязычный нерв (XII пара)
+nervus phrenicus;nervus phrenicus;Диафрагмальный нерв
+nervus medianus;nervus medianus;Срединный нерв
+nervus ulnaris;nervus ulnaris;Локтевой нерв
+nervus radialis;nervus radialis;Лучевой нерв
+nervus axillaris;nervus axillaris;подмышечный нерв
+nervus cutaneus femoris lateralis;nervus cutaneus femoris lateralis;Латеральный кожный нерв бедра
+nervus femoralis;nervus femoralis;Бедренный нерв
+nervus obturatorius;nervus obturatorius;Запирательный нерв
+nervus ischiadicus;nervus ischiadicus;Седалищный нерв
+nervus peroneus communis;nervus peroneus communis;Общий малоберцовый нерв
+nervus peroneus profundus;nervus peroneus profundus;Глубокий малоберцовый нерв
+nervus peroneus superficialis;nervus peroneus superficialis;Поверхностный малоберцовый нерв
+nervus tibialis;nervus tibialis;Болышеберцовый нерв
+nervus plantaris medialis;nervus plantaris medialis;Медиальный подошвенный нерв
+nervus plantaris lateralis;nervus plantaris lateralis;Латеральный подошвенный нерв
+truncus sympathicus;truncus sympathicus;Симпатический ствол
+ganglia trunci sympathici;ganglia trunci sympathici;Узлы симпатического ствола
+rami interganglionares trunci;rami interganglionares trunci;Межузловые ветви симпатического ствола
+rami communicantes trunci;rami communicantes trunci;Соединительные ветви симпатического ствола
+nervus splanchnicus major;nervus splanchnicus major;Большой внутренностный нерв
+nervus splanchnicus minor;nervus splanchnicus minor;Малый внутренностный нерв
+ganglia coeliaca plexus coeliacus;ganglia coeliaca (plexus coeliacus);Чревные узлы (чревное сплетение)
+lobus dexter glandulae thyreoideae;lobus dexter glandulae thyreoideae;Правая доля щитовидной железы
+lobus sinister glandulae thyreoideae;lobus sinister glandulae thyreoideae;Левая доля щитовидной железы
+isthmus glandulae thyreoideae;isthmus glandulae thyreoideae;Перешеек щитовидной железы
+sclera bulbi oculi;sclera bulbi oculi;Склера глазного яблока
+cornea;cornea;Роговица
+corpus ciliare;corpus ciliare;Ресничное тело (на разрезе глазного яблока)
+iris;iris;Радужка (на разрезе глазного яблока)
+pupilla;pupilla;Зрачок
+retina;retina;Сетчатка (на разрезе глазного яблока)
+lens;lens;Хрусталик (на разрезе глазного яблока)
+corpus vitreum;corpus vitreum;Стекловидное тело (на разрезе глазного яблока)
+musculus rectus lateralis oculi;musculus rectus lateralis oculi;Латеральная прямая мышца глаза
+musculus rectus superior oculi;musculus rectus superior oculi;Верхняя прямая мышца глаза
+palpebra superior;palpebra superior;Верхнее веко
+palpebra inferior;palpebra inferior;Нижнее веко
+recessus conjunctivalis superior;recessus conjunctivalis superior;Верхний конъюнктивальный мешок
+recessus conjunctivalis inferior;recessus conjunctivalis inferior;Нижний конъюнктивальный мешок
+glandula lacrimalis;glandula lacrimalis;Слезная железа
+helix auriculae;helix auriculae;Завиток ушной раковины
+anthelix;anthelix;Противозавиток
+tragus;tragus;Козелок
+antitragus;antitragus;Противокозелок
+lobulus auricularis;lobulus auricularis;Мочка ушной раковины
+wassermann;Wassermann;последующим гласным в словах английского происхождения
+columna;columna;Морфологические изменения связаны с заменой частей речи
+pharyngeus;pharyngeus;словообразовательных компонентов слова, входящих в термин,
+facies pelvis;facies pelvis;количества несогласованных определений на согласованные
+tris f;tris f;которых (в Gen. Sg.!) заканчивается на группу согласных (кроме mater,
+ior;ior);Основа совпадает с прилагательным м. и ж. р. (заканчивается на
+i n;i n;наименований) губа labium,
+i m;i m;л нос nasus,
+e o;e o;латеральный laterālis,
+e ae f;e ae f;лёгочный pulmonālis,
+ae f;ae f;у чешуя squama,
+ordines;ordines;Грамматически полное словосочетание должно выглядеть так
+familiae;familiae;Грамматически полное словосочетание должно выглядеть так
+streptococcus sp;Streptococcus sp;видового наименования пишется sp. (от species)
+um f pl;um f (Pl.);гвинейский червь Dracuncŭlus medinensis круглые черви Nematōdes,
+is f;is f;б диагноз diagnōsis,
+aroniae;Aroniae;определение, то оно ставится после определяемого слова
