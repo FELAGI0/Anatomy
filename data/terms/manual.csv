@@ -82,3 +82,67 @@ Middle glenohumeral ligament;Ligamentum glenohumerale medium;РЎСЂРµРґР�
 Dorsal radiocarpal ligament;Ligamentum radiocarpeum dorsale;РўС‹Р»СЊРЅР°СЏ Р»СѓС‡РµР·Р°РїСЏСЃС‚РЅР°СЏ СЃРІСЏР·РєР°;;manual;false
 Pisotriquetral ligament;Ligamentum pisotriquetrum;Р“РѕСЂРѕС…РѕРІРёРґРЅРѕ-С‚СЂС‘С…РіСЂР°РЅРЅР°СЏ СЃРІСЏР·РєР°;;manual;false
 Deep dorsal vein of penis;Vena dorsalis profunda penis;Глубокая дорсальная вена полового члена;;manual;false
+
+Auricular region;Regio auricularis;Ушная область;;manual;false
+Buccal region;Regio buccalis;Щёчная область;;manual;false
+Deltoid region;Regio deltoidea;Дельтовидная область;;manual;false
+Epigastric region;Regio epigastrica;Надчревная область;;manual;false
+Frontal region;Regio frontalis;Лобная область;;manual;false
+Gluteal region;Regio glutea;Ягодичная область;;manual;false
+Heel region;Regio calcanea;Пяточная область;;manual;false
+Hip region;Regio coxalis;Область тазобедренного сустава;;manual;false
+Hypochondriac region;Regio hypochondriaca;Подрёберная область;;manual;false
+Hypogastric region;Regio hypogastrica;Подчревная область;;manual;false
+Inframammary region;Regio inframammaria;Подгрудная область;;manual;false
+Infraorbital region;Regio infraorbitalis;Подглазничная область;;manual;false
+Infrascapular region;Regio infrascapularis;Подлопаточная область;;manual;false
+Inguinal region;Regio inguinalis;Паховая область;;manual;false
+Interscapular region*;Regio interscapularis;Межлопаточная область;;manual;false
+Lateral cervical region;Regio cervicalis lateralis;Латеральная область шеи;;manual;false
+Lateral region of abdomen;Regio lateralis abdominis;Латеральная область живота;;manual;false
+Lateral region of thorax;Regio lateralis thoracis;Латеральная область груди;;manual;false
+Mammary region;Regio mammaria;Область молочной железы;;manual;false
+Mastoid region;Regio mastoidea;Сосцевидная область;;manual;false
+Mental region;Regio mentalis;Подбородочная область;;manual;false
+Metatarsal region;Regio metatarsea;Плюсневая область;;manual;false
+Nasal region;Regio nasalis;Область носа;;manual;false
+Occipital region;Regio occipitalis;Затылочная область;;manual;false
+Oral region;Regio oralis;Ротовая область;;manual;false
+Orbital region;Regio orbitalis;Глазничная область;;manual;false
+Parietal region;Regio parietalis;Теменная область;;manual;false
+Parotidomassetereic region;Regio parotideomasseterica;Околоушно-жевательная область;;manual;false
+Pectoral region;Regio pectoralis;Грудная область;;manual;false
+Posterior cervical region;Regio cervicalis posterior;Задняя область шеи;;manual;false
+Presternal region;Regio presternalis;Предгрудинная область;;manual;false
+Sacral region;Regio sacralis;Крестцовая область;;manual;false
+Scapular region;Regio scapularis;Лопаточная область;;manual;false
+Sternocleidomastoid region;Regio sternocleidomastoidea;Грудино-ключично-сосцевидная область;;manual;false
+Submental region;Regio submentalis;Подподбородочная область;;manual;false
+Temporal region;Regio temporalis;Височная область;;manual;false
+Umbilical region;Regio umbilicalis;Пупочная область;;manual;false
+Vertebral region;Regio vertebralis;Позвоночная область;;manual;false
+Zygomatic region;Regio zygomatica;Скуловая область;;manual;false
+Anterior region of arm;Regio brachii anterior;Передняя область плеча;;manual;false
+Posterior region of arm;Regio brachii posterior;Задняя область плеча;;manual;false
+Anterior region of elbow;Regio cubiti anterior;Передняя область локтя;;manual;false
+Posterior region of elbow;Regio cubiti posterior;Задняя область локтя;;manual;false
+Anterior region of forearm;Regio antebrachii anterior;Передняя область предплечья;;manual;false
+Posterior region of forearm;Regio antebrachii posterior;Задняя область предплечья;;manual;false
+Anterior region of wrist;Regio carpi anterior;Передняя область запястья;;manual;false
+Posterior region of wrist;Regio carpi posterior;Задняя область запястья;;manual;false
+Anterior region of thigh;Regio femoris anterior;Передняя область бедра;;manual;false
+Posterior region of thigh;Regio femoris posterior;Задняя область бедра;;manual;false
+Anterior region of knee;Regio genus anterior;Передняя область колена;;manual;false
+Posterior region of knee;Regio genus posterior;Задняя область колена;;manual;false
+Anterior region of leg;Regio cruris anterior;Передняя область голени;;manual;false
+Posterior region of leg;Regio cruris posterior;Задняя область голени;;manual;false
+Anterior medial segment of liver (V);Segmentum anterius mediale dextrum hepatis;Передний медиальный сегмент печени (V);;manual;false
+Posterior medial segment of liver (VIII);Segmentum posterius mediale dextrum hepatis;Задний медиальный сегмент печени (VIII);;manual;false
+anterior lateral segment of liver (III);Segmentum anterius laterale dextrum hepatis;Передний латеральный сегмент печени (III);;manual;false
+posterior lateral segment of liver (II);Segmentum posterius laterale dextrum hepatis;Задний латеральный сегмент печени (II);;manual;false
+Posterior segment of liver (I);Segmentum posterius hepatis;Задний сегмент печени (I);;manual;false
+Superior lobe of right lung;Lobus superior pulmonis dextri;Верхняя доля правого лёгкого;;manual;false
+Superior lobe of left lung;Lobus superior pulmonis sinistri;Верхняя доля левого лёгкого;;manual;false
+Inferior lobe of right lung;Lobus inferior pulmonis dextri;Нижняя доля правого лёгкого;;manual;false
+Inferior lobe of left lung;Lobus inferior pulmonis sinistri;Нижняя доля левого лёгкого;;manual;false
+lobe of thymus;Lobus thymi;Доля тимуса;;manual;false
