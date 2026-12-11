@@ -8,14 +8,43 @@ const path = require('path');
 const DIR = 'D:/Anatomi/data/terms';
 const OUT = 'D:/Anatomi/data/terms.json';
 
+// Guard against cells that were UTF-8 text read as cp1251 (happens when rows are
+// appended through PowerShell): the damage is reversible.
+const CP1251 = new Map();
+{
+  const dec = new TextDecoder('windows-1251');
+  for (let b = 0; b < 256; b++) {
+    const ch = dec.decode(Uint8Array.from([b]));
+    if (!CP1251.has(ch)) CP1251.set(ch, b);
+  }
+}
+const utf8Strict = new TextDecoder('utf-8', { fatal: true });
+
+function repairCell(s) {
+  if (!s || s.length < 4) return s;
+  const caps = (s.match(/[РС]/g) || []).length;
+  if (caps / s.length <= 0.15) return s;
+  const bytes = new Uint8Array(s.length);
+  for (let i = 0; i < s.length; i++) {
+    const b = CP1251.get(s[i]);
+    if (b === undefined) return s;
+    bytes[i] = b;
+  }
+  try {
+    return utf8Strict.decode(bytes);
+  } catch {
+    return s;
+  }
+}
+
 function parseCsv(text) {
-  const lines = text.split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#'));
+  const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#'));
   if (!lines.length) return [];
   const header = lines[0].split(';').map((h) => h.trim().toLowerCase());
   const idx = (name) => header.indexOf(name);
   const rows = [];
   for (const line of lines.slice(1)) {
-    const cells = line.split(';').map((c) => c.trim());
+    const cells = line.split(';').map((c) => repairCell(c.trim()));
     const get = (n) => (idx(n) >= 0 ? cells[idx(n)] ?? '' : '');
     const concept = get('concept');
     if (!concept) continue;

@@ -84,6 +84,61 @@ for (const f of files) {
 
 instances.sort((a, b) => a.sid - b.sid);
 
+// Attachment patches are named after the muscle they belong to
+// ("Subscapularis muscle-Scapular insertion"): link them to that muscle so the UI
+// can jump from an attachment point to the whole muscle.
+const muscleConcepts = [...new Set(instances.filter((i) => i.system === 'muscles').map((i) => i.concept))];
+muscleConcepts.sort((a, b) => b.length - a.length); // longest match first
+
+const stripMuscle = (s) => s.toLowerCase().replace(/\s+muscles?$/i, '').replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim();
+
+function levenshtein(a, b) {
+  if (a === b) return 0;
+  const m = a.length;
+  const n = b.length;
+  if (!m) return n;
+  if (!n) return m;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  let cur = new Array(n + 1);
+  for (let i = 1; i <= m; i++) {
+    cur[0] = i;
+    for (let j = 1; j <= n; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+    }
+    [prev, cur] = [cur, prev];
+  }
+  return prev[n];
+}
+
+function muscleOf(concept) {
+  const candidates = [concept.split(/\s+-\s+/)[0], concept.split(/\s+on\s+/i)[0], concept.split(/-/)[0]];
+  for (const raw of candidates) {
+    const c = stripMuscle((raw || '').trim());
+    if (!c) continue;
+    for (const m of muscleConcepts) {
+      if (stripMuscle(m) === c) return m;
+    }
+    // tolerate "subscapularis" vs "subscapular" and similar spelling drift
+    for (const m of muscleConcepts) {
+      const d = levenshtein(stripMuscle(m), c);
+      if (d <= 2 && Math.abs(stripMuscle(m).length - c.length) <= 3) return m;
+    }
+  }
+  return null;
+}
+
+let linked = 0;
+for (const inst of instances) {
+  if (inst.system !== 'insertions') continue;
+  const m = muscleOf(inst.concept);
+  if (m) {
+    inst.parentConcept = m;
+    linked++;
+  }
+}
+console.log(`insertions linked to muscles: ${linked}`);
+
 const catalog = {
   generatedAt: new Date().toISOString(),
   totalTris: systems.reduce((s, x) => s + x.tris, 0),

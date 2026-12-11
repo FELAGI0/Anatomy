@@ -26,6 +26,7 @@ export type InstanceMeta = {
   ta2?: string;
   source?: string;
   reviewed?: boolean;
+  parentConcept?: string;
 };
 
 export type SystemMeta = {

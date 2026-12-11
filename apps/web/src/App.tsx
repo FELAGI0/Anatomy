@@ -200,6 +200,14 @@ export default function App() {
   const title = selected ? selected.ru || selected.latin || selected.concept : null;
   const tissue = selected ? tissueOf(tissueIdOf(selected)) : null;
 
+  const muscleInstance = useMemo(() => {
+    if (!selected?.parentConcept) return null;
+    const sameSide = instances.find(
+      (i) => i.concept === selected.parentConcept && i.system === 'muscles' && i.side === selected.side,
+    );
+    return sameSide ?? instances.find((i) => i.concept === selected.parentConcept && i.system === 'muscles') ?? null;
+  }, [selected, instances]);
+
   return (
     <div className="app">
       <header className="topbar">
@@ -392,6 +400,11 @@ export default function App() {
                 >
                   {isolate ? 'Показать всё' : 'Только эта структура'}
                 </button>
+                {muscleInstance && (
+                  <button className="primary ghost-style" onClick={() => pickInstance(muscleInstance)}>
+                    Показать мышцу
+                  </button>
+                )}
               </div>
 
               <CorrectionForm
