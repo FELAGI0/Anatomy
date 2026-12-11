@@ -60,3 +60,24 @@ Levatores breves costarum;Musculi levatores breves costarum;РљРѕСЂРѕС�
 Sesamoid bones of foot;Ossa sesamoidea pedis;РЎРµСЃР°РјРѕРІРёРґРЅС‹Рµ РєРѕСЃС‚Рё СЃС‚РѕРїС‹;;manual;false
 Distal phalanx of 2d finger;Phalanx distalis digiti II;Дистальная фаланга II пальца кисти;;manual;false
 Iliolumbar ligament;Ligamentum iliolumbale;Подвздошно-поясничная связка;;manual;false
+Articular capsule of elbow;Capsula articularis cubiti;РљР°РїСЃСѓР»Р° Р»РѕРєС‚РµРІРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Articular capsules of metacarpophalangeal joints*;Capsulae articulares articulationum metacarpophalangearum;РљР°РїСЃСѓР»С‹ РїСЏСЃС‚РЅРѕ-С„Р°Р»Р°РЅРіРѕРІС‹С… СЃСѓСЃС‚Р°РІРѕРІ;;manual;false
+Articular capsules of distal interphalangeal joints*;Capsulae articulares articulationum interphalangearum distallium;РљР°РїСЃСѓР»С‹ РґРёСЃС‚Р°Р»СЊРЅС‹С… РјРµР¶С„Р°Р»Р°РЅРіРѕРІС‹С… СЃСѓСЃС‚Р°РІРѕРІ;;manual;false
+Articular capsule of glenohumeral joint;Capsula articularis articulationis humeri;РљР°РїСЃСѓР»Р° РїР»РµС‡РµРІРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Articular capsules of proximal interphalangeal joint;Capsulae articulares articulationum interphalangearum proximalium;РљР°РїСЃСѓР»С‹ РїСЂРѕРєСЃРёРјР°Р»СЊРЅС‹С… РјРµР¶С„Р°Р»Р°РЅРіРѕРІС‹С… СЃСѓСЃС‚Р°РІРѕРІ;;manual;false
+Articular capsule of wrist;Capsula articularis articulationis radiocarpalis;РљР°РїСЃСѓР»Р° Р»СѓС‡РµР·Р°РїСЏСЃС‚РЅРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Glenoid labrum;Labrum glenoidale;РЎСѓСЃС‚Р°РІРЅР°СЏ РіСѓР±Р° Р»РѕРїР°С‚РєРё;;manual;false
+Collateral interphalangeal ligaments of hand;Ligamenta collateralia interphalangea manus;РљРѕР»Р»Р°С‚РµСЂР°Р»СЊРЅС‹Рµ РјРµР¶С„Р°Р»Р°РЅРіРѕРІС‹Рµ СЃРІСЏР·РєРё РєРёСЃС‚Рё;;manual;false
+Collateral metacarpophalangeal ligaments;Ligamenta collateralia metacarpophalangea;РљРѕР»Р»Р°С‚РµСЂР°Р»СЊРЅС‹Рµ РїСЏСЃС‚РЅРѕ-С„Р°Р»Р°РЅРіРѕРІС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Palmar interphalangeal ligaments;Ligamenta palmaria interphalangea;Р›Р°РґРѕРЅРЅС‹Рµ РјРµР¶С„Р°Р»Р°РЅРіРѕРІС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Interpubic disc;Discus interpubicus;РњРµР¶Р»РѕР±РєРѕРІС‹Р№ РґРёСЃРє;;manual;false
+Dorsal intercarpal ligaments;Ligamenta intercarpea dorsalia;РўС‹Р»СЊРЅС‹Рµ РјРµР¶Р·Р°РїСЏСЃС‚РЅС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Radiate carpal ligament;Ligamentum radiatum carpi;Р›СѓС‡РёСЃС‚Р°СЏ СЃРІСЏР·РєР° Р·Р°РїСЏСЃС‚СЊСЏ;;manual;false
+Acromioclavicular joint's capsule*;Capsula articulationis acromioclavicularis;РљР°РїСЃСѓР»Р° Р°РєСЂРѕРјРёР°Р»СЊРЅРѕ-РєР»СЋС‡РёС‡РЅРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Inferior glenohumeral ligament;Ligamentum glenohumerale inferius;РќРёР¶РЅСЏСЏ РїР»РµС‡Рµ-Р»РѕРїР°С‚РѕС‡РЅР°СЏ СЃРІСЏР·РєР°;;manual;false
+Palmar carpometacarpal ligaments;Ligamenta carpometacarpea palmaria;Р›Р°РґРѕРЅРЅС‹Рµ Р·Р°РїСЏСЃС‚РЅРѕ-РїСЏСЃС‚РЅС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Articular capsule of sternoclavicular joint*;Capsula articulationis sternoclavicularis;РљР°РїСЃСѓР»Р° РіСЂСѓРґРёРЅРѕ-РєР»СЋС‡РёС‡РЅРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Dorsal carpometacarpal ligaments;Ligamenta carpometacarpea dorsalia;РўС‹Р»СЊРЅС‹Рµ Р·Р°РїСЏСЃС‚РЅРѕ-РїСЏСЃС‚РЅС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Middle glenohumeral ligament;Ligamentum glenohumerale medium;РЎСЂРµРґРЅСЏСЏ РїР»РµС‡Рµ-Р»РѕРїР°С‚РѕС‡РЅР°СЏ СЃРІСЏР·РєР°;;manual;false
+Dorsal radiocarpal ligament;Ligamentum radiocarpeum dorsale;РўС‹Р»СЊРЅР°СЏ Р»СѓС‡РµР·Р°РїСЏСЃС‚РЅР°СЏ СЃРІСЏР·РєР°;;manual;false
+Pisotriquetral ligament;Ligamentum pisotriquetrum;Р“РѕСЂРѕС…РѕРІРёРґРЅРѕ-С‚СЂС‘С…РіСЂР°РЅРЅР°СЏ СЃРІСЏР·РєР°;;manual;false
