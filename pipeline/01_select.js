@@ -55,7 +55,7 @@ for (const o of inv.objects) {
 
   // imported junk in the source file: no anatomical name at all.
   // Note: "C1", "T7", "L5" are legit vertebrae — they must survive.
-  const bare = o.name.replace(/\.(\d{3})$/, '').replace(/\.(l|r)$/i, '');
+  const bare = o.name.replace(/\.\d+$/, '').replace(/\.(l|r)$/i, '');
   const hasLetters = /[A-Za-zА-Яа-я]/.test(bare);
   if (/^grp\d+$/i.test(bare) || !hasLetters) { skipped.push(o.name); continue; }
 
