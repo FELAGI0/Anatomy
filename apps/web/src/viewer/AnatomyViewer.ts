@@ -249,19 +249,31 @@ export class AnatomyViewer {
   }
 
   /** Load a system's glb on demand (idempotent). */
-  async ensureSystem(id: string, onProgress?: (state: 'loading' | 'ready') => void): Promise<boolean> {
+  async ensureSystem(
+    id: string,
+    onProgress?: (state: 'loading' | 'ready', ratio?: number) => void,
+  ): Promise<boolean> {
     if (this.systems.has(id)) return true;
     const meta = this.catalog?.systems.find((s) => s.id === id);
     if (!meta) return false;
-    onProgress?.('loading');
-    await this.loadSystem(meta);
-    onProgress?.('ready');
+    onProgress?.('loading', 0);
+    await this.loadSystem(meta, (ratio) => onProgress?.('loading', ratio));
+    onProgress?.('ready', 1);
     return true;
   }
 
-  private async loadSystem(sys: SystemMeta) {
+  private async loadSystem(sys: SystemMeta, onProgress?: (ratio: number) => void) {
     const url = `/data/models/${sys.file}`;
-    const gltf = await this.loader.loadAsync(url);
+    const gltf = await new Promise<Awaited<ReturnType<GLTFLoader['loadAsync']>>>((resolve, reject) => {
+      this.loader.load(
+        url,
+        (g) => resolve(g),
+        (event) => {
+          if (event.total) onProgress?.(event.loaded / event.total);
+        },
+        (err) => reject(err),
+      );
+    });
     const group = new THREE.Group();
     group.name = sys.id;
 

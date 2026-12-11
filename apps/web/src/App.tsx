@@ -12,6 +12,7 @@ export default function App() {
   const viewerRef = useRef<AnatomyViewer | null>(null);
 
   const [progress, setProgress] = useState<Progress | null>({ done: 0, total: 8, label: 'старт' });
+  const [download, setDownload] = useState<{ label: string; ratio: number } | null>(null);
   const [ready, setReady] = useState(false);
   const [instances, setInstances] = useState<InstanceMeta[]>([]);
   const [visible, setVisible] = useState<Record<string, boolean>>({});
@@ -66,9 +67,12 @@ export default function App() {
 
       for (const s of SYSTEMS.filter((x) => x.defaultOn)) {
         setProgress({ done: 0, total: 1, label: s.ru });
-        await viewer.ensureSystem(s.id);
+        await viewer.ensureSystem(s.id, (state, ratio) => {
+          setDownload(state === 'ready' ? null : { label: s.ru, ratio: ratio ?? 0 });
+        });
         viewer.setSystemVisible(s.id, true);
       }
+      setDownload(null);
       setProgress(null);
       setReady(true);
       requestAnimationFrame(() => viewer.resize());
@@ -138,8 +142,12 @@ export default function App() {
       return next;
     });
     if (willShow && !v.hasSystem(id)) {
+      const label = SYSTEMS.find((s) => s.id === id)?.ru ?? id;
       setLoadingSys((prev) => ({ ...prev, [id]: true }));
-      await v.ensureSystem(id);
+      await v.ensureSystem(id, (state, ratio) => {
+        setDownload(state === 'ready' ? null : { label, ratio: ratio ?? 0 });
+      });
+      setDownload(null);
       setLoadingSys((prev) => ({ ...prev, [id]: false }));
     }
     v.setSystemVisible(id, willShow);
@@ -149,8 +157,12 @@ export default function App() {
     const v = viewerRef.current;
     if (!v) return;
     if (!v.hasSystem(inst.system)) {
+      const label = SYSTEMS.find((s) => s.id === inst.system)?.ru ?? inst.system;
       setLoadingSys((prev) => ({ ...prev, [inst.system]: true }));
-      await v.ensureSystem(inst.system);
+      await v.ensureSystem(inst.system, (state, ratio) => {
+        setDownload(state === 'ready' ? null : { label, ratio: ratio ?? 0 });
+      });
+      setDownload(null);
       setLoadingSys((prev) => ({ ...prev, [inst.system]: false }));
     }
     setVisible((prev) => {
@@ -293,14 +305,22 @@ export default function App() {
               {hover.inst.latin && <span className="tt-la">{hover.inst.latin}</span>}
             </div>
           )}
-          {progress && (
+          {(progress || download) && (
             <div className="loader">
               <div className="loader-ring" />
               <div className="loader-text">
-                Загрузка модели · {progress.done}/{progress.total}
+                {download
+                  ? `Загрузка: ${download.label} · ${Math.round(download.ratio * 100)}%`
+                  : `Загрузка · ${progress?.done ?? 0}/${progress?.total ?? 1}`}
               </div>
               <div className="loader-bar">
-                <div style={{ width: `${(progress.done / Math.max(progress.total, 1)) * 100}%` }} />
+                <div
+                  style={{
+                    width: `${Math.round(
+                      (download ? download.ratio : (progress?.done ?? 0) / Math.max(progress?.total ?? 1, 1)) * 100,
+                    )}%`,
+                  }}
+                />
               </div>
             </div>
           )}

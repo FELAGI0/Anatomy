@@ -114,6 +114,19 @@ for (const inst of catalog.instances) {
   }
 }
 
+// --- nothing may sit outside the body envelope (catches misplaced parts)
+const OUTSIDE = { x: 0.6, yMin: -0.05, yMax: 2.0, z: 0.5 };
+let outside = 0;
+for (const inst of catalog.instances) {
+  const cx = (inst.bbMin[0] + inst.bbMax[0]) / 2;
+  const cy = (inst.bbMin[1] + inst.bbMax[1]) / 2;
+  const cz = (inst.bbMin[2] + inst.bbMax[2]) / 2;
+  if (Math.abs(cx) > OUTSIDE.x || cy < OUTSIDE.yMin || cy > OUTSIDE.yMax || Math.abs(cz) > OUTSIDE.z) {
+    outside++;
+    if (outside <= 5) fail(`структура вне тела: ${inst.concept} (${cx.toFixed(2)}, ${cy.toFixed(2)}, ${cz.toFixed(2)})`);
+  }
+}
+
 // --- terminology coverage
 const total = catalog.instances.length;
 const pct = (n) => `${Math.round((n / total) * 100)}%`;
