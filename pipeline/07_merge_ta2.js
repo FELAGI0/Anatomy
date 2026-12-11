@@ -47,6 +47,14 @@ const normLa = (s) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+function cleanTa2Latin(s) {
+  return String(s || '')
+    .replace(/[♂♀→←]/g, '')
+    .replace(/^\((.*)\)$/g, '$1') // TA2 marks some preferred terms with parentheses
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 const titleLatin = (s) => {
   const t = String(s || '').trim();
   if (!t) return '';
@@ -109,7 +117,7 @@ if (fs.existsSync(TA2_CSV)) {
   for (const line of lines) {
     const c = splitCsvLine(line);
     const id = c[0];
-    const latin = c[11];
+    const latin = cleanTa2Latin(c[11]);
     if (!latin) continue;
     const entry = { id, latin: titleLatin(latin) };
     ta2ByLatin.set(normLa(latin), entry);
@@ -233,13 +241,25 @@ function resolveLatin(concept) {
   }
   for (const v of [...variants]) for (const sv of singularVariants(v)) variants.add(sv);
 
-  // 1. exact against the Z-Anatomy lexicon and TA2 english
+  // 1. exact match. TA2 spelling wins, but only when it is clearly the same term:
+  // otherwise a weird concept name ("...-Humeral insertion") attaches to an unrelated
+  // TA2 entry just because the english matched loosely.
   for (const v of variants) {
-    if (lexExact.has(v)) return { latin: lexExact.get(v), how: 'lex-exact' };
-    if (ta2ByEn.has(v)) {
-      const hit = ta2ByEn.get(v);
-      return { latin: hit.latin, id: hit.id, how: 'ta2-exact' };
+    const lex = lexExact.get(v);
+    const ta2 = ta2ByEn.get(v);
+    if (ta2 && lex) {
+      const a = normLa(lex);
+      const b = normLa(ta2.latin);
+      // "Musculus corrugator supercilii" vs "Corrugator supercilii": keep the fuller atlas form
+      if (/^musculus\s/i.test(lex) && !/^musculus\s/i.test(ta2.latin)) {
+        return { latin: lex, how: 'lex-exact' };
+      }
+      const sameHead = a.split(' ')[0] === b.split(' ')[0];
+      if (sameHead && levenshtein(a, b) <= 5) return { latin: ta2.latin, id: ta2.id, how: 'ta2-fix' };
+      return { latin: lex, how: 'lex-exact' };
     }
+    if (ta2) return { latin: ta2.latin, id: ta2.id, how: 'ta2-exact' };
+    if (lex) return { latin: lex, how: 'lex-exact' };
   }
 
   // 2. small edit distance against the lexicon

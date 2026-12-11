@@ -1,0 +1,50 @@
+[
+ {
+  "concept": "3rd metatarsal bone",
+  "from": "Os tertium metatarsi",
+  "to": "Os tertium metacarpi",
+  "d": 2
+ },
+ {
+  "concept": "4th metatarsal bone",
+  "from": "Os quatum metatarsi",
+  "to": "Os quintum metatarsi",
+  "d": 2
+ },
+ {
+  "concept": "5th metacarpal bone",
+  "from": "Os quintum metacarpi",
+  "to": "Os quintum metatarsi",
+  "d": 2
+ },
+ {
+  "concept": "Accessory hemi-azygos vein",
+  "from": "Vena hemiazygos accessoria",
+  "to": "Vena hemiazyga accessoria",
+  "d": 2
+ },
+ {
+  "concept": "C3",
+  "from": "Vertebra cervicalis III",
+  "to": "Vertebra cervicalis VI",
+  "d": 2
+ },
+ {
+  "concept": "C4",
+  "from": "Vertebra cervicalis IV",
+  "to": "Vertebra cervicalis VI",
+  "d": 2
+ },
+ {
+  "concept": "C5",
+  "from": "Vertebra cervicalis V",
+  "to": "Vertebra cervicalis VI",
+  "d": 1
+ },
+ {
+  "concept": "C7",
+  "from": "Vertebra cervicalis VII",
+  "to": "Vertebra cervicalis VI",
+  "d": 1
+ }
+]
