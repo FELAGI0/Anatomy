@@ -52,6 +52,8 @@ GET  /api/terms/overrides     агрегированные правки для �
 ## Деплой на VPS
 
 Нужен сервер с Docker и Docker Compose, домен (необязательно) и SSH-доступ.
+Модели и каталог лежат в репозитории, поэтому сборка идёт из чистого клона без
+дополнительных шагов.
 
 ```bash
 cp .env.prod.example .env.prod   # SITE_ADDRESS=atlas.example.ru для HTTPS
@@ -62,7 +64,23 @@ cp .env.prod.example .env.prod   # SITE_ADDRESS=atlas.example.ru для HTTPS
 На сервере поднимается `docker compose -f docker-compose.prod.yml`: Caddy (TLS,
 статика, прокси `/api`) и `api` с базой в томе `api_data`.
 
-Бэкап: `docker run --rm -v anatomi_api_data:/data -v $PWD:/backup alpine tar czf /backup/api-$(date +%F).tgz -C /data .`
+Проверка после деплоя: `curl -s https://<домен>/api/health` → `{"ok":true,...}`.
+
+Бэкап базы правок:
+
+```bash
+./infra/backup.sh                                        # Linux / VPS
+.\infra\backup.ps1                                       # Windows
+```
+
+## Проверка данных
+
+```bash
+node pipeline/15_validate.js
+```
+
+Проверяет уникальность id, корректность габаритов, наличие всех `.glb`, атрибуты
+`_SID`/`_TIS`, рост модели и покрытие терминами. Падает с ненулевым кодом при регрессии.
 
 ## Данные
 
