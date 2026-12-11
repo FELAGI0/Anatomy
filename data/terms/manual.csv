@@ -146,3 +146,32 @@ Superior lobe of left lung;Lobus superior pulmonis sinistri;Верхняя до�
 Inferior lobe of right lung;Lobus inferior pulmonis dextri;Нижняя доля правого лёгкого;;manual;false
 Inferior lobe of left lung;Lobus inferior pulmonis sinistri;Нижняя доля левого лёгкого;;manual;false
 lobe of thymus;Lobus thymi;Доля тимуса;;manual;false
+Pericallosal artery;Arteria pericallosa;Перикаллёзная артерия;;manual;false
+Frontal branches of middle cerebral artery;Rami frontales arteriae mediae cerebri;Лобные ветви средней мозговой артерии;;manual;false
+Orbitofrontal branches of middle cerebral artery;Rami orbitofrontales arteriae mediae cerebri;Орбитофронтальные ветви средней мозговой артерии;;manual;false
+Temporal branches of middle cerebral artery;Rami temporales arteriae mediae cerebri;Височные ветви средней мозговой артерии;;manual;false
+Internal pudendal vein;Vena pudendalis interna;Внутренняя половая вена;;manual;false
+Anterolateral central arteries;Arteriae centrales anterolaterales;Переднелатеральные центральные артерии;;manual;false
+Insular branches of middle cerebral artery;Rami insulares arteriae mediae cerebri;Островковые ветви средней мозговой артерии;;manual;false
+Intrarenal veins of right kidney;Venae intrarenales renis dextri;Внутрипочечные вены правой почки;;manual;false
+Intrarenal arteries of right kidney;Arteriae intrarenales renis dextri;Внутрипочечные артерии правой почки;;manual;false
+Accessory hemi-azygos vein;Vena hemiazygos accessoria;Добавочная полунепарная вена;;manual;false
+Deep branch of transverse cervical artery;Ramus profundus arteriae transversae cervicis;Глубокая ветвь поперечной артерии шеи;;manual;false
+Intrarenal arteries of left kidney;Arteriae intrarenales renis sinistri;Внутрипочечные артерии левой почки;;manual;false
+Intrarenal veins of left kidney;Venae intrarenales renis sinistri;Внутрипочечные вены левой почки;;manual;false
+Posterior tibial veins;Venae tibiales posteriores;Задние большеберцовые вены;;manual;false
+Anterior tibial veins;Venae tibiales anteriores;Передние большеберцовые вены;;manual;false
+Lateral thoracic vein;Vena thoracica lateralis;Латеральная грудная вена;;manual;false
+Genicular veins;Venae geniculares;Коленные вены;;manual;false
+Superior phrenic arteries;Arteriae phrenicae superiores;Верхние диафрагмальные артерии;;manual;false
+Middle cardiac vein;Vena cardiaca media;Средняя вена сердца;;manual;false
+Pectoral branches of thoraco-acromial artery;Rami pectorales arteriae thoracoacromialis;Грудные ветви грудоакромиальной артерии;;manual;false
+Musculophrenic veins;Venae musculophrenicae;Мышечно-диафрагмальные вены;;manual;false
+Anterior circumflex humeral artery;Arteria circumflexa humeri anterior;Передняя огибающая артерия плеча;;manual;false
+Lateral sacral veins;Venae sacrales laterales;Латеральные крестцовые вены;;manual;false
+Internal thoracic veins;Venae thoracicae internae;Внутренние грудные вены;;manual;false
+Anterior circumflex humeral vein;Vena circumflexa humeri anterior;Передняя огибающая вена плеча;;manual;false
+Fibular artery;Arteria fibularis;Малоберцовая артерия;;manual;false
+Inferior leaflet of right atrioventricular valve;Cuspis inferior valvae atrioventricularis dextrae;Нижняя створка правого предсердно-желудочкового клапана;;manual;false
+Septal leaflet of right atrioventricular valve;Cuspis septalis valvae atrioventricularis dextrae;Перегородочная створка правого предсердно-желудочкового клапана;;manual;false
+Posterior leaflet of left atrioventricular valve;Cuspis posterior valvae atrioventricularis sinistrae;Задняя створка левого предсердно-желудочкового клапана;;manual;false

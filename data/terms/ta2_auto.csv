@@ -1,6 +1,4 @@
 concept;latin;ru;ta2;source;reviewed
-?;;;;none;false
-???????;;;;none;false
 [Right posterolateral branch];;;;none;false
 10th rib;Decima costa;X ребро;;za-lexicon+seed;false
 11-Upper medial incisor;Dens incisivus medialis superior;Медиальный верхний резец;;za-lexicon+seed;false
@@ -165,11 +163,11 @@ Buccal region;Regio buccalis;;213;ta2;false
 Bucinator;Bucinator;;2086;ta2;false
 C1;Atlas;Атлант (I шейный позвонок);1038;ta2+seed;false
 C2;Axis;Осевой позвонок (II шейный);1050;ta2+seed;false
-C3;Vertebra cervicalis;Шейный позвонок;1032;ta2+seed;false
-C4;Vertebra cervicalis;Шейный позвонок;1032;ta2+seed;false
-C5;Vertebra cervicalis;Шейный позвонок;1032;ta2+seed;false
-C6;Vertebra cervicalis;Шейный позвонок;1032;ta2+seed;false
-C7;Vertebra cervicalis;Шейный позвонок;1032;ta2+seed;false
+C3;Vertebra cervicalis III;Шейный позвонок III;;za-lexicon+seed;false
+C4;Vertebra cervicalis IV;Шейный позвонок IV;;za-lexicon+seed;false
+C5;Vertebra cervicalis V;Шейный позвонок V;;za-lexicon+seed;false
+C6;Vertebra cervicalis VI;Шейный позвонок VI;1055;ta2+seed;false
+C7;Vertebra cervicalis VII;Шейный позвонок VII;;za-lexicon+seed;false
 Calcaneal branches of fibular artery;Rami calcanei arteriae fibularis;;4731;ta2;false
 Calcaneal branches of posterior tibial artery;Rami calcanei arteriae tibialis posterioris;;4726;ta2;false
 Calcaneal tendon;Tendo calcaneus;;2662;ta2;false
@@ -459,7 +457,6 @@ Gracilis on 'patte d'oie';Musculus gracilis;Прикрепление: тонка
 Great cardiac vein;Vena magna cordis;;4159;ta2;false
 Great saphenous vein;Vena saphena magna;Большая подкожная вена ноги;5058;ta2+vgmu;false
 Greater subclavian fossa;;;;none;false
-grp1;;;;none;false
 grp1.1726;;;;none;false
 grp1.1914;;;;none;false
 grp1.2003;;;;none;false
@@ -593,11 +590,11 @@ Intrarenal arteries of right kidney;Arteriae intrarenales renis dextri;;;za-lexi
 Intrarenal veins of left kidney;Venae intrarenales renis sinistri;;5008;ta2;false
 Intrarenal veins of right kidney;Venae intrarenales renis dextri;;5002;ta2;false
 Kidney;Ren;Почка;3358;ta2+wikidata;false
-L1;Vertebra lumbalis;Поясничный позвонок;1068;ta2+seed;false
-L2;Vertebra lumbalis;Поясничный позвонок;1068;ta2+seed;false
-L3;Vertebra lumbalis;Поясничный позвонок;1068;ta2+seed;false
-L4;Vertebra lumbalis;Поясничный позвонок;1068;ta2+seed;false
-L5;Vertebra lumbalis;Поясничный позвонок;1068;ta2+seed;false
+L1;Vertebra lumbalis I;Поясничный позвонок I;;za-lexicon+seed;false
+L2;Vertebra lumbalis II;Поясничный позвонок II;;za-lexicon+seed;false
+L3;Vertebra lumbalis III;Поясничный позвонок III;;za-lexicon+seed;false
+L4;Vertebra lumbalis IV;Поясничный позвонок IV;;za-lexicon+seed;false
+L5;Vertebra lumbalis V;Поясничный позвонок V;;za-lexicon+seed;false
 Label;;;;none;false
 Labial commissure;Commissura labiorum oris;;224;ta2;false
 Lacrimal artery;Arteria lacrimalis;;4476;ta2;false
@@ -1106,18 +1103,18 @@ Supraspinatus muscle-Scapular insertion;Musculus supraspinatus;Прикрепл�
 Supratrochlear artery;Arteria supratrochlearis;;4499;ta2;false
 Supreme intercostal artery;Arteria intercostalis suprema;;4609;ta2;false
 Suspensory ligament of eyeball;Ligamentum suspensorium bulbi;;6818;ta2;false
-T1;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T10;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T11;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T12;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T2;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T3;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T4;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T5;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T6;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T7;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T8;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
-T9;Vertebra thoracica;Грудной позвонок;1059;ta2+seed;false
+T1;Vertebra thoracica I;Грудной позвонок I;;za-lexicon+seed;false
+T10;Vertebra thoracica X;Грудной позвонок X;;za-lexicon+seed;false
+T11;Vertebra thoracica XI;Грудной позвонок XI;;za-lexicon+seed;false
+T12;Vertebra thoracica XII;Грудной позвонок XII;;za-lexicon+seed;false
+T2;Vertebra thoracica II;Грудной позвонок II;;za-lexicon+seed;false
+T3;Vertebra thoracica III;Грудной позвонок III;;za-lexicon+seed;false
+T4;Vertebra thoracica IV;Грудной позвонок IV;;za-lexicon+seed;false
+T5;Vertebra thoracica V;Грудной позвонок V;;za-lexicon+seed;false
+T6;Vertebra thoracica VI;Грудной позвонок VI;;za-lexicon+seed;false
+T7;Vertebra thoracica VII;Грудной позвонок VII;;za-lexicon+seed;false
+T8;Vertebra thoracica VIII;Грудной позвонок VIII;;za-lexicon+seed;false
+T9;Vertebra thoracica IX;Грудной позвонок IX;;za-lexicon+seed;false
 Talus;Os tali;Таранная кость;1448;ta2+seed;false
 Temporal bone;Os temporale;Височная кость;641;ta2+seed;false
 Temporal branches of middle cerebral artery;Rami temporales arteriae mediae cerebri;;4513;ta2;false

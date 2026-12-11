@@ -77,28 +77,28 @@ Lateral cuneiform bone;Os cuneiforme laterale;Латеральная клино�
 12th costal cartilage;Cartilago costalis XII;Реберный хрящ XII;;seed-draft;false
 C1;Atlas;Атлант (I шейный позвонок);;seed-draft;false
 C2;Axis;Осевой позвонок (II шейный);;seed-draft;false
-C3;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
-C4;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
-C5;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
-C6;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
-C7;Vertebra cervicalis;Шейный позвонок;;seed-draft;false
-T1;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T2;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T3;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T4;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T5;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T6;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T7;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T8;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T9;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T10;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T11;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-T12;Vertebra thoracica;Грудной позвонок;;seed-draft;false
-L1;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
-L2;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
-L3;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
-L4;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
-L5;Vertebra lumbalis;Поясничный позвонок;;seed-draft;false
+C3;Vertebra cervicalis III;Шейный позвонок III;;seed-draft;false
+C4;Vertebra cervicalis IV;Шейный позвонок IV;;seed-draft;false
+C5;Vertebra cervicalis V;Шейный позвонок V;;seed-draft;false
+C6;Vertebra cervicalis VI;Шейный позвонок VI;;seed-draft;false
+C7;Vertebra cervicalis VII;Шейный позвонок VII;;seed-draft;false
+T1;Vertebra thoracica I;Грудной позвонок I;;seed-draft;false
+T2;Vertebra thoracica II;Грудной позвонок II;;seed-draft;false
+T3;Vertebra thoracica III;Грудной позвонок III;;seed-draft;false
+T4;Vertebra thoracica IV;Грудной позвонок IV;;seed-draft;false
+T5;Vertebra thoracica V;Грудной позвонок V;;seed-draft;false
+T6;Vertebra thoracica VI;Грудной позвонок VI;;seed-draft;false
+T7;Vertebra thoracica VII;Грудной позвонок VII;;seed-draft;false
+T8;Vertebra thoracica VIII;Грудной позвонок VIII;;seed-draft;false
+T9;Vertebra thoracica IX;Грудной позвонок IX;;seed-draft;false
+T10;Vertebra thoracica X;Грудной позвонок X;;seed-draft;false
+T11;Vertebra thoracica XI;Грудной позвонок XI;;seed-draft;false
+T12;Vertebra thoracica XII;Грудной позвонок XII;;seed-draft;false
+L1;Vertebra lumbalis I;Поясничный позвонок I;;seed-draft;false
+L2;Vertebra lumbalis II;Поясничный позвонок II;;seed-draft;false
+L3;Vertebra lumbalis III;Поясничный позвонок III;;seed-draft;false
+L4;Vertebra lumbalis IV;Поясничный позвонок IV;;seed-draft;false
+L5;Vertebra lumbalis V;Поясничный позвонок V;;seed-draft;false
 1st metacarpal bone;Os metacarpale I;Пястная кость I;;seed-draft;false
 1st metatarsal bone;Os metatarsale I;Плюсневая кость I;;seed-draft;false
 2d metacarpal bone;Os metacarpale II;Пястная кость II;;seed-draft;false

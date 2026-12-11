@@ -79,9 +79,11 @@ ORD.forEach((o, i) => {
 // vertebrae
 ROWS.push(['C1', 'Atlas', 'Атлант (I шейный позвонок)']);
 ROWS.push(['C2', 'Axis', 'Осевой позвонок (II шейный)']);
-for (let i = 3; i <= 7; i++) ROWS.push([`C${i}`, 'Vertebra cervicalis', 'Шейный позвонок']);
-for (let i = 1; i <= 12; i++) ROWS.push([`T${i}`, 'Vertebra thoracica', 'Грудной позвонок']);
-for (let i = 1; i <= 5; i++) ROWS.push([`L${i}`, 'Vertebra lumbalis', 'Поясничный позвонок']);
+// vertebrae: keep the level in both names, otherwise every click shows the same label
+const ROMAN_N = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+for (let i = 3; i <= 7; i++) ROWS.push([`C${i}`, `Vertebra cervicalis ${ROMAN_N[i]}`, `Шейный позвонок ${ROMAN_N[i]}`]);
+for (let i = 1; i <= 12; i++) ROWS.push([`T${i}`, `Vertebra thoracica ${ROMAN_N[i]}`, `Грудной позвонок ${ROMAN_N[i]}`]);
+for (let i = 1; i <= 5; i++) ROWS.push([`L${i}`, `Vertebra lumbalis ${ROMAN_N[i]}`, `Поясничный позвонок ${ROMAN_N[i]}`]);
 
 // metacarpals / metatarsals
 const MORD = ['1st', '2d', '3d', '4th', '5th'];

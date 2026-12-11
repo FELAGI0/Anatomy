@@ -72,8 +72,19 @@ for o in sel:
             e["mats"].add(m)
 
 instances = [by_key[k] for k in sorted(by_key)]
+
+# Ids are namespaced per system so that a single system can be re-exported
+# without invalidating the others.
+SYSTEM_INDEX = {name: i for i, name in enumerate(SYSTEMS)}
 for i, e in enumerate(instances):
-    e["sid"] = i
+    e["sid"] = i  # temporary global index, replaced below
+per_system_counter = {}
+for e in instances:
+    idx = SYSTEM_INDEX[e["system"]]
+    n = per_system_counter.get(e["system"], 0)
+    per_system_counter[e["system"]] = n + 1
+    e["sid"] = idx * 10000 + n
+
 mine = [e for e in instances if e["system"] == system]
 print(f"SYSTEM {system} instances={len(mine)} ratio={ratio} meshopt={use_meshopt}", flush=True)
 

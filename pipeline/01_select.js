@@ -53,6 +53,12 @@ for (const o of inv.objects) {
   const canonRoots = roots.filter((r) => CANON.has(r));
   if (canonRoots.length === 0) { skipped.push(o.name); continue; }
 
+  // imported junk in the source file: no anatomical name at all.
+  // Note: "C1", "T7", "L5" are legit vertebrae — they must survive.
+  const bare = o.name.replace(/\.(\d{3})$/, '').replace(/\.(l|r)$/i, '');
+  const hasLetters = /[A-Za-zА-Яа-я]/.test(bare);
+  if (/^grp\d+$/i.test(bare) || !hasLetters) { skipped.push(o.name); continue; }
+
   let system;
   if (canonRoots.includes('1:Skeletal system')) system = hasColl(o, 'Arthrology') ? 'arthrology' : 'osteology';
   else if (canonRoots.includes('3:Muscular system')) system = 'muscular';
