@@ -1,0 +1,246 @@
+concept;summary_ru;source;reviewed
+Diaphragm;Диафрагма — главная дыхательная мышца, купол между грудной и брюшной полостями. При сокращении уплощается и увеличивает объём грудной клетки.;draft;false
+External abdominal oblique;Наружная косая мышца живота — от нижних рёбер к подвздошному гребню и апоневрозу. Сгибает и поворачивает туловище, повышает давление в брюшной полости.;draft;false
+Internal abdominal oblique;Внутренняя косая мышца живота — сгибает и поворачивает туловище, сжимает живот.;draft;false
+Transversus abdominis muscle;Поперечная мышца живота — самый глубокий слой стенки живота. Сжимает живот и повышает внутрибрюшное давление.;draft;false
+Rectus abdominis muscle;Прямая мышца живота — от лобка к грудине между апоневрозами косых мышц. Сгибает туловище, повышает давление в брюшной полости.;draft;false
+Pyramidalis muscle;Пирамидальная мышца — небольшая мышца над лобком. Натягивает белую линию живота.;draft;false
+Linea alba;Белая линия живота — сухожильный тяж между прямыми мышцами, от мечевидного отростка до лобкового симфиза.;draft;false
+Inguinal ligament;Паховая связка — от передней верхней подвздошной ости к лобковому бугорку, нижний край апоневроза наружной косой мышцы.;draft;false
+External intercostal muscles;Наружные межрёберные мышцы — поднимают рёбра при вдохе.;draft;false
+Internal intercosatlis muscles;Внутренние межрёберные мышцы — опускают рёбра при выдохе.;draft;false
+Innermost intercostal muscles;Внутреннейшие межрёберные мышцы — самый глубокий слой межрёберных мышц, опускают рёбра.;draft;false
+Transversus thoracis muscle;Поперечная мышца груди — опускает рёбра при выдохе.;draft;false
+Levatores breves costarum;Короткие мышцы, поднимающие рёбра — поднимают рёбра при вдохе.;draft;false
+Levatores longi costarum;Длинные мышцы, поднимающие рёбра — поднимают рёбра и наклоняют позвоночник.;draft;false
+Serratus posterior superior muscle;Верхняя задняя зубчатая мышца — поднимает верхние рёбра при вдохе.;draft;false
+Serratus posterior inferior muscle;Нижняя задняя зубчатая мышца — опускает нижние рёбра при выдохе.;draft;false
+Quadratus lumborum muscle;Квадратная мышца поясницы — наклоняет позвоночник в сторону, опускает XII ребро.;draft;false
+Psoas muscle;Поясничная мышца — сгибает бедро и поясничный отдел, вместе с подвздошной образует подвздошно-поясничную мышцу.;draft;false
+Iliacus muscle;Подвздошная мышца — сгибает бедро, вместе с поясничной образует подвздошно-поясничную мышцу.;draft;false
+External anal sphincter;Наружный сфинктер заднего прохода — замыкает прямую кишку и удерживает кал.;draft;false
+Coccygeus muscle;Копчиковая мышца — входит в состав мышц тазового дна, поддерживает органы таза.;draft;false
+Iliococcygeus muscle;Подвздошно-копчиковая мышца — часть мышцы, поднимающей задний проход. Поддерживает органы таза.;draft;false
+Pubococcygeus muscle;Лобково-копчиковая мышца — часть мышцы, поднимающей задний проход. Поддерживает органы таза.;draft;false
+Puborectalis muscle;Лобково-прямокишечная мышца — поддерживает прямую кишку и участвует в удержании.;draft;false
+Sternocleidomastoid muscle;Грудино-ключично-сосцевидная мышца — наклоняет голову в свою сторону и поворачивает в противоположную, при двустороннем сокращении разгибает шею.;draft;false
+Platysma;Подкожная мышца шеи — натягивает кожу шеи, опускает угол рта.;draft;false
+Scalene anterior muscle;Передняя лестничная мышца — поднимает I ребро, наклоняет шею.;draft;false
+Scalenus anterior and medius;Передняя и средняя лестничные мышцы — поднимают рёбра при вдохе, наклоняют шею в сторону.;draft;false
+Scalenus posterior;Задняя лестничная мышца — поднимает II ребро, наклоняет шею.;draft;false
+Longus capitis muscle;Длинная мышца головы — сгибает голову и шею.;draft;false
+Longus colli muscle;Длинная мышца шеи — сгибает шейный отдел позвоночника.;draft;false
+Rectus anterior capitis muscle;Передняя прямая мышца головы — сгибает голову.;draft;false
+Rectus lateralis capitis muscle;Латеральная прямая мышца головы — наклоняет голову в сторону.;draft;false
+Rectus posterior major capitis muscle;Большая задняя прямая мышца головы — разгибает голову.;draft;false
+Rectus posterior minor capitis muscle;Малая задняя прямая мышца головы — разгибает голову.;draft;false
+Obliquus inferior capitis muscle;Нижняя косая мышца головы — разгибает и поворачивает голову.;draft;false
+Obliquus superior capitis muscle;Верхняя косая мышца головы — разгибает и наклоняет голову.;draft;false
+Splenius capitis muscle;Ременная мышца головы — разгибает и поворачивает голову.;draft;false
+Splenius colli muscle;Ременная мышца шеи — разгибает шейный отдел.;draft;false
+Longissimus capitis;Длиннейшая мышца головы — разгибает и поворачивает голову.;draft;false
+Longissimus colli muscle;Длиннейшая мышца шеи — разгибает шею.;draft;false
+Longissimus thoracis;Длиннейшая мышца груди — разгибает позвоночник.;draft;false
+Longissimus thoracis muscle;Длиннейшая мышца груди — разгибает позвоночник.;draft;false
+Iliocostalis colli muscle;Подвздошно-рёберная мышца шеи — разгибает и наклоняет шею.;draft;false
+Iliocostalis thoracis muscle;Подвздошно-рёберная мышца груди — разгибает и наклоняет позвоночник.;draft;false
+Iliocostalis lumborum muscle;Подвздошно-рёберная мышца поясницы — разгибает позвоночник, удерживает осанку.;draft;false
+Spinalis capitis muscle;Остистая мышца головы — разгибает голову.;draft;false
+Spinalis colli muscle;Остистая мышца шеи — разгибает шею.;draft;false
+Spinalis thoracis muscle;Остистая мышца груди — разгибает позвоночник.;draft;false
+Semispinalis colli muscle;Полуостистая мышца шеи — разгибает шейный отдел.;draft;false
+Semispinalis thoracis;Полуостистая мышца груди — разгибает грудной отдел.;draft;false
+Multifidus colli muscle;Многораздельная мышца шеи — разгибает и стабилизирует шейный отдел.;draft;false
+Multifidus thoracis;Многораздельная мышца груди — разгибает и стабилизирует грудной отдел.;draft;false
+Multifidus lumborum;Многораздельная мышца поясницы — разгибает и стабилизирует поясничный отдел.;draft;false
+Interspinales colli muscles;Межостистые мышцы шеи — разгибают шейный отдел.;draft;false
+Interspinales thoracis muscle;Межостистые мышцы груди — разгибают грудной отдел.;draft;false
+Interspinales lumborum muscles;Межостистые мышцы поясницы — разгибают поясничный отдел.;draft;false
+Dorsal parts of lateral intertransversarii lumborum muscles;Дорсальные части латеральных межпоперечных мышц поясницы — наклоняют поясничный отдел в сторону.;draft;false
+Ventral parts of lateral intertransversarii lumborum muscles;Вентральные части латеральных межпоперечных мышц поясницы — наклоняют поясничный отдел в сторону.;draft;false
+Latissimus dorsi muscle;Широчайшая мышца спины — приводит, разгибает и вращает плечо внутрь, подтягивает туловище к рукам.;draft;false
+Latissimus dorsi muscle';Широчайшая мышца спины — приводит, разгибает и вращает плечо внутрь, подтягивает туловище к рукам.;draft;false
+Trapezius muscle;Трапециевидная мышца — поднимает, приводит и опускает лопатку, разгибает шею.;draft;false
+Descending part of trapezius muscle;Нисходящая часть трапециевидной мышцы — поднимает лопатку.;draft;false
+Transverse part of trapezius muscle;Поперечная часть трапециевидной мышцы — приводит лопатку к позвоночнику.;draft;false
+Ascending part of trapezius muscle;Восходящая часть трапециевидной мышцы — опускает лопатку.;draft;false
+Rhomboid major muscle;Большая ромбовидная мышца — приводит лопатку к позвоночнику и поднимает её.;draft;false
+Rhomboid minor muscle;Малая ромбовидная мышца — поднимает и приводит лопатку.;draft;false
+Levator scapulae;Мышца, поднимающая лопатку — поднимает лопатку, наклоняет шею в свою сторону.;draft;false
+Serratus anterior muscle;Передняя зубчатая мышца — тянет лопатку вперёд и кнаружи, прижимает её к грудной клетке.;draft;false
+Pectoralis minor muscle;Малая грудная мышца — тянет лопатку вниз и вперёд.;draft;false
+Subclavius muscle;Подключичная мышца — тянет ключицу вниз и кнутри.;draft;false
+Clavicular head of pectoralis major muscle;Ключичная часть большой грудной мышцы — поднимает и приводит плечо.;draft;false
+Sternocostal head of pectoralis major muscle;Грудино-рёберная часть большой грудной мышцы — приводит и вращает плечо внутрь.;draft;false
+Abdominal part of pectoralis major muscle;Брюшная часть большой грудной мышцы — тянет плечо вниз и внутрь.;draft;false
+Clavicular part of deltoid muscle;Ключичная часть дельтовидной мышцы — сгибает плечо.;draft;false
+Acromial part of deltoid muscle;Акромиальная часть дельтовидной мышцы — отводит плечо.;draft;false
+Scapular part of deltoid uscle;Лопаточная часть дельтовидной мышцы — разгибает и отводит плечо.;draft;false
+Supraspinatus muscle;Надостная мышца — отводит плечо и стабилизирует головку плечевой кости.;draft;false
+Infraspinatus muscle;Подостная мышца — вращает плечо кнаружи.;draft;false
+Teres minor muscle;Малая круглая мышца — вращает плечо кнаружи.;draft;false
+Teres major muscle;Большая круглая мышца — приводит, разгибает и вращает плечо внутрь.;draft;false
+Subscapular muscle;Подлопаточная мышца — вращает плечо внутрь.;draft;false
+Coracobrachialis muscle;Клювовидно-плечевая мышца — сгибает и приводит плечо.;draft;false
+Biceps brachii muscle;Двуглавая мышца плеча — сгибает плечо и предплечье, супинирует предплечье.;draft;false
+Long head of biceps brachii;Длинная головка двуглавой мышцы плеча — сгибает плечо и предплечье, супинирует предплечье.;draft;false
+Long head of biceps brachii muscle;Длинная головка двуглавой мышцы плеча — сгибает плечо и предплечье, супинирует предплечье.;draft;false
+Short head of biceps brachii;Короткая головка двуглавой мышцы плеча — сгибает плечо и предплечье.;draft;false
+Medial head of biceps brachii muscle;Медиальная головка двуглавой мышцы плеча — сгибает предплечье.;draft;false
+Brachialis muscle;Плечевая мышца — лежит под двуглавой, сгибает предплечье в локтевом суставе.;draft;false
+Triceps brachii muscle;Трёхглавая мышца плеча — разгибает предплечье в локтевом суставе.;draft;false
+Lateral head of triceps brachii muscle;Латеральная головка трёхглавой мышцы плеча — разгибает предплечье.;draft;false
+Anconeus muscle;Локтевая мышца — небольшая мышца на задней поверхности локтя, разгибает предплечье и стабилизирует сустав.;draft;false
+Brachioradialis muscle;Плечелучевая мышца — сгибает предплечье и устанавливает его в среднее положение.;draft;false
+Pronator teres muscle;Круглый пронатор — пронирует предплечье и сгибает его.;draft;false
+Superficial head of pronator teres muscle;Поверхностная головка круглого пронатора — пронирует предплечье.;draft;false
+Deep head of prontaor teres muscle;Глубокая головка круглого пронатора — пронирует предплечье.;draft;false
+Pronator quadratus;Квадратный пронатор — пронирует предплечье, стабилизирует лучевую и локтевую кости.;draft;false
+Supinator;Мышца-супинатор — супинирует предплечье.;draft;false
+Flexor carpi radialis;Лучевой сгибатель запястья — сгибает и отводит кисть.;draft;false
+Flexor carpi ulnaris muscle;Локтевой сгибатель запястья — сгибает и приводит кисть.;draft;false
+Humeral head of flexor carpi ulnaris;Плечевая головка локтевого сгибателя запястья — сгибает и приводит кисть.;draft;false
+Ulnar head of flexor carpi ulnaris;Локтевая головка локтевого сгибателя запястья — сгибает и приводит кисть.;draft;false
+Palmaris longus muscle;Длинная ладонная мышца — натягивает ладонный апоневроз, сгибает кисть.;draft;false
+Flexor digitorum superficialis;Поверхностный сгибатель пальцев — сгибает средние фаланги II–V пальцев и кисть.;draft;false
+Radial head of flexor digitorum superficialis;Лучевая головка поверхностного сгибателя пальцев — сгибает пальцы и кисть.;draft;false
+Flexor digitorum profundus;Глубокий сгибатель пальцев — сгибает дистальные фаланги II–V пальцев и кисть.;draft;false
+Flexor pollicis longus;Длинный сгибатель большого пальца кисти — сгибает большой палец.;draft;false
+Extensor carpi radialis longus;Длинный лучевой разгибатель запястья — разгибает и отводит кисть.;draft;false
+Extensor carpi radialis brevis;Короткий лучевой разгибатель запястья — разгибает и отводит кисть.;draft;false
+Extensor carpi ulnaris muscle;Локтевой разгибатель запястья — разгибает и приводит кисть.;draft;false
+Humeral head of extensor carpi ulnaris;Плечевая головка локтевого разгибателя запястья — разгибает и приводит кисть.;draft;false
+Ulnar head of extensor carpi ulnaris;Локтевая головка локтевого разгибателя запястья — разгибает и приводит кисть.;draft;false
+Extensor digitorum;Разгибатель пальцев — разгибает II–V пальцы и кисть.;draft;false
+Extensor digiti minimi;Разгибатель мизинца — разгибает V палец.;draft;false
+Extensor indicis;Разгибатель указательного пальца — разгибает II палец.;draft;false
+Extensor pollicis longus;Длинный разгибатель большого пальца кисти — разгибает большой палец.;draft;false
+Extensor pollicis brevis;Короткий разгибатель большого пальца кисти — разгибает проксимальную фалангу большого пальца.;draft;false
+Abductor pollicis longus;Длинная мышца, отводящая большой палец кисти — отводит и разгибает большой палец.;draft;false
+Abductor pollicis brevis;Короткая мышца, отводящая большой палец кисти — отводит большой палец.;draft;false
+Flexor pollicis brevis muscle;Короткий сгибатель большого пальца кисти — сгибает проксимальную фалангу большого пальца.;draft;false
+Superficial head of flexor pollicis brevis;Поверхностная головка короткого сгибателя большого пальца кисти — сгибает большой палец.;draft;false
+Deep head of flexor pollicis brevis;Глубокая головка короткого сгибателя большого пальца кисти — сгибает проксимальную фалангу большого пальца.;draft;false
+Opponens pollicis muscle;Мышца, противопоставляющая большой палец кисти — противопоставляет большой палец мизинцу.;draft;false
+Adductor pollicis muscle;Мышца, приводящая большой палец кисти — приводит большой палец к ладони.;draft;false
+Oblique head of adductor policis brevis;Косая головка мышцы, приводящей большой палец кисти — приводит большой палец.;draft;false
+Transverse head of adductor pollicis brevis;Поперечная головка мышцы, приводящей большой палец кисти — приводит большой палец.;draft;false
+Abductor digiti minimi;Мышца, отводящая мизинец — отводит мизинец кисти.;draft;false
+Flexor digiti minimi of hand;Короткий сгибатель мизинца кисти — сгибает мизинец.;draft;false
+Opponens digiti minimi of hand;Мышца, противопоставляющая мизинец — противопоставляет мизинец большому пальцу.;draft;false
+Palmar interossei muscles of hand;Ладонные межкостные мышцы кисти — приводят пальцы к среднему пальцу.;draft;false
+dorsal interossei muscles of hand;Тыльные межкостные мышцы кисти — отводят пальцы, сгибают их в пястно-фаланговых суставах.;draft;false
+Lumbricals muscles of hand;Червеобразные мышцы кисти — сгибают проксимальные фаланги и разгибают средние и дистальные.;draft;false
+Abductor digiti minimi of foot;Мышца, отводящая мизинец стопы — отводит и сгибает мизинец.;draft;false
+Abductor hallucis;Мышца, отводящая большой палец стопы — отводит и сгибает большой палец.;draft;false
+Flexor hallucis brevis muscle;Короткий сгибатель большого пальца стопы — сгибает проксимальную фалангу большого пальца.;draft;false
+Medial head of flexor hallucis brevis;Медиальная головка короткого сгибателя большого пальца стопы — сгибает большой палец.;draft;false
+Lateral head of flexor hallucis brevis;Латеральная головка короткого сгибателя большого пальца стопы — сгибает большой палец.;draft;false
+Adductor hallucis muscle;Мышца, приводящая большой палец стопы — приводит большой палец.;draft;false
+Oblique head of adductor hallucis;Косая головка мышцы, приводящей большой палец стопы — приводит большой палец.;draft;false
+Transverse head of adductor hallucis;Поперечная головка мышцы, приводящей большой палец стопы — приводит большой палец.;draft;false
+Flexor digitorum brevis;Короткий сгибатель пальцев — сгибает средние фаланги II–V пальцев стопы.;draft;false
+Quadratus plantae muscle;Квадратная мышца подошвы — выравнивает тягу длинного сгибателя пальцев.;draft;false
+Lumbrical muscles of foot;Червеобразные мышцы стопы — сгибают проксимальные и разгибают средние и дистальные фаланги.;draft;false
+Plantar interossei muscles;Подошвенные межкостные мышцы — приводят пальцы стопы.;draft;false
+Dorsal interossei muscles of foot;Тыльные межкостные мышцы стопы — отводят пальцы стопы.;draft;false
+Extensor digitorum brevis;Короткий разгибатель пальцев — разгибает пальцы стопы.;draft;false
+Extensor hallucis brevis;Короткий разгибатель большого пальца стопы — разгибает большой палец.;draft;false
+Calcaneal tendon;Пяточное (ахиллово) сухожилие — общее сухожилие икроножной и камбаловидной мышц, прикрепляется к пяточной кости.;draft;false
+Fascia lata;Широкая фасция бедра — плотная фасция, охватывающая мышцы бедра, образует подвздошно-большеберцовый тракт.;draft;false
+Tensor fasciae latae;Напрягатель широкой фасции — натягивает подвздошно-большеберцовый тракт, сгибает бедро.;draft;false
+Gluteus maximus muscle;Большая ягодичная мышца — разгибает и отводит бедро, удерживает туловище в вертикальном положении.;draft;false
+Gluteus medius muscle;Средняя ягодичная мышца — отводит бедро, стабилизирует таз при ходьбе.;draft;false
+Gluteus minimus muscle;Малая ягодичная мышца — отводит бедро и стабилизирует таз.;draft;false
+Piriformis muscle;Грушевидная мышца — вращает бедро кнаружи.;draft;false
+Obturator internus;Внутренняя запирательная мышца — вращает бедро кнаружи.;draft;false
+Obturator externus;Наружная запирательная мышца — вращает бедро кнаружи.;draft;false
+Superior gemellus muscle;Верхняя близнецовая мышца — вращает бедро кнаружи.;draft;false
+Inferior gemellus muscle;Нижняя близнецовая мышца — вращает бедро кнаружи.;draft;false
+Quadratus femoris muscle;Квадратная мышца бедра — вращает бедро кнаружи.;draft;false
+Iliopsoas muscle;Подвздошно-поясничная мышца — главный сгибатель бедра.;draft;false
+Sartorius muscle;Портняжная мышца — самая длинная мышца тела. Сгибает бедро и голень, вращает бедро кнаружи.;draft;false
+Rectus femoris muscle;Прямая мышца бедра — разгибает голень и сгибает бедро.;draft;false
+Vastus lateralis muscle;Латеральная широкая мышца бедра — разгибает голень.;draft;false
+Vastus medialis muscle;Медиальная широкая мышца бедра — разгибает голень, стабилизирует надколенник.;draft;false
+Vastus intermedius muscle;Промежуточная широкая мышца бедра — разгибает голень.;draft;false
+Pectineus muscle;Гребенчатая мышца — приводит и сгибает бедро.;draft;false
+Adductor longus;Длинная приводящая мышца — приводит и сгибает бедро.;draft;false
+Adductor brevis;Короткая приводящая мышца — приводит бедро.;draft;false
+Adductor magnus;Большая приводящая мышца — самая мощная приводящая мышца, приводит и разгибает бедро.;draft;false
+Adductor minimus;Малая приводящая мышца — небольшая часть большой приводящей, приводит бедро.;draft;false
+Gracilis muscle;Тонкая мышца — приводит бедро и сгибает голень.;draft;false
+Semitendinosus muscle;Полусухожильная мышца — сгибает голень, разгибает бедро, вращает голень внутрь.;draft;false
+Semimembranosus muscle;Полуперепончатая мышца — сгибает голень, разгибает бедро, вращает голень внутрь.;draft;false
+Long head of biceps femoris muscle;Длинная головка двуглавой мышцы бедра — сгибает голень и разгибает бедро.;draft;false
+Short head of biceps femoris muscle;Короткая головка двуглавой мышцы бедра — сгибает голень.;draft;false
+Popliteus muscle;Подколенная мышца — сгибает голень и вращает её внутрь, укрепляет коленный сустав.;draft;false
+Gastrocnemius muscle;Икроножная мышца — подошвенно сгибает стопу и сгибает голень в колене.;draft;false
+Medial head of gastrocnemius;Медиальная головка икроножной мышцы — подошвенно сгибает стопу.;draft;false
+Lateral head of gastrocnemius;Латеральная головка икроножной мышцы — подошвенно сгибает стопу.;draft;false
+Soleus muscle;Камбаловидная мышца — подошвенно сгибает стопу, удерживает равновесие.;draft;false
+Plantaris muscle;Подошвенная мышца — слабо сгибает стопу, натягивает капсулу коленного сустава.;draft;false
+Tibialis anterior muscle;Передняя большеберцовая мышца — разгибает и супинирует стопу, поднимает её внутренний край.;draft;false
+Tibialis posterior muscle;Задняя большеберцовая мышца — сгибает и супинирует стопу, поддерживает своды.;draft;false
+Fibularis longus;Длинная малоберцовая мышца — опускает и отводит стопу, поддерживает своды.;draft;false
+Fibularis brevis;Короткая малоберцовая мышца — отводит и подошвенно сгибает стопу.;draft;false
+Fibularis tertius;Третья малоберцовая мышца — разгибает и отводит стопу.;draft;false
+Extensor digitorum longus;Длинный разгибатель пальцев — разгибает пальцы и стопу.;draft;false
+Extensor hallucis longus;Длинный разгибатель большого пальца стопы — разгибает большой палец и стопу.;draft;false
+Flexor digitorum longus;Длинный сгибатель пальцев — сгибает пальцы и стопу, укрепляет своды.;draft;false
+Flexor hallucis longus;Длинный сгибатель большого пальца стопы — сгибает большой палец и укрепляет продольный свод.;draft;false
+Long plantar ligament;Длинная подошвенная связка — от пяточной кости к плюсневым, укрепляет продольный свод стопы.;draft;false
+Frontalis;Лобное брюшко надчерепной мышцы — поднимает бровь, образует поперечные складки на лбу.;draft;false
+Occipitalis;Затылочное брюшко надчерепной мышцы — тянет кожу затылка назад.;draft;false
+Epicranial aponeurosis;Надчерепной апоневроз — сухожильный шлем под кожей свода черепа, связывает лобное и затылочное брюшки.;draft;false
+Temporoparietalis muscle;Височно-теменная мышца — слабо натягивает кожу головы.;draft;false
+Corrugator supercilii;Мышца, сморщивающая бровь — тянет бровь вниз и внутрь, образует вертикальные складки.;draft;false
+Procerus;Мышца гордецов — образует поперечные складки между бровями.;draft;false
+Orbicularis oculi muscle;Круговая мышца глаза — замыкает глазную щель.;draft;false
+Orbital part of orbicularis oculi;Глазничная часть круговой мышцы глаза — зажмуривает глаз.;draft;false
+Palpebral part of orbicularis oculi;Вековая часть круговой мышцы глаза — смыкает веки.;draft;false
+Levator palpebrae superioris;Мышца, поднимающая верхнее веко — открывает глаз.;draft;false
+Superior tarsus;Верхний хрящ века — плотная пластинка в толще века, придаёт ему форму.;draft;false
+Inferior tarsus;Нижний хрящ века — плотная пластинка в толще века, придаёт ему форму.;draft;false
+Cornea;Роговица — прозрачная передняя часть фиброзной оболочки глаза, главная преломляющая среда.;draft;false
+Sclera;Склера — непрозрачная часть фиброзной оболочки глаза, белочная оболочка.;draft;false
+Common tendinous ring;Общее сухожильное кольцо — место начала мышц глазного яблока у вершины глазницы.;draft;false
+Trochlea of superior oblique muscle;Блок верхней косой мышцы — фиброзное кольцо у медиального края глазницы, через которое сухожилие меняет направление.;draft;false
+Superior rectus muscle;Верхняя прямая мышца глаза — поднимает глазное яблоко.;draft;false
+Inferior rectus muscle;Нижняя прямая мышца глаза — опускает глазное яблоко.;draft;false
+Medial rectus muscle;Медиальная прямая мышца глаза — приводит глазное яблоко.;draft;false
+Lateral rectus muscle;Латеральная прямая мышца глаза — отводит глазное яблоко кнаружи.;draft;false
+Superior oblique muscle;Верхняя косая мышца глаза — вращает глазное яблоко книзу и кнутри.;draft;false
+Inferior oblique muscle;Нижняя косая мышца глаза — вращает глазное яблоко кверху и кнаружи.;draft;false
+Temporalis muscle;Височная мышца — поднимает нижнюю челюсть, задние пучки тянут её назад.;draft;false
+Masseter muscle;Жевательная мышца — поднимает нижнюю челюсть.;draft;false
+Superficial part of masseter;Поверхностная часть жевательной мышцы — поднимает нижнюю челюсть.;draft;false
+Deep part of masseter;Глубокая часть жевательной мышцы — поднимает нижнюю челюсть.;draft;false
+Medial pterygoid muscle;Медиальная крыловидная мышца — поднимает нижнюю челюсть и смещает её в сторону.;draft;false
+Lateral pterygoid muscle;Латеральная крыловидная мышца — выдвигает нижнюю челюсть вперёд и открывает рот.;draft;false
+Superior head of lateral pterygoid muscle;Верхняя головка латеральной крыловидной мышцы — поднимает нижнюю челюсть.;draft;false
+Inferior head of lateral pterygoid muscle;Нижняя головка латеральной крыловидной мышцы — выдвигает челюсть вперёд и открывает рот.;draft;false
+Bucinator;Щёчная мышца — прижимает щёку к зубам, участвует в жевании и мимике.;draft;false
+Orbicularis oris;Круговая мышца рта — замыкает рот, участвует в речи и мимике.;draft;false
+Levator labii superioris;Мышца, поднимающая верхнюю губу — поднимает верхнюю губу.;draft;false
+Levator anguli oris;Мышца, поднимающая угол рта — тянет угол рта вверх.;draft;false
+Levator nasolabialis;Мышца, поднимающая верхнюю губу и крыло носа — расширяет ноздрю.;draft;false
+Zygomaticus major muscle;Большая скуловая мышца — тянет угол рта вверх и кнаружи, участвует в улыбке.;draft;false
+Zygomaticus minor muscle;Малая скуловая мышца — поднимает верхнюю губу.;draft;false
+Risorius;Мышца смеха — растягивает угол рта в сторону.;draft;false
+Depressor anguli oris;Мышца, опускающая угол рта — тянет угол рта вниз.;draft;false
+Depressor labii superioris;Мышца, опускающая верхнюю губу — тянет верхнюю губу вниз.;draft;false
+Mentalis muscle;Подбородочная мышца — поднимает кожу подбородка, образует ямку.;draft;false
+Nasalis muscle;Носовая мышца — суживает и расширяет ноздри.;draft;false
+Depressor septi nasi;Мышца, опускающая перегородку носа — суживает ноздри.;draft;false
+Anterior belly of digastric muscle;Переднее брюшко двубрюшной мышцы — опускает нижнюю челюсть, тянет подъязычную кость вперёд.;draft;false
+Posterior belly of digastric muscle;Заднее брюшко двубрюшной мышцы — поднимает подъязычную кость и опускает нижнюю челюсть.;draft;false
+Mylohyoid muscle;Челюстно-подъязычная мышца — образует дно полости рта, поднимает подъязычную кость.;draft;false
+Geniohyoid muscle;Подбородочно-подъязычная мышца — тянет подъязычную кость вперёд и вверх, опускает нижнюю челюсть.;draft;false
+Stylohyoid muscle;Шило-подъязычная мышца — поднимает подъязычную кость.;draft;false
+Sternohyoid muscle;Грудино-подъязычная мышца — опускает подъязычную кость.;draft;false
+Sternothyroid muscle;Грудино-щитовидная мышца — опускает гортань.;draft;false
+Thyrohyoid muscle;Щито-подъязычная мышца — опускает подъязычную кость, поднимает гортань.;draft;false
+Omohyoid muscle;Лопаточно-подъязычная мышца — опускает подъязычную кость.;draft;false
+Flexor digiti minimi of foot;Короткий сгибатель мизинца стопы — сгибает V палец стопы.;draft;false
+Opponens digiti minimi of foot;Мышца, противопоставляющая мизинец стопы — приводит мизинец к IV пальцу.;draft;false

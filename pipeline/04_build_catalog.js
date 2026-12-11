@@ -150,6 +150,36 @@ for (const inst of instances) {
 }
 console.log(`insertions linked to muscles: ${linked}`);
 
+// Attachments do not need their own text: they explain where the muscle attaches.
+const byConcept = new Map();
+for (const inst of instances) {
+  if (!byConcept.has(inst.concept)) byConcept.set(inst.concept, []);
+  byConcept.get(inst.concept).push(inst);
+}
+let attachmentTexts = 0;
+for (const inst of instances) {
+  if (inst.system !== 'insertions' || inst.summary) continue;
+  const parent = inst.parentConcept ? byConcept.get(inst.parentConcept)?.[0] : null;
+  const name = parent?.ru || parent?.latin || inst.parentConcept;
+  if (!name) continue;
+  inst.summary = `Место прикрепления мышцы «${name}»: точка, где мышца соединяется с костью или фасцией. Если включить слой «Мышцы» и нажать «Показать мышцу», видно её целиком.`;
+  inst.summarySource = 'rule';
+  attachmentTexts++;
+}
+console.log(`attachment descriptions: ${attachmentTexts}`);
+
+// Body regions get a short, honest note: they are landmarks, not organs.
+let regionTexts = 0;
+for (const inst of instances) {
+  if (inst.system !== 'regions' || inst.summary) continue;
+  const name = inst.ru || inst.latin || inst.concept;
+  if (!name) continue;
+  inst.summary = `${name} — участок поверхности тела. Границы области используют при осмотре и описании локализации органов, болей и повреждений.`;
+  inst.summarySource = 'rule';
+  regionTexts++;
+}
+console.log(`region descriptions: ${regionTexts}`);
+
 const catalog = {
   generatedAt: new Date().toISOString(),
   totalTris: systems.reduce((s, x) => s + x.tris, 0),

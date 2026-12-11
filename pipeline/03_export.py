@@ -59,11 +59,12 @@ for o in sel:
     k = o["key"]
     e = by_key.setdefault(k, {
         "key": k, "concept": o["concept"], "side": o["side"], "system": o["system"],
-        "mats": set(), "parts": [], "tris": 0,
+        "mats": set(), "parts": [], "tris": 0, "sys_tris": {},
         "bbMin": [1e9] * 3, "bbMax": [-1e9] * 3,
     })
     e["parts"].append(o["name"])
     e["tris"] += o["t"]
+    e["sys_tris"][o["system"]] = e["sys_tris"].get(o["system"], 0) + o["t"]
     for i in range(3):
         e["bbMin"][i] = min(e["bbMin"][i], o["bb"][0][i])
         e["bbMax"][i] = max(e["bbMax"][i], o["bb"][1][i])
@@ -72,6 +73,13 @@ for o in sel:
             e["mats"].add(m)
 
 instances = [by_key[k] for k in sorted(by_key)]
+
+# A structure can be spread over several source collections (a bone plus its
+# attachment patches). The layer is decided by the bulk of its geometry,
+# otherwise a whole bone can end up hidden inside a layer that is off by default.
+for e in instances:
+    if e["sys_tris"]:
+        e["system"] = max(e["sys_tris"], key=e["sys_tris"].get)
 
 # Ids are namespaced per system so that a single system can be re-exported
 # without invalidating the others.
