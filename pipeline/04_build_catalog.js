@@ -76,6 +76,7 @@ for (const f of files) {
       latin: t.latin,
       ru: t.ru,
       ta2: t.ta2,
+      source: t.source,
       reviewed: t.reviewed ?? false,
     });
   }

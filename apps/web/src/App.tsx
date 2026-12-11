@@ -180,9 +180,15 @@ export default function App() {
     for (const inst of instances) {
       const hay = `${inst.ru ?? ''} ${inst.latin ?? ''} ${inst.concept}`.toLowerCase();
       if (hay.includes(q)) out.push(inst);
-      if (out.length >= 250) break;
     }
-    return out;
+    // real structures first, attachment patches after, biggest first inside each group
+    out.sort((a, b) => {
+      const ai = a.system === 'insertions' ? 1 : 0;
+      const bi = b.system === 'insertions' ? 1 : 0;
+      if (ai !== bi) return ai - bi;
+      return b.srcTris - a.srcTris;
+    });
+    return out.slice(0, 200);
   }, [query, instances]);
 
   const title = selected ? selected.ru || selected.latin || selected.concept : null;
@@ -253,6 +259,7 @@ export default function App() {
                   <span className="res-ru">
                     {inst.ru || inst.concept}
                     {inst.side !== 'm' && <em className="side">{inst.side === 'l' ? ' лев.' : ' прав.'}</em>}
+                    {inst.system === 'insertions' && <em className="side"> · прикрепление</em>}
                   </span>
                   <span className="res-lat">{inst.latin || inst.concept}</span>
                 </button>
@@ -338,6 +345,7 @@ export default function App() {
                 {selected.concept}
                 {selected.ta2 ? ` · ${selected.ta2}` : ''}
               </div>
+              <div className="card-source">{sourceLabel(selected.source)}</div>
               <div className="card-rows">
                 {selected.ta2 && (
                   <div className="row">
@@ -396,6 +404,23 @@ export default function App() {
 
 function sideLabel(side: string): string {
   return side === 'l' ? 'левая сторона' : side === 'r' ? 'правая сторона' : '';
+}
+
+function sourceLabel(source?: string): string {
+  if (!source) return '';
+  const parts = String(source).split('+');
+  const labels: string[] = [];
+  for (const p of parts) {
+    if (p === 'ta2') labels.push('латынь: TA2');
+    else if (p === 'za-lexicon') labels.push('латынь: Z-Anatomy');
+    else if (p === 'vgmu') labels.push('рус.: методичка ВГМУ');
+    else if (p === 'wikidata') labels.push('рус.: Wikidata');
+    else if (p === 'dictionary') labels.push('рус.: учебный глоссарий');
+    else if (p === 'seed' || p === 'manual') labels.push('рус.: ручная выверка');
+    else if (p === 'composed') labels.push('рус.: составное');
+    else if (p === 'review') labels.push('проверено');
+  }
+  return labels.join(' · ');
 }
 
 function tissueIdOf(inst: InstanceMeta): number {

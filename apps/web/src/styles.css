@@ -488,6 +488,13 @@ button {
   letter-spacing: 0.2px;
 }
 
+.card-source {
+  margin-top: 3px;
+  font-size: 10.5px;
+  color: #5d6a79;
+  letter-spacing: 0.2px;
+}
+
 .side-tag {
   display: inline-block;
   margin-left: 8px;

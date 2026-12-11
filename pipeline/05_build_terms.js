@@ -32,13 +32,18 @@ function parseCsv(text) {
 }
 
 const terms = {};
-let files = 0;
+let fileCount = 0;
 let rows = 0;
 const conflicts = [];
 
 if (fs.existsSync(DIR)) {
-  for (const f of fs.readdirSync(DIR).filter((f) => f.endsWith('.csv') && !f.startsWith('_'))) {
-    files++;
+  const PRIORITY = { 'reviewed.csv': 3, 'manual.csv': 2 };
+  const files = fs.readdirSync(DIR)
+    .filter((f) => f.endsWith('.csv') && !f.startsWith('_'))
+    .sort((a, b) => (PRIORITY[a] || 1) - (PRIORITY[b] || 1));
+
+  for (const f of files) {
+    fileCount++;
     const parsed = parseCsv(fs.readFileSync(path.join(DIR, f), 'utf8'));
     for (const r of parsed) {
       rows++;
@@ -46,13 +51,13 @@ if (fs.existsSync(DIR)) {
       const clashLatin = prev?.latin && r.latin && prev.latin !== r.latin;
       const clashRu = prev?.ru && r.ru && prev.ru !== r.ru;
       if (clashLatin || clashRu) {
-        conflicts.push(`${r.concept}: "${prev.ru}" vs "${r.ru}" (${f})`);
-        continue;
+        // files are processed from lowest to highest priority, so the newer value wins
+        conflicts.push(`${r.concept}: "${prev.latin || '-'}" -> "${r.latin || '-'}" / "${prev.ru || '-'}" -> "${r.ru || '-'}" (${f})`);
       }
       terms[r.concept] = {
-        latin: r.latin || prev?.latin,
-        ru: r.ru || prev?.ru,
-        ta2: r.ta2 || prev?.ta2,
+        latin: r.latin || prev?.latin || '',
+        ru: r.ru || prev?.ru || '',
+        ta2: r.ta2 || prev?.ta2 || '',
         source: r.source || prev?.source,
         reviewed: r.reviewed || prev?.reviewed || false,
       };
@@ -61,7 +66,7 @@ if (fs.existsSync(DIR)) {
 }
 
 fs.writeFileSync(OUT, JSON.stringify(terms, null, 0));
-console.log(`files=${files} rows=${rows} unique=${Object.keys(terms).length}`);
+console.log(`files=${fileCount} rows=${rows} unique=${Object.keys(terms).length}`);
 console.log(`reviewed=${Object.values(terms).filter((t) => t.reviewed).length}`);
 if (conflicts.length) {
   console.log(`conflicts=${conflicts.length}`);

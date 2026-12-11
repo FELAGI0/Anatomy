@@ -328,14 +328,15 @@ for (const [concept, info] of [...concepts.entries()].sort((a, b) => a[0].locale
   }
 
   let ru = '';
-  if (s?.ru) { ru = s.ru; ruSeed++; }
+  let ruSrc = '';
+  if (s?.ru) { ru = s.ru; ruSeed++; ruSrc = 'seed'; }
   else if (latin) {
     const key = normLa(latin);
     ru = ruVgmu.get(key) || ruDict.get(key) || ruByLatin.get(key) || ruByEn.get(normEn(concept)) || '';
     if (ru) {
-      if (ruVgmu.has(key)) ruVgmuHit++;
-      else if (ruDict.has(key)) ruDictHit++;
-      else ruWiki++;
+      if (ruVgmu.has(key)) { ruVgmuHit++; ruSrc = 'vgmu'; }
+      else if (ruDict.has(key)) { ruDictHit++; ruSrc = 'dictionary'; }
+      else { ruWiki++; ruSrc = 'wikidata'; }
     }
   }
 
@@ -354,16 +355,20 @@ for (const [concept, info] of [...concepts.entries()].sort((a, b) => a[0].locale
 
   if (!ru) {
     const composed = composeRussian(concept);
-    if (composed) { ru = composed; composedRu++; }
+    if (composed) { ru = composed; composedRu++; ruSrc = 'composed'; }
   }
 
   if (ru) ru = ru.charAt(0).toUpperCase() + ru.slice(1);
 
-  rows.push({ concept, latin, ru, ta2: ta2id, tris: info.tris });
+  const sourceParts = [];
+  if (latin) sourceParts.push(ta2id ? 'ta2' : 'za-lexicon');
+  if (ruSrc) sourceParts.push(ruSrc);
+
+  rows.push({ concept, latin, ru, ta2: ta2id, tris: info.tris, source: sourceParts.join('+') || 'none' });
 }
 
 const lines = ['concept;latin;ru;ta2;source;reviewed'];
-for (const r of rows) lines.push(`${r.concept};${r.latin};${r.ru};${r.ta2};auto;false`);
+for (const r of rows) lines.push(`${r.concept};${r.latin};${r.ru};${r.ta2};${r.source};false`);
 fs.writeFileSync(OUT, lines.join('\n') + '\n', 'utf8');
 
 const pct = (a, b) => `${((a / b) * 100).toFixed(1)}%`;

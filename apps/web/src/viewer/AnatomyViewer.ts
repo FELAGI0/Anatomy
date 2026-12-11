@@ -24,6 +24,8 @@ export type InstanceMeta = {
   latin?: string;
   ru?: string;
   ta2?: string;
+  source?: string;
+  reviewed?: boolean;
 };
 
 export type SystemMeta = {
