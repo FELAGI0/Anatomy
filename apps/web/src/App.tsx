@@ -24,6 +24,7 @@ export default function App() {
   const [stats, setStats] = useState<{ tris: number; mb: number }>({ tris: 0, mb: 0 });
   const [panelOpen, setPanelOpen] = useState(true);
   const [loadingSys, setLoadingSys] = useState<Record<string, boolean>>({});
+  const [hover, setHover] = useState<{ inst: InstanceMeta; x: number; y: number } | null>(null);
   const visibleRef = useRef<Record<string, boolean>>({});
 
   // --- init viewer
@@ -37,6 +38,15 @@ export default function App() {
       const inst = sid != null ? viewer.getInstance(sid) : undefined;
       setSelected(inst ?? null);
       viewer.setSelected(sid);
+    };
+
+    viewer.onHover = (sid, x, y) => {
+      if (sid == null) {
+        setHover(null);
+        return;
+      }
+      const inst = viewer.getInstance(sid);
+      if (inst) setHover({ inst, x, y });
     };
 
     viewer.loadCatalog().then(async () => {
@@ -58,6 +68,7 @@ export default function App() {
       }
       setProgress(null);
       setReady(true);
+      requestAnimationFrame(() => viewer.resize());
 
       // deep links: ?q=humerus&select=<sid>&system=muscles,vessels
       const params = new URLSearchParams(window.location.search);
@@ -232,6 +243,12 @@ export default function App() {
         </aside>
 
         <div className="viewport" ref={hostRef}>
+          {hover && (
+            <div className="tooltip" style={{ left: hover.x, top: hover.y }}>
+              <span className="tt-ru">{hover.inst.ru || hover.inst.concept}</span>
+              {hover.inst.latin && <span className="tt-la">{hover.inst.latin}</span>}
+            </div>
+          )}
           {progress && (
             <div className="loader">
               <div className="loader-ring" />

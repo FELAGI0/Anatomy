@@ -107,7 +107,7 @@ export class AnatomyViewer {
   private camAnim: { target: THREE.Vector3; pos: THREE.Vector3; t: number } | null = null;
 
   onPick: ((sid: number | null) => void) | null = null;
-  onHover: ((sid: number | null) => void) | null = null;
+  onHover: ((sid: number | null, x: number, y: number) => void) | null = null;
 
   constructor(container: HTMLElement) {
     this.container = container;
@@ -165,6 +165,11 @@ export class AnatomyViewer {
 
     this.bindEvents();
     this.renderer.setAnimationLoop(() => this.tick());
+
+    // the container may not have its final size while React is still laying out
+    requestAnimationFrame(() => this.resize());
+    setTimeout(() => this.resize(), 120);
+    window.addEventListener('resize', () => this.resize());
   }
 
   private bindEvents() {
@@ -182,23 +187,29 @@ export class AnatomyViewer {
       this.onPick?.(sid);
     });
     let hoverRaf = 0;
+    let lastMove = { x: 0, y: 0 };
     el.addEventListener('pointermove', (e) => {
+      lastMove = { x: e.clientX, y: e.clientY };
       if (hoverRaf) return;
       hoverRaf = requestAnimationFrame(() => {
         hoverRaf = 0;
-        const sid = this.pickAt(e.clientX, e.clientY);
+        const sid = this.pickAt(lastMove.x, lastMove.y);
         if (sid !== this.hoverSid) {
           this.hoverSid = sid ?? -1;
           this.uniforms.uHoverSid.value = this.hoverSid;
-          this.onHover?.(sid);
           el.style.cursor = sid != null ? 'pointer' : 'default';
         }
+        this.onHover?.(sid, lastMove.x, lastMove.y);
       });
+    });
+    el.addEventListener('dblclick', (e) => {
+      const sid = this.pickAt(e.clientX, e.clientY);
+      if (sid != null) this.focusInstance(sid);
     });
     el.addEventListener('pointerleave', () => {
       this.hoverSid = -1;
       this.uniforms.uHoverSid.value = -1;
-      this.onHover?.(null);
+      this.onHover?.(null, 0, 0);
     });
 
     const ro = new ResizeObserver(() => this.resize());
@@ -206,11 +217,14 @@ export class AnatomyViewer {
   }
 
   resize() {
-    const w = this.container.clientWidth || 1;
-    const h = this.container.clientHeight || 1;
+    const w = Math.max(1, this.container.clientWidth);
+    const h = Math.max(1, this.container.clientHeight);
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
-    this.renderer.setSize(w, h);
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    this.renderer.setSize(w, h, true);
+    this.renderer.domElement.style.width = '100%';
+    this.renderer.domElement.style.height = '100%';
   }
 
   async loadCatalog(onProgress?: (done: number, total: number, label: string) => void) {
@@ -310,11 +324,12 @@ export class AnatomyViewer {
   setSelected(sid: number | null) {
     this.selectedSid = sid ?? -1;
     this.uniforms.uSelSid.value = this.selectedSid;
+    this.uniforms.uIsolate.value = this.isolate && this.selectedSid >= 0 ? 1 : 0;
   }
 
   setIsolate(v: boolean) {
     this.isolate = v;
-    this.uniforms.uIsolate.value = v ? 1 : 0;
+    this.uniforms.uIsolate.value = v && this.selectedSid >= 0 ? 1 : 0;
     this.updateMaterialFlags();
   }
 
@@ -489,10 +504,9 @@ export class AnatomyViewer {
     this.renderer.render(this.scene, this.camera);
   }
 
-  /** Force a frame — headless browsers throttle rAF, tools need this. */
+  /** Force a frame (including camera animation) — headless browsers throttle rAF. */
   renderOnce() {
-    this.controls.update();
-    this.renderer.render(this.scene, this.camera);
+    this.tick();
   }
 
   dispose() {

@@ -379,6 +379,39 @@ button {
   accent-color: var(--accent);
 }
 
+.tooltip {
+  position: fixed;
+  z-index: 8;
+  transform: translate(16px, 16px);
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 7px 10px;
+  border-radius: 9px;
+  background: rgba(16, 21, 28, 0.94);
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  max-width: 280px;
+}
+
+.tt-ru {
+  font-size: 12.5px;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tt-la {
+  font-size: 11.5px;
+  font-style: italic;
+  color: #8fb8d6;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 /* ---------- card ---------- */
 .card {
   position: absolute;
