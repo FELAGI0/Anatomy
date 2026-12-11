@@ -1,83 +1,84 @@
-concept;latin;ru;ta2;source;reviewed
-Internal intercosatlis muscles;Musculi intercostales interni;Внутренние межрёберные мышцы;;manual;false
-Innermost intercostal muscles;Musculi intercostales intimi;Внутреннейшие межрёберные мышцы;;manual;false
-Fascia lata;Fascia lata;Широкая фасция бедра;;manual;false
-Heart;Cor;Сердце;;manual;false
-White matter of telencephalon;Substantia alba telencephali;Белое вещество конечного мозга;;manual;false
-Parietal branches of middle cerebral artery;Rami parietales arteriae mediae cerebri;Теменные ветви средней мозговой артерии;;manual;false
-Epicranial aponeurosis;Galea aponeurotica;Надчерепной апоневроз;;manual;false
-Iliocostalis lumborum muscle;Musculus iliocostalis lumborum;Подвздошно-рёберная мышца поясницы;;manual;false
-Iliocostalis thoracis muscle;Musculus iliocostalis thoracis;Подвздошно-рёберная мышца груди;;manual;false
-Longissimus thoracis;Musculus longissimus thoracis;Длиннейшая мышца груди;;manual;false
-Longissimus thoracis muscle;Musculus longissimus thoracis;Длиннейшая мышца груди;;manual;false
-Vastus lateralis muscle;Musculus vastus lateralis;Латеральная широкая мышца бедра;;manual;false
-Vastus intermedius muscle;Musculus vastus intermedius;Промежуточная широкая мышца бедра;;manual;false
-Rectus femoris muscle;Musculus rectus femoris;Прямая мышца бедра;;manual;false
-Descending part of trapezius muscle;Pars descendens musculi trapezii;Нисходящая часть трапециевидной мышцы;;manual;false
-Ascending part of trapezius muscle;Pars ascendens musculi trapezii;Восходящая часть трапециевидной мышцы;;manual;false
-Medial head of gastrocnemius;Caput mediale musculi gastrocnemii;Медиальная головка икроножной мышцы;;manual;false
-Lateral head of gastrocnemius;Caput laterale musculi gastrocnemii;Латеральная головка икроножной мышцы;;manual;false
-Levatores longi costarum;Levatores longi costarum;Длинные мышцы, поднимающие рёбра;;manual;false
-Spinalis thoracis muscle;Musculus spinalis thoracis;Остистая мышца груди;;manual;false
-Semispinalis thoracis;Musculus semispinalis thoracis;Полуостистая мышца груди;;manual;false
-Splenius colli muscle;Musculus splenius colli;Ременная мышца шеи;;manual;false
-Long head of biceps brachii muscle;Caput longum musculi bicipitis brachii;Длинная головка двуглавой мышцы плеча;;manual;false
-Calcaneal tendon;Tendo calcaneus;Пяточное сухожилие;;manual;false
-Iliolumbar vein;Vena iliolumbalis;Подвздошно-поясничная вена;;manual;false
-Anterior lateral segment of liver (VI);Segmentum anterius laterale dextrum;Передний латеральный сегмент печени (VI);;manual;false
-Posterior lateral segment of liver (VII);Segmentum posterius laterale dextrum;Задний латеральный сегмент печени (VII);;manual;false
-Intercostal arteries;Arteriae intercostales;Межрёберные артерии;;manual;false
-Intercostal veins;Venae intercostales;Межрёберные вены;;manual;false
-testicular vein;Vena testicularis;Яичковая вена;;manual;false
-ascending lumbal vein;Vena lumbalis ascendens;Восходящая поясничная вена;;manual;false
-coronary artery;Arteria coronaria;Венечная артерия;;manual;false
-medial segment of liver;Segmentum mediale hepatis;Медиальный сегмент печени;;manual;false
-Long head of biceps femoris muscle;Caput longum musculi bicipitis femoris;Длинная головка двуглавой мышцы бедра;;manual;false
-Scapular part of deltoid uscle;Pars scapularis musculi deltoidei;Лопаточная часть дельтовидной мышцы;;manual;false
-Scalenus anterior and medius;Musculi scaleni anterior et medius;Передняя и средняя лестничные мышцы;;manual;false
-Puborectalis muscle;Musculus puborectalis;Лобково-прямокишечная мышца;;manual;false
-Depressor labii superioris;Musculus depressor labii superioris;Мышца, опускающая верхнюю губу;;manual;false
-Transverse head of adductor pollicis brevis;Caput transversum musculi adductoris pollicis brevis;Поперечная головка короткой мышцы, приводящей большой палец кисти;;manual;false
+﻿concept;latin;ru;ta2;source;reviewed
+Internal intercosatlis muscles;Musculi intercostales interni;Р’РЅСѓС‚СЂРµРЅРЅРёРµ РјРµР¶СЂС‘Р±РµСЂРЅС‹Рµ РјС‹С€С†С‹;;manual;false
+Innermost intercostal muscles;Musculi intercostales intimi;Р’РЅСѓС‚СЂРµРЅРЅРµР№С€РёРµ РјРµР¶СЂС‘Р±РµСЂРЅС‹Рµ РјС‹С€С†С‹;;manual;false
+Fascia lata;Fascia lata;РЁРёСЂРѕРєР°СЏ С„Р°СЃС†РёСЏ Р±РµРґСЂР°;;manual;false
+Heart;Cor;РЎРµСЂРґС†Рµ;;manual;false
+White matter of telencephalon;Substantia alba telencephali;Р‘РµР»РѕРµ РІРµС‰РµСЃС‚РІРѕ РєРѕРЅРµС‡РЅРѕРіРѕ РјРѕР·РіР°;;manual;false
+Parietal branches of middle cerebral artery;Rami parietales arteriae mediae cerebri;РўРµРјРµРЅРЅС‹Рµ РІРµС‚РІРё СЃСЂРµРґРЅРµР№ РјРѕР·РіРѕРІРѕР№ Р°СЂС‚РµСЂРёРё;;manual;false
+Epicranial aponeurosis;Galea aponeurotica;РќР°РґС‡РµСЂРµРїРЅРѕР№ Р°РїРѕРЅРµРІСЂРѕР·;;manual;false
+Iliocostalis lumborum muscle;Musculus iliocostalis lumborum;РџРѕРґРІР·РґРѕС€РЅРѕ-СЂС‘Р±РµСЂРЅР°СЏ РјС‹С€С†Р° РїРѕСЏСЃРЅРёС†С‹;;manual;false
+Iliocostalis thoracis muscle;Musculus iliocostalis thoracis;РџРѕРґРІР·РґРѕС€РЅРѕ-СЂС‘Р±РµСЂРЅР°СЏ РјС‹С€С†Р° РіСЂСѓРґРё;;manual;false
+Longissimus thoracis;Musculus longissimus thoracis;Р”Р»РёРЅРЅРµР№С€Р°СЏ РјС‹С€С†Р° РіСЂСѓРґРё;;manual;false
+Longissimus thoracis muscle;Musculus longissimus thoracis;Р”Р»РёРЅРЅРµР№С€Р°СЏ РјС‹С€С†Р° РіСЂСѓРґРё;;manual;false
+Vastus lateralis muscle;Musculus vastus lateralis;Р›Р°С‚РµСЂР°Р»СЊРЅР°СЏ С€РёСЂРѕРєР°СЏ РјС‹С€С†Р° Р±РµРґСЂР°;;manual;false
+Vastus intermedius muscle;Musculus vastus intermedius;РџСЂРѕРјРµР¶СѓС‚РѕС‡РЅР°СЏ С€РёСЂРѕРєР°СЏ РјС‹С€С†Р° Р±РµРґСЂР°;;manual;false
+Rectus femoris muscle;Musculus rectus femoris;РџСЂСЏРјР°СЏ РјС‹С€С†Р° Р±РµРґСЂР°;;manual;false
+Descending part of trapezius muscle;Pars descendens musculi trapezii;РќРёСЃС…РѕРґСЏС‰Р°СЏ С‡Р°СЃС‚СЊ С‚СЂР°РїРµС†РёРµРІРёРґРЅРѕР№ РјС‹С€С†С‹;;manual;false
+Ascending part of trapezius muscle;Pars ascendens musculi trapezii;Р’РѕСЃС…РѕРґСЏС‰Р°СЏ С‡Р°СЃС‚СЊ С‚СЂР°РїРµС†РёРµРІРёРґРЅРѕР№ РјС‹С€С†С‹;;manual;false
+Medial head of gastrocnemius;Caput mediale musculi gastrocnemii;РњРµРґРёР°Р»СЊРЅР°СЏ РіРѕР»РѕРІРєР° РёРєСЂРѕРЅРѕР¶РЅРѕР№ РјС‹С€С†С‹;;manual;false
+Lateral head of gastrocnemius;Caput laterale musculi gastrocnemii;Р›Р°С‚РµСЂР°Р»СЊРЅР°СЏ РіРѕР»РѕРІРєР° РёРєСЂРѕРЅРѕР¶РЅРѕР№ РјС‹С€С†С‹;;manual;false
+Levatores longi costarum;Levatores longi costarum;Р”Р»РёРЅРЅС‹Рµ РјС‹С€С†С‹, РїРѕРґРЅРёРјР°СЋС‰РёРµ СЂС‘Р±СЂР°;;manual;false
+Spinalis thoracis muscle;Musculus spinalis thoracis;РћСЃС‚РёСЃС‚Р°СЏ РјС‹С€С†Р° РіСЂСѓРґРё;;manual;false
+Semispinalis thoracis;Musculus semispinalis thoracis;РџРѕР»СѓРѕСЃС‚РёСЃС‚Р°СЏ РјС‹С€С†Р° РіСЂСѓРґРё;;manual;false
+Splenius colli muscle;Musculus splenius colli;Р РµРјРµРЅРЅР°СЏ РјС‹С€С†Р° С€РµРё;;manual;false
+Long head of biceps brachii muscle;Caput longum musculi bicipitis brachii;Р”Р»РёРЅРЅР°СЏ РіРѕР»РѕРІРєР° РґРІСѓРіР»Р°РІРѕР№ РјС‹С€С†С‹ РїР»РµС‡Р°;;manual;false
+Calcaneal tendon;Tendo calcaneus;РџСЏС‚РѕС‡РЅРѕРµ СЃСѓС…РѕР¶РёР»РёРµ;;manual;false
+Iliolumbar vein;Vena iliolumbalis;РџРѕРґРІР·РґРѕС€РЅРѕ-РїРѕСЏСЃРЅРёС‡РЅР°СЏ РІРµРЅР°;;manual;false
+Anterior lateral segment of liver (VI);Segmentum anterius laterale dextrum;РџРµСЂРµРґРЅРёР№ Р»Р°С‚РµСЂР°Р»СЊРЅС‹Р№ СЃРµРіРјРµРЅС‚ РїРµС‡РµРЅРё (VI);;manual;false
+Posterior lateral segment of liver (VII);Segmentum posterius laterale dextrum;Р—Р°РґРЅРёР№ Р»Р°С‚РµСЂР°Р»СЊРЅС‹Р№ СЃРµРіРјРµРЅС‚ РїРµС‡РµРЅРё (VII);;manual;false
+Intercostal arteries;Arteriae intercostales;РњРµР¶СЂС‘Р±РµСЂРЅС‹Рµ Р°СЂС‚РµСЂРёРё;;manual;false
+Intercostal veins;Venae intercostales;РњРµР¶СЂС‘Р±РµСЂРЅС‹Рµ РІРµРЅС‹;;manual;false
+testicular vein;Vena testicularis;РЇРёС‡РєРѕРІР°СЏ РІРµРЅР°;;manual;false
+ascending lumbal vein;Vena lumbalis ascendens;Р’РѕСЃС…РѕРґСЏС‰Р°СЏ РїРѕСЏСЃРЅРёС‡РЅР°СЏ РІРµРЅР°;;manual;false
+coronary artery;Arteria coronaria;Р’РµРЅРµС‡РЅР°СЏ Р°СЂС‚РµСЂРёСЏ;;manual;false
+medial segment of liver;Segmentum mediale hepatis;РњРµРґРёР°Р»СЊРЅС‹Р№ СЃРµРіРјРµРЅС‚ РїРµС‡РµРЅРё;;manual;false
+Long head of biceps femoris muscle;Caput longum musculi bicipitis femoris;Р”Р»РёРЅРЅР°СЏ РіРѕР»РѕРІРєР° РґРІСѓРіР»Р°РІРѕР№ РјС‹С€С†С‹ Р±РµРґСЂР°;;manual;false
+Scapular part of deltoid uscle;Pars scapularis musculi deltoidei;Р›РѕРїР°С‚РѕС‡РЅР°СЏ С‡Р°СЃС‚СЊ РґРµР»СЊС‚РѕРІРёРґРЅРѕР№ РјС‹С€С†С‹;;manual;false
+Scalenus anterior and medius;Musculi scaleni anterior et medius;РџРµСЂРµРґРЅСЏСЏ Рё СЃСЂРµРґРЅСЏСЏ Р»РµСЃС‚РЅРёС‡РЅС‹Рµ РјС‹С€С†С‹;;manual;false
+Puborectalis muscle;Musculus puborectalis;Р›РѕР±РєРѕРІРѕ-РїСЂСЏРјРѕРєРёС€РµС‡РЅР°СЏ РјС‹С€С†Р°;;manual;false
+Depressor labii superioris;Musculus depressor labii superioris;РњС‹С€С†Р°, РѕРїСѓСЃРєР°СЋС‰Р°СЏ РІРµСЂС…РЅСЋСЋ РіСѓР±Сѓ;;manual;false
+Transverse head of adductor pollicis brevis;Caput transversum musculi adductoris pollicis brevis;РџРѕРїРµСЂРµС‡РЅР°СЏ РіРѕР»РѕРІРєР° РєРѕСЂРѕС‚РєРѕР№ РјС‹С€С†С‹, РїСЂРёРІРѕРґСЏС‰РµР№ Р±РѕР»СЊС€РѕР№ РїР°Р»РµС† РєРёСЃС‚Рё;;manual;false
 
-Subscapular muscle;Musculus subscapularis;Подлопаточная мышца;;manual;false
-Transverse part of trapezius muscle;Pars transversa musculi trapezii;Поперечная часть трапециевидной мышцы;;manual;false
-Acromial part of deltoid muscle;Pars acromialis musculi deltoidei;Акромиальная часть дельтовидной мышцы;;manual;false
-Clavicular part of deltoid muscle;Pars clavicularis musculi deltoidei;Ключичная часть дельтовидной мышцы;;manual;false
-Long head of biceps brachii;Caput longum musculi bicipitis brachii;Длинная головка двуглавой мышцы плеча;;manual;false
-Short head of biceps brachii;Caput breve musculi bicipitis brachii;Короткая головка двуглавой мышцы плеча;;manual;false
-Long head of biceps brachii muscle;Caput longum musculi bicipitis brachii;Длинная головка двуглавой мышцы плеча;;manual;false
-Lateral head of triceps brachii muscle;Caput laterale musculi tricipitis brachii;Латеральная головка трёхглавой мышцы плеча;;manual;false
-Humeral head of flexor carpi ulnaris;Caput humerale musculi flexoris carpi ulnaris;Плечевая головка локтевого сгибателя запястья;;manual;false
-Sternocostal head of pectoralis major muscle;Pars sternocostalis musculi pectoralis majoris;Грудино-рёберная часть большой грудной мышцы;;manual;false
-Short head of biceps femoris muscle;Caput breve musculi bicipitis femoris;Короткая головка двуглавой мышцы бедра;;manual;false
-Superficial head of pronator teres muscle;Caput superficiale musculi pronatoris teretis;Поверхностная головка круглого пронатора;;manual;false
-Orbital part of orbicularis oculi;Pars orbitalis musculi orbicularis oculi;Глазничная часть круговой мышцы глаза;;manual;false
-Multifidus thoracis;Musculus multifidus thoracis;Многораздельная мышца груди;;manual;false
-Multifidus lumborum;Musculus multifidus lumborum;Многораздельная мышца поясницы;;manual;false
-Semispinalis colli muscle;Musculus semispinalis cervicis;Полуостистая мышца шеи;;manual;false
-Spinalis capitis muscle;Musculus spinalis capitis;Остистая мышца головы;;manual;false
-Levatores breves costarum;Musculi levatores breves costarum;Короткие мышцы, поднимающие рёбра;;manual;false
-Sesamoid bones of foot;Ossa sesamoidea pedis;Сесамовидные кости стопы;;manual;false
-Distal phalanx of 2d finger;Phalanx distalis digiti II;Дистальная фаланга II пальца кисти;;manual;false
-Iliolumbar ligament;Ligamentum iliolumbale;Подвздошно-поясничная связка;;manual;false
-Articular capsule of elbow;Capsula articularis cubiti;Капсула локтевого сустава;;manual;false
-Articular capsules of metacarpophalangeal joints*;Capsulae articulares articulationum metacarpophalangearum;Капсулы пястно-фаланговых суставов;;manual;false
-Articular capsules of distal interphalangeal joints*;Capsulae articulares articulationum interphalangearum distallium;Капсулы дистальных межфаланговых суставов;;manual;false
-Articular capsule of glenohumeral joint;Capsula articularis articulationis humeri;Капсула плечевого сустава;;manual;false
-Articular capsules of proximal interphalangeal joint;Capsulae articulares articulationum interphalangearum proximalium;Капсулы проксимальных межфаланговых суставов;;manual;false
-Articular capsule of wrist;Capsula articularis articulationis radiocarpalis;Капсула лучезапястного сустава;;manual;false
-Glenoid labrum;Labrum glenoidale;Суставная губа лопатки;;manual;false
-Collateral interphalangeal ligaments of hand;Ligamenta collateralia interphalangea manus;Коллатеральные межфаланговые связки кисти;;manual;false
-Collateral metacarpophalangeal ligaments;Ligamenta collateralia metacarpophalangea;Коллатеральные пястно-фаланговые связки;;manual;false
-Palmar interphalangeal ligaments;Ligamenta palmaria interphalangea;Ладонные межфаланговые связки;;manual;false
-Interpubic disc;Discus interpubicus;Межлобковый диск;;manual;false
-Dorsal intercarpal ligaments;Ligamenta intercarpea dorsalia;Тыльные межзапястные связки;;manual;false
-Radiate carpal ligament;Ligamentum radiatum carpi;Лучистая связка запястья;;manual;false
-Acromioclavicular joint's capsule*;Capsula articulationis acromioclavicularis;Капсула акромиально-ключичного сустава;;manual;false
-Inferior glenohumeral ligament;Ligamentum glenohumerale inferius;Нижняя плече-лопаточная связка;;manual;false
-Palmar carpometacarpal ligaments;Ligamenta carpometacarpea palmaria;Ладонные запястно-пястные связки;;manual;false
-Articular capsule of sternoclavicular joint*;Capsula articulationis sternoclavicularis;Капсула грудино-ключичного сустава;;manual;false
-Dorsal carpometacarpal ligaments;Ligamenta carpometacarpea dorsalia;Тыльные запястно-пястные связки;;manual;false
-Middle glenohumeral ligament;Ligamentum glenohumerale medium;Средняя плече-лопаточная связка;;manual;false
-Dorsal radiocarpal ligament;Ligamentum radiocarpeum dorsale;Тыльная лучезапястная связка;;manual;false
-Pisotriquetral ligament;Ligamentum pisotriquetrum;Гороховидно-трёхгранная связка;;manual;false
+Subscapular muscle;Musculus subscapularis;РџРѕРґР»РѕРїР°С‚РѕС‡РЅР°СЏ РјС‹С€С†Р°;;manual;false
+Transverse part of trapezius muscle;Pars transversa musculi trapezii;РџРѕРїРµСЂРµС‡РЅР°СЏ С‡Р°СЃС‚СЊ С‚СЂР°РїРµС†РёРµРІРёРґРЅРѕР№ РјС‹С€С†С‹;;manual;false
+Acromial part of deltoid muscle;Pars acromialis musculi deltoidei;РђРєСЂРѕРјРёР°Р»СЊРЅР°СЏ С‡Р°СЃС‚СЊ РґРµР»СЊС‚РѕРІРёРґРЅРѕР№ РјС‹С€С†С‹;;manual;false
+Clavicular part of deltoid muscle;Pars clavicularis musculi deltoidei;РљР»СЋС‡РёС‡РЅР°СЏ С‡Р°СЃС‚СЊ РґРµР»СЊС‚РѕРІРёРґРЅРѕР№ РјС‹С€С†С‹;;manual;false
+Long head of biceps brachii;Caput longum musculi bicipitis brachii;Р”Р»РёРЅРЅР°СЏ РіРѕР»РѕРІРєР° РґРІСѓРіР»Р°РІРѕР№ РјС‹С€С†С‹ РїР»РµС‡Р°;;manual;false
+Short head of biceps brachii;Caput breve musculi bicipitis brachii;РљРѕСЂРѕС‚РєР°СЏ РіРѕР»РѕРІРєР° РґРІСѓРіР»Р°РІРѕР№ РјС‹С€С†С‹ РїР»РµС‡Р°;;manual;false
+Long head of biceps brachii muscle;Caput longum musculi bicipitis brachii;Р”Р»РёРЅРЅР°СЏ РіРѕР»РѕРІРєР° РґРІСѓРіР»Р°РІРѕР№ РјС‹С€С†С‹ РїР»РµС‡Р°;;manual;false
+Lateral head of triceps brachii muscle;Caput laterale musculi tricipitis brachii;Р›Р°С‚РµСЂР°Р»СЊРЅР°СЏ РіРѕР»РѕРІРєР° С‚СЂС‘С…РіР»Р°РІРѕР№ РјС‹С€С†С‹ РїР»РµС‡Р°;;manual;false
+Humeral head of flexor carpi ulnaris;Caput humerale musculi flexoris carpi ulnaris;РџР»РµС‡РµРІР°СЏ РіРѕР»РѕРІРєР° Р»РѕРєС‚РµРІРѕРіРѕ СЃРіРёР±Р°С‚РµР»СЏ Р·Р°РїСЏСЃС‚СЊСЏ;;manual;false
+Sternocostal head of pectoralis major muscle;Pars sternocostalis musculi pectoralis majoris;Р“СЂСѓРґРёРЅРѕ-СЂС‘Р±РµСЂРЅР°СЏ С‡Р°СЃС‚СЊ Р±РѕР»СЊС€РѕР№ РіСЂСѓРґРЅРѕР№ РјС‹С€С†С‹;;manual;false
+Short head of biceps femoris muscle;Caput breve musculi bicipitis femoris;РљРѕСЂРѕС‚РєР°СЏ РіРѕР»РѕРІРєР° РґРІСѓРіР»Р°РІРѕР№ РјС‹С€С†С‹ Р±РµРґСЂР°;;manual;false
+Superficial head of pronator teres muscle;Caput superficiale musculi pronatoris teretis;РџРѕРІРµСЂС…РЅРѕСЃС‚РЅР°СЏ РіРѕР»РѕРІРєР° РєСЂСѓРіР»РѕРіРѕ РїСЂРѕРЅР°С‚РѕСЂР°;;manual;false
+Orbital part of orbicularis oculi;Pars orbitalis musculi orbicularis oculi;Р“Р»Р°Р·РЅРёС‡РЅР°СЏ С‡Р°СЃС‚СЊ РєСЂСѓРіРѕРІРѕР№ РјС‹С€С†С‹ РіР»Р°Р·Р°;;manual;false
+Multifidus thoracis;Musculus multifidus thoracis;РњРЅРѕРіРѕСЂР°Р·РґРµР»СЊРЅР°СЏ РјС‹С€С†Р° РіСЂСѓРґРё;;manual;false
+Multifidus lumborum;Musculus multifidus lumborum;РњРЅРѕРіРѕСЂР°Р·РґРµР»СЊРЅР°СЏ РјС‹С€С†Р° РїРѕСЏСЃРЅРёС†С‹;;manual;false
+Semispinalis colli muscle;Musculus semispinalis cervicis;РџРѕР»СѓРѕСЃС‚РёСЃС‚Р°СЏ РјС‹С€С†Р° С€РµРё;;manual;false
+Spinalis capitis muscle;Musculus spinalis capitis;РћСЃС‚РёСЃС‚Р°СЏ РјС‹С€С†Р° РіРѕР»РѕРІС‹;;manual;false
+Levatores breves costarum;Musculi levatores breves costarum;РљРѕСЂРѕС‚РєРёРµ РјС‹С€С†С‹, РїРѕРґРЅРёРјР°СЋС‰РёРµ СЂС‘Р±СЂР°;;manual;false
+Sesamoid bones of foot;Ossa sesamoidea pedis;РЎРµСЃР°РјРѕРІРёРґРЅС‹Рµ РєРѕСЃС‚Рё СЃС‚РѕРїС‹;;manual;false
+Distal phalanx of 2d finger;Phalanx distalis digiti II;Р”РёСЃС‚Р°Р»СЊРЅР°СЏ С„Р°Р»Р°РЅРіР° II РїР°Р»СЊС†Р° РєРёСЃС‚Рё;;manual;false
+Iliolumbar ligament;Ligamentum iliolumbale;РџРѕРґРІР·РґРѕС€РЅРѕ-РїРѕСЏСЃРЅРёС‡РЅР°СЏ СЃРІСЏР·РєР°;;manual;false
+Articular capsule of elbow;Capsula articularis cubiti;РљР°РїСЃСѓР»Р° Р»РѕРєС‚РµРІРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Articular capsules of metacarpophalangeal joints*;Capsulae articulares articulationum metacarpophalangearum;РљР°РїСЃСѓР»С‹ РїСЏСЃС‚РЅРѕ-С„Р°Р»Р°РЅРіРѕРІС‹С… СЃСѓСЃС‚Р°РІРѕРІ;;manual;false
+Articular capsules of distal interphalangeal joints*;Capsulae articulares articulationum interphalangearum distallium;РљР°РїСЃСѓР»С‹ РґРёСЃС‚Р°Р»СЊРЅС‹С… РјРµР¶С„Р°Р»Р°РЅРіРѕРІС‹С… СЃСѓСЃС‚Р°РІРѕРІ;;manual;false
+Articular capsule of glenohumeral joint;Capsula articularis articulationis humeri;РљР°РїСЃСѓР»Р° РїР»РµС‡РµРІРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Articular capsules of proximal interphalangeal joint;Capsulae articulares articulationum interphalangearum proximalium;РљР°РїСЃСѓР»С‹ РїСЂРѕРєСЃРёРјР°Р»СЊРЅС‹С… РјРµР¶С„Р°Р»Р°РЅРіРѕРІС‹С… СЃСѓСЃС‚Р°РІРѕРІ;;manual;false
+Articular capsule of wrist;Capsula articularis articulationis radiocarpalis;РљР°РїСЃСѓР»Р° Р»СѓС‡РµР·Р°РїСЏСЃС‚РЅРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Glenoid labrum;Labrum glenoidale;РЎСѓСЃС‚Р°РІРЅР°СЏ РіСѓР±Р° Р»РѕРїР°С‚РєРё;;manual;false
+Collateral interphalangeal ligaments of hand;Ligamenta collateralia interphalangea manus;РљРѕР»Р»Р°С‚РµСЂР°Р»СЊРЅС‹Рµ РјРµР¶С„Р°Р»Р°РЅРіРѕРІС‹Рµ СЃРІСЏР·РєРё РєРёСЃС‚Рё;;manual;false
+Collateral metacarpophalangeal ligaments;Ligamenta collateralia metacarpophalangea;РљРѕР»Р»Р°С‚РµСЂР°Р»СЊРЅС‹Рµ РїСЏСЃС‚РЅРѕ-С„Р°Р»Р°РЅРіРѕРІС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Palmar interphalangeal ligaments;Ligamenta palmaria interphalangea;Р›Р°РґРѕРЅРЅС‹Рµ РјРµР¶С„Р°Р»Р°РЅРіРѕРІС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Interpubic disc;Discus interpubicus;РњРµР¶Р»РѕР±РєРѕРІС‹Р№ РґРёСЃРє;;manual;false
+Dorsal intercarpal ligaments;Ligamenta intercarpea dorsalia;РўС‹Р»СЊРЅС‹Рµ РјРµР¶Р·Р°РїСЏСЃС‚РЅС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Radiate carpal ligament;Ligamentum radiatum carpi;Р›СѓС‡РёСЃС‚Р°СЏ СЃРІСЏР·РєР° Р·Р°РїСЏСЃС‚СЊСЏ;;manual;false
+Acromioclavicular joint's capsule*;Capsula articulationis acromioclavicularis;РљР°РїСЃСѓР»Р° Р°РєСЂРѕРјРёР°Р»СЊРЅРѕ-РєР»СЋС‡РёС‡РЅРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Inferior glenohumeral ligament;Ligamentum glenohumerale inferius;РќРёР¶РЅСЏСЏ РїР»РµС‡Рµ-Р»РѕРїР°С‚РѕС‡РЅР°СЏ СЃРІСЏР·РєР°;;manual;false
+Palmar carpometacarpal ligaments;Ligamenta carpometacarpea palmaria;Р›Р°РґРѕРЅРЅС‹Рµ Р·Р°РїСЏСЃС‚РЅРѕ-РїСЏСЃС‚РЅС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Articular capsule of sternoclavicular joint*;Capsula articulationis sternoclavicularis;РљР°РїСЃСѓР»Р° РіСЂСѓРґРёРЅРѕ-РєР»СЋС‡РёС‡РЅРѕРіРѕ СЃСѓСЃС‚Р°РІР°;;manual;false
+Dorsal carpometacarpal ligaments;Ligamenta carpometacarpea dorsalia;РўС‹Р»СЊРЅС‹Рµ Р·Р°РїСЏСЃС‚РЅРѕ-РїСЏСЃС‚РЅС‹Рµ СЃРІСЏР·РєРё;;manual;false
+Middle glenohumeral ligament;Ligamentum glenohumerale medium;РЎСЂРµРґРЅСЏСЏ РїР»РµС‡Рµ-Р»РѕРїР°С‚РѕС‡РЅР°СЏ СЃРІСЏР·РєР°;;manual;false
+Dorsal radiocarpal ligament;Ligamentum radiocarpeum dorsale;РўС‹Р»СЊРЅР°СЏ Р»СѓС‡РµР·Р°РїСЏСЃС‚РЅР°СЏ СЃРІСЏР·РєР°;;manual;false
+Pisotriquetral ligament;Ligamentum pisotriquetrum;Р“РѕСЂРѕС…РѕРІРёРґРЅРѕ-С‚СЂС‘С…РіСЂР°РЅРЅР°СЏ СЃРІСЏР·РєР°;;manual;false
+Deep dorsal vein of penis;Vena dorsalis profunda penis;Глубокая дорсальная вена полового члена;;manual;false

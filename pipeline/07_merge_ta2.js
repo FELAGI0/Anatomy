@@ -158,7 +158,8 @@ function loadRuGlossary(file) {
 const ruDict = loadRuGlossary(path.join(ROOT, 'data/terms/_ru_dict.csv'));
 const ruVgmu = loadRuGlossary(path.join(ROOT, 'data/terms/_vgmu.csv'));
 const ruKbsu = loadRuGlossary(path.join(ROOT, 'data/terms/_kbsu.csv'));
-console.log('russian dictionaries: dict', ruDict.size, 'vgmu', ruVgmu.size, 'kbsu', ruKbsu.size);
+const ruAngio = loadRuGlossary(path.join(ROOT, 'data/terms/_vgmu_angio.csv'));
+console.log('russian dictionaries: dict', ruDict.size, 'vgmu', ruVgmu.size, 'kbsu', ruKbsu.size, 'angio', ruAngio.size);
 
 // ---------- hand written drafts
 const seed = new Map();
@@ -346,9 +347,10 @@ for (const [concept, info] of [...concepts.entries()].sort((a, b) => a[0].locale
   if (s?.ru) { ru = s.ru; ruSeed++; ruSrc = 'seed'; }
   else if (latin) {
     const key = normLa(latin);
-    ru = ruVgmu.get(key) || ruKbsu.get(key) || ruDict.get(key) || ruByLatin.get(key) || ruByEn.get(normEn(concept)) || '';
+    ru = ruVgmu.get(key) || ruAngio.get(key) || ruKbsu.get(key) || ruDict.get(key) || ruByLatin.get(key) || ruByEn.get(normEn(concept)) || '';
     if (ru) {
       if (ruVgmu.has(key)) { ruVgmuHit++; ruSrc = 'vgmu'; }
+      else if (ruAngio.has(key)) { ruVgmuHit++; ruSrc = 'vgmu'; }
       else if (ruKbsu.has(key)) { ruKbsuHit++; ruSrc = 'glossary'; }
       else if (ruDict.has(key)) { ruDictHit++; ruSrc = 'dictionary'; }
       else { ruWiki++; ruSrc = 'wikidata'; }

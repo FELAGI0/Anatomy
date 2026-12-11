@@ -81,6 +81,39 @@ for (const sys of catalog.systems) {
   if (json.extensionsUsed?.includes('EXT_meshopt_compression')) notes.push(`${sys.file}: meshopt`);
 }
 
+// --- Russian must not contradict the Latin on side/position words
+const PAIRS = [
+  [/\bsuperior\b|\bsuperius\b/i, /верхн/i, /нижн/i],
+  [/\binferior\b|\binferius\b/i, /нижн/i, /верхн/i],
+  [/\banterior\b/i, /передн/i, /задн/i],
+  [/\bposterior\b/i, /задн/i, /передн/i],
+  [/\bdexter\b|\bdextra\b/i, /прав/i, /лев/i],
+  [/\bsinister\b|\bsinistra\b/i, /лев/i, /прав/i],
+  [/\bsuperficialis\b/i, /поверхн/i, /глуб/i],
+  [/\bprofundus\b|\bprofunda\b/i, /глуб/i, /поверхн/i],
+  [/\bmedialis\b/i, /медиальн/i, /латеральн/i],
+  [/\blateralis\b/i, /латеральн/i, /медиальн/i],
+  [/\bmajor\b/i, /больш/i, /мал/i],
+  [/\bminor\b/i, /мал/i, /больш/i],
+  [/\bexternus\b|\bexterna\b/i, /наружн/i, /внутренн/i],
+  [/\binternus\b|\binterna\b/i, /внутренн/i, /наружн/i],
+];
+
+let contradictions = 0;
+const seenConcept = new Set();
+for (const inst of catalog.instances) {
+  if (seenConcept.has(inst.concept)) continue;
+  seenConcept.add(inst.concept);
+  if (!inst.latin || !inst.ru) continue;
+  for (const [lat, ok, bad] of PAIRS) {
+    if (lat.test(inst.latin) && bad.test(inst.ru) && !ok.test(inst.ru)) {
+      contradictions++;
+      if (contradictions <= 5) fail(`противоречие «${inst.latin}» → «${inst.ru}» (${inst.concept})`);
+      break;
+    }
+  }
+}
+
 // --- terminology coverage
 const total = catalog.instances.length;
 const pct = (n) => `${Math.round((n / total) * 100)}%`;

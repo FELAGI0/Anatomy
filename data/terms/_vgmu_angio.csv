@@ -1,0 +1,600 @@
+latin_norm;latin;ru;source
+fossa lateralis cerebri;Fossa lateralis cerebri;Латеральная ямка большого мозга;vgmu-angio
+hemispherium cerebralis;Hemispherium cerebralis;Полушарие большого мозга;vgmu-angio
+sulcus centralis;Sulcus centralis;Центральная борозда;vgmu-angio
+sulcus lateralis;Sulcus lateralis;Латеральная борозда;vgmu-angio
+lobus frontalis;Lobus frontalis;Лобная доля;vgmu-angio
+sulcus precentralis;Sulcus precentralis;Предцентральная борозда;vgmu-angio
+gyrus precentralis;Gyrus precentralis;Предцентральная извилина;vgmu-angio
+gyrus frontalis superior;Gyrus frontalis superior;Верхняя лобная извилина;vgmu-angio
+sul frontalis superior;Sul. frontalis superior;Верхняя лобная борозда;vgmu-angio
+gyrus frontalis medius;Gyrus frontalis medius;Средняя лобная извилина;vgmu-angio
+sulcus frontalis inferior;Sulcus frontalis inferior;Нижняя лобная борозда;vgmu-angio
+gyrus frontalis inferior;Gyrus frontalis inferior;Нижняя лобная извилина;vgmu-angio
+lobulus paracentralis;Lobulus paracentralis;Парацентральная долька;vgmu-angio
+bulbus olfactorius;Bulbus olfactorius;Обонятельная луковица;vgmu-angio
+tractus olfactorius;Tractus olfactorius;Обонятельный тракт;vgmu-angio
+trigonum olfactorium;Trigonum olfactorium;Обонятельный треугольник;vgmu-angio
+lobus parietalis;Lobus parietalis;Теменная доля;vgmu-angio
+sulcus postcentralis;Sulcus postcentralis;Постцентральная борозда;vgmu-angio
+gyrus postcentralis;Gyrus postcentralis;Постцентральная извилина;vgmu-angio
+lobulus parietalis superior;Lobulus parietalis superior;Верхняя теменная долька;vgmu-angio
+sulcus intraparietalis;Sulcus intraparietalis;Внутритеменная борозда;vgmu-angio
+lobulus parietalis inferior;Lobulus parietalis inferior;Нижняя теменная долька;vgmu-angio
+gyrus supramarginalis;Gyrus supramarginalis;Надкраевая извилина;vgmu-angio
+gyrus angularis;Gyrus angularis;Угловая извилина;vgmu-angio
+sulcus parietooccipitalis;Sulcus parietooccipitalis;Теменно-затылочная извилина;vgmu-angio
+lobus occipitalis;Lobus occipitalis;Затылочная доля;vgmu-angio
+precuneus;Precuneus;Предклинье;vgmu-angio
+cuneus;Cuneus;Клин;vgmu-angio
+sulcus calcarinus;Sulcus calcarinus;Шпорная борозда;vgmu-angio
+calcar avis;Calcar avis;Птичья шпора;vgmu-angio
+lobus temporalis;Lobus temporalis;Височная доля;vgmu-angio
+gyrus temporalis superior;Gyrus temporalis superior;Верхняя височная извилина;vgmu-angio
+sulcus temporalis superior;Sulcus temporalis superior;Верхняя височная борозда;vgmu-angio
+gyrus temporalis medius;Gyrus temporalis medius;Средняя височная извилина;vgmu-angio
+sulcus temporalis inferior;Sulcus temporalis inferior;Нижняя височная борозда;vgmu-angio
+gyrus temporalis inferior;Gyrus temporalis inferior;Нижняя височная извилина;vgmu-angio
+lobus insularis;Lobus insularis;Островковая доля;vgmu-angio
+sulcus corporis callosi;Sulcus corporis callosi;Борозда мозолистого тела;vgmu-angio
+gyrus cinguli;Gyrus cinguli;Поясная извилина;vgmu-angio
+isthmus gyri cinguli;Isthmus gyri cinguli;Перешеек поясной извилины;vgmu-angio
+sulcus cinguli;Sulcus cinguli;Поясная борозда;vgmu-angio
+sulcus hippocampi;Sulcus hippocampi;Борозда гиппокампа;vgmu-angio
+gyrus parahippocampalis;Gyrus parahippocampalis;Парагиппокампальная Извилина;vgmu-angio
+uncus;Uncus;Крючок;vgmu-angio
+sulcus collateralis;Sulcus collateralis;Коллатеральная борозда;vgmu-angio
+corpus callosum;Corpus callosum;Мозолистое тело;vgmu-angio
+splenium;Splenium;Валик;vgmu-angio
+truncus;Truncus;Ствол;vgmu-angio
+genu;Genu;Колено;vgmu-angio
+rostrum;Rostrum;Клюв;vgmu-angio
+lamina terminalis;Lamina terminalis;Терминальная пластинка;vgmu-angio
+fornix;Fornix;Свод;vgmu-angio
+crus;Crus;Ножка;vgmu-angio
+columna;Columna;Столб;vgmu-angio
+septum pellucidum;Septum pellucidum;Прозрачная перегородка;vgmu-angio
+nervi craniales;Nervi craniales;Черепные нервы;vgmu-angio
+nervi olfactorii;nervi olfactorii;Обонятельные нервы;vgmu-angio
+nervus opticus;Nervus opticus;Зрительный нерв;vgmu-angio
+nervus oculomotorius;Nervus oculomotorius;Глазодвигательный нерв;vgmu-angio
+nervus trochlearis;Nervus trochlearis;Блоковый нерв;vgmu-angio
+nervus trigeminus;Nervus trigeminus;Тройничный нерв;vgmu-angio
+nervus abducens;Nervus abducens;Отводящий нерв;vgmu-angio
+nervus facialis;Nervus facialis;Лицевой нерв;vgmu-angio
+nervus vestibulocochlearis;Nervus vestibulocochlearis;Преддверно-улитковый нерв;vgmu-angio
+nervus glossopharyngeus;Nervus glossopharyngeus;Языкоглоточный нерв;vgmu-angio
+nervus vagus;Nervus vagus;Блуждающий нерв;vgmu-angio
+nervus accessorius;Nervus accessorius;Добавочный нерв;vgmu-angio
+nervus hypoglossus;Nervus hypoglossus;Подъязычный нерв;vgmu-angio
+splenium corporis callosi;Splenium corporis callosi;Валик мозолистого тела;vgmu-angio
+truncus corporis callosi;Truncus corporis callosi;Ствол мозолистого тела;vgmu-angio
+genu corporis callosi;Genu corporis callosi;Колено мозолистого тела;vgmu-angio
+rostrum corporis callosi;Rostrum corporis callosi;Клюв мозолистого тела;vgmu-angio
+fornix cerebri;Fornix cerebri;Свод мозга;vgmu-angio
+pars centralis ventriculi lateralis;Pars centralis ventriculi lateralis;Центральная часть бокового желудочка;vgmu-angio
+cornu anterior ventriculi lateralis;Cornu anterior ventriculi lateralis;Передний рог бокового желудочка;vgmu-angio
+cornu posterior ventriculi lateralis;Cornu posterior ventriculi lateralis;Задний рог бокового желудочка;vgmu-angio
+cornu inferior ventriculi lateralis;Cornu inferior ventriculi lateralis;Нижний рог бокового желудочка;vgmu-angio
+hippocampus;Hippocampus;Гиппокамп;vgmu-angio
+caput nuclei caudati;Caput nuclei caudati;Головка хвостатого ядра;vgmu-angio
+corpus nuclei caudati;Corpus nuclei caudati;Тело хвостатого ядра;vgmu-angio
+cauda nuclei caudati;Cauda nuclei caudati;Хвост хвостатого ядра;vgmu-angio
+nucleus lentiformis;Nucleus lentiformis;Чечевицеобразное ядро;vgmu-angio
+claustrum;Claustrum;Ограда;vgmu-angio
+capsula extrema;Capsula extrema;Самая наружная капсула (конечный мозг);vgmu-angio
+capsula externa;Capsula externa;Наружная капсула (конечный мозг);vgmu-angio
+capsula interna;Capsula interna;Внутренняя капсула (конечный мозг);vgmu-angio
+crusanterior capsulae internae;Crusanterior capsulae internae;Передняя ножка внутренней капсулы;vgmu-angio
+genu capsulae internae;Genu capsulae internae;Колено внутренней капсулы;vgmu-angio
+crus posterior capsulae internae;Crus posterior capsulae internae;Задняя ножка внутренней капсулы;vgmu-angio
+diencephalon;Diencephalon;Промежуточный мозг;vgmu-angio
+epitalamus;Epitalamus;Эпиталамус;vgmu-angio
+corpus pineale;Corpus pineale;Шишковидное тело;vgmu-angio
+thalamus;Thalamus;Таламус;vgmu-angio
+adgesio interthalamica;Adgesio interthalamica;Межталамическое сращение;vgmu-angio
+tuberculum anterius thalami;Tuberculum anterius thalami;Передний бугорок таламуса;vgmu-angio
+pulvinar;Pulvinar;Подушка;vgmu-angio
+metathalamus;Metathalamus;Метаталамус;vgmu-angio
+corpus geniculatum mediale;Corpus geniculatum mediale;Медиальное коленчатое тело;vgmu-angio
+corpus geniculatum laterale;Corpus geniculatum laterale;Латеральное коленчатое тело;vgmu-angio
+hypotalamus;Hypotalamus;Гипоталамус;vgmu-angio
+chiasma opticum;Chiasma opticum;Зрительный перекрест;vgmu-angio
+tr opticus;Tr. opticus;Зрительный тракт;vgmu-angio
+corpus mamillare;Corpus mamillare;Сосцевидное тело;vgmu-angio
+tuber cinereum;Tuber cinereum;Серый бугор;vgmu-angio
+infundibulum;Infundibulum;Воронка;vgmu-angio
+sul hypothalamicus;Sul. hypothalamicus;Гипоталамическая борозда;vgmu-angio
+foramen interventriculare;foramen interventriculare;Межжелудочковое отверстие;vgmu-angio
+mesencephalon;Mesencephalon;Средний мозг;vgmu-angio
+tectum mesencephali;Tectum mesencephali;Крыша среднего мозга;vgmu-angio
+colliculus inferior;Colliculus inferior;Нижний холмик;vgmu-angio
+colliculus superior;Colliculus superior;Верхний холмик;vgmu-angio
+pedunculus cerbellaris superior;Pedunculus cerbellaris superior;Верхняя ножка мозжечка;vgmu-angio
+aqueductus mesencephali;Aqueductus mesencephali;Водопровод среднего мозга;vgmu-angio
+pedunculus cerebri;Pedunculus cerebri;Ножка мозга;vgmu-angio
+tegmentum mesencephali;Tegmentum mesencephali;Покрышка среднего мозга;vgmu-angio
+basis mesencephali;Basis mesencephali;Основание ножек мозга;vgmu-angio
+substantia nigra;Substantia nigra;Черное вещество;vgmu-angio
+nucleus ruber;nucleus ruber;Красное ядро;vgmu-angio
+fissura mediana anterior;Fissura mediana anterior;Передняя срединная щель;vgmu-angio
+pyramis medullae oblongatae;Pyramis medullae oblongatae;Пирамида продолговатого мозга;vgmu-angio
+decussatio pyramidum;Decussatio pyramidum;Перекрест пирамид;vgmu-angio
+funiculus lateralis;Funiculus lateralis;Боковой канатик;vgmu-angio
+oliva;Oliva;Олива;vgmu-angio
+nucleus olivaris;Nucleus olivaris;Ядро оливы;vgmu-angio
+pedunculus cerebellaris inferior;Pedunculus cerebellaris inferior;Нижняя мозжечковая ножка;vgmu-angio
+fasciculus cuneatus;Fasciculus cuneatus;Клиновидный пучок;vgmu-angio
+tuberculum cuneatum;Tuberculum cuneatum;Бугорок клиновидного ядра;vgmu-angio
+nucleus cuneatus;Nucleus cuneatus;Клиновидное ядро;vgmu-angio
+fasciculus gracilis;Fasciculus gracilis;Тонкий пучок;vgmu-angio
+tuberculum gracile;Tuberculum gracile;Бугорок тонкого ядра;vgmu-angio
+nucleus gracilis;Nucleus gracilis;Тонкое ядро;vgmu-angio
+sulcus medianus posterior;Sulcus medianus posterior;Задняя срединная борозда;vgmu-angio
+ventriculus quartus;Ventriculus quartus;Четвёртый желудочек;vgmu-angio
+fossa rhomboidea;Fossa rhomboidea;Ромбовидная ямка;vgmu-angio
+sulcus medianus;Sulcus medianus;Срединная борозда;vgmu-angio
+eminentia medialis;Eminentia medialis;Медиальное возвышение;vgmu-angio
+colliculus facialis;Colliculus facialis;Лицевой бугорок;vgmu-angio
+area vestibularis;Area vestibularis;Вестибулярное поле;vgmu-angio
+striae medullares;Striae medullares;Мозговые полоски;vgmu-angio
+trigonum nervi trigemini;Trigonum nervi trigemini;Треугольник подъязычного нерва;vgmu-angio
+tegmen ventriculi quarti;Tegmen ventriculi quarti;Крыша четвёртого желудочка;vgmu-angio
+velum medullare superius;Velum medullare superius;Верхний мозговой парус;vgmu-angio
+velum medullare inferius;Velum medullare inferius;Нижний мозговой парус;vgmu-angio
+pons;Pons;Мост;vgmu-angio
+corpus trapesoideum;Corpus trapesoideum;Трапецивидное тело;vgmu-angio
+folia cerebelli;Folia cerebelli;Листки мозжечка;vgmu-angio
+vermis cerebelli;Vermis cerebelli;Червь мозжечка;vgmu-angio
+hemispherium cerebelli;Hemispherium cerebelli;Полушарие мозжечка;vgmu-angio
+nodulus;Nodulus;Узелок;vgmu-angio
+flocculus;Flocculus;Клочок;vgmu-angio
+arbor vitae cerebelli;Arbor vitae cerebelli;Древо жизни мозжечка;vgmu-angio
+cortex cerebelli;Cortex cerebelli;Кора мозжечка;vgmu-angio
+nucleus dentatus;Nucleus dentatus;Зубчатое ядро;vgmu-angio
+nucleus emboliformis;Nucleus emboliformis;Пробковидное ядро;vgmu-angio
+nucleus globosus;Nucleus globosus;Шаровидное ядро;vgmu-angio
+nucleus fastigii;Nucleus fastigii;Ядро шатра;vgmu-angio
+trigonum nervi vagi;Trigonum nervi vagi;Треугольник блуждающего нерва;vgmu-angio
+organa genitalia feminina;Organa genitalia feminina;Женские половые органы;vgmu-angio
+ovarium;Ovarium;Яичник;vgmu-angio
+facies medialis;Facies medialis;Медиальная поверхность;vgmu-angio
+facies lateralis;Facies lateralis;Латеральная поверхность;vgmu-angio
+margo liber;Margo liber;Свободный край;vgmu-angio
+margo mesovaricus;Margo mesovaricus;Брыжеечный край;vgmu-angio
+extemitas tubaria;Extemitas tubaria;Трубный конец;vgmu-angio
+extemitas uterina;Extemitas uterina;Маточный конец;vgmu-angio
+ostium abdominale tubae uterinae;Ostium abdominale tubae uterinae;Брюшное отверстие маточной трубы;vgmu-angio
+infundibulum tubae uterinae;Infundibulum tubae uterinae;Воронка маточной трубы;vgmu-angio
+fimbriae tubae;Fimbriae tubae;Бахромки трубы;vgmu-angio
+ampulla tubae uterinae;Ampulla tubae uterinae;Ампула маточной трубы;vgmu-angio
+isthmus tubae uterinae;Isthmus tubae uterinae;Перешеек маточной трубы;vgmu-angio
+pars uterina;Pars uterina;Маточная часть трубы;vgmu-angio
+uterus;Uterus;Матка;vgmu-angio
+corpus uteri;Corpus uteri;Тело матки;vgmu-angio
+fundus uteri;Fundus uteri;Дно матки;vgmu-angio
+cervix uteri;Cervix uteri;Шейка матки;vgmu-angio
+partio supravaginalis;Partio supravaginalis;Надвлагалищная часть шейки матки;vgmu-angio
+labium anterius;Labium anterius;Передняя губа;vgmu-angio
+labium posterius;Labium posterius;Задняя губа;vgmu-angio
+canalis cervicis uteri;Canalis cervicis uteri;Канал шейки матки;vgmu-angio
+parametrium;Parametrium;Околоматочная клетчатка, параметрий;vgmu-angio
+ligamentum teres uteri;ligamentum teres uteri;Круглая связка матки;vgmu-angio
+vagina;Vagina;Влагалище;vgmu-angio
+fornix vaginae;Fornix vaginae;Свод влагалища;vgmu-angio
+pudendum femininum;Pudendum femininum;Женская половая область;vgmu-angio
+labium majus pudenda;Labium majus pudenda;Большая половая губа;vgmu-angio
+labium minus pudenda;Labium minus pudenda;Малая половая губа;vgmu-angio
+vestibuium vaginae;Vestibuium vaginae;Преддверие влагалища;vgmu-angio
+ostium vaginae;Ostium vaginae;Отверстие влагалища;vgmu-angio
+glandula vestibularis major;glandula vestibularis major;Большая железа преддверия (бартолиева;vgmu-angio
+clitoris;Clitoris;Клитор;vgmu-angio
+urethra feminina;Urethra feminina;Женский мочеиспускательный канал;vgmu-angio
+ostium urethrae externum;Ostium urethrae externum;Наружное отверстие мочеиспускательного;vgmu-angio
+perineum;Perineum;Промежность;vgmu-angio
+centrum tendineum perinei;Centrum tendineum perinei;Сухожильный центр промежности;vgmu-angio
+diaphragma pelvis;Diaphragma pelvis;Диафрагма таза;vgmu-angio
+levator ani;musculus levator ani;Мышца, поднимающая задний проход;vgmu-angio
+sphincter ani extemus;musculus sphincter ani extemus;Наружный сфинктер заднего прохода;vgmu-angio
+fossa ischiorectalis;Fossa ischiorectalis;Седалищно-прямокишечная ямка;vgmu-angio
+diaphragma urogenitale;Diaphragma urogenitale;Мочеполовая диафрагма;vgmu-angio
+transversus perinei pofundus;musculus transversus perinei pofundus;Глубокая поперечная мышца промежности;vgmu-angio
+sphincter urethrae;musculus sphincter urethrae;Сфинктер мочеиспускательного канала;vgmu-angio
+ischiocavemosus;musculus ischiocavemosus;Седалищно-пещеристая мышца;vgmu-angio
+bulbospongiosus;musculus bulbospongiosus;Луковидно-губчатая мышца;vgmu-angio
+fascia perinei superficialis;Fascia perinei superficialis;Поверхностная фасция промежности;vgmu-angio
+organa genitalia masculina;Organa genitalia masculina;Мужские половые органы;vgmu-angio
+extremitas superior testis;Extremitas superior testis;Верхний конец яичка;vgmu-angio
+extremitas inferior testis;Extremitas inferior testis;Нижний конец яичка;vgmu-angio
+facies lateralis testis;Facies lateralis testis;Латеральная поверхность яичка;vgmu-angio
+facies medialis testis;Facies medialis testis;Медиальная поверхность яичка;vgmu-angio
+margo anterior testis;Margo anterior testis;Передний край яичка;vgmu-angio
+margo posterior testis;Margo posterior testis;Задний край яичка;vgmu-angio
+tunica albuginea;Tunica albuginea;Белочная оболочка;vgmu-angio
+mediastinum testis;Mediastinum testis;Средостение яичка;vgmu-angio
+parenchyma testis;Parenchyma testis;Паренхима яичка;vgmu-angio
+tubuli seminiferi contorti;Tubuli seminiferi contorti;Извитые семенные канальцы;vgmu-angio
+tubuli seminiferi recti;Tubuli seminiferi recti;Прямые семенные канальцы;vgmu-angio
+rete testis;Rete testis;Сеть яичка;vgmu-angio
+epididymic;Epididymic;Придаток яичка;vgmu-angio
+caput epididymidis;Caput epididymidis;Головка придатка яичка;vgmu-angio
+corpus epididymidis;Corpus epididymidis;Тело придатка яичка;vgmu-angio
+cauda epididymidis;Cauda epididymidis;Хвост придатка яичка;vgmu-angio
+ductus;Ductus;Семявыносящий проток;vgmu-angio
+ampulla ductus deferentis;Ampulla ductus deferentis;Ампула семявыносящего протока;vgmu-angio
+ductus ejaculatorius;Ductus ejaculatorius;Семявыбрасывающий проток;vgmu-angio
+ductus exterorius;Ductus exterorius;Выделительный проток;vgmu-angio
+funiculus spermaticus;Funiculus spermaticus;Семенной канатик;vgmu-angio
+prostata;Prostata;Предстательная железа;vgmu-angio
+basis prostatae;Basis prostatae;Основание предстательной железы;vgmu-angio
+apex prostatae;Apex prostatae;Верхушка предстательной железы;vgmu-angio
+penis;Penis;Половой член;vgmu-angio
+radix penis;Radix penis;Корень полового члена;vgmu-angio
+corpus penis;Corpus penis;Тело полового члена;vgmu-angio
+clans penis;Clans penis;Головка полового члена;vgmu-angio
+corpus cavernosum penis;Corpus cavernosum penis;Пещеристое тело полового члена;vgmu-angio
+corpus spongiosum penis;Corpus spongiosum penis;Губчатое тело полового члена;vgmu-angio
+bulbus penis;Bulbus penis;Луковица полового члена;vgmu-angio
+urethra masculina;Urethra masculina;Мужской мочеиспускательный канал;vgmu-angio
+pars prostatica;Pars prostatica;Предстательная часть;vgmu-angio
+pars memphranacea;Pars memphranacea;Перепончатая часть;vgmu-angio
+pars spongiosa;Pars spongiosa;Губчатая часть;vgmu-angio
+scrotum;Scrotum;Мошонка;vgmu-angio
+cavitas oris;Cavitas oris;Полость рта;vgmu-angio
+vestibulum oris;Vestibulum oris;Преддверие рта;vgmu-angio
+rima oris;Rima oris;Ротовая щель;vgmu-angio
+labia oris;Labia oris;Губы;vgmu-angio
+diafragma oris;Diafragma oris;Диафрагма рта;vgmu-angio
+frenulum linguae;Frenulum linguae;Уздечка языка;vgmu-angio
+palatum durum;Palatum durum;Твёрдое небо;vgmu-angio
+palatum molle;Palatum molle;Мягкое небо;vgmu-angio
+velum palatinum;Velum palatinum;Нёбная занавеска;vgmu-angio
+arcus palatopharyngeus;Arcus palatopharyngeus;Нёбно-глоточная дужка;vgmu-angio
+arcus palatoglossus;Arcus palatoglossus;Нёбно-язычная дужка;vgmu-angio
+fossa tonsillaris;Fossa tonsillaris;Миндаликовая ямка;vgmu-angio
+uvula;Uvula;Язычок;vgmu-angio
+corona dentis;Corona dentis;Коронка зуба;vgmu-angio
+cervix dentis;Cervix dentis;Шейка зуба;vgmu-angio
+radix dentis;Radix dentis;Корень зуба;vgmu-angio
+glandula sublinguales;Glandula sublinguales;Подъязычная слюнная железа;vgmu-angio
+glandula submandibularis;Glandula submandibularis;Поднижнечелюстная слюнная железа;vgmu-angio
+glandula parotidea;Glandula parotidea;Околоушная слюнная железа;vgmu-angio
+ductus parotideus;Ductus parotideus;Проток околоушной железы;vgmu-angio
+corpus linguae;Corpus linguae;Тело языка;vgmu-angio
+radix linguae;Radix linguae;Корень языка;vgmu-angio
+apex linguae;Apex linguae;Верхушка языка;vgmu-angio
+dorsum linguae;Dorsum linguae;Спинка языка;vgmu-angio
+sulcus terminalis;Sulcus terminalis;Пограничная борозда;vgmu-angio
+foramen caecum linguae;Foramen caecum linguae;Слепое отверстие языка;vgmu-angio
+papillae fungiformes;Papillae fungiformes;Грибовидные сосочки;vgmu-angio
+papillae vallatae;Papillae vallatae;Желобовидные сосочки;vgmu-angio
+papillae foliate;Papillae foliate;Листовидные сосочки;vgmu-angio
+plica glossoepiglottica mediana;Plica glossoepiglottica mediana;Срединная язычно-надгортанная складка;vgmu-angio
+tonsilla palatinum;Tonsilla palatinum;Нёбная миндалина;vgmu-angio
+tonsilla linguales;Tonsilla linguales;Язычная миндалина;vgmu-angio
+tonsilla pharyngea;Tonsilla pharyngea;Глоточная миндалина;vgmu-angio
+fornix pharyngis;Fornix pharyngis;Свод глотки;vgmu-angio
+pars nasalis pharyngis;Pars nasalis pharyngis;Носоглотка;vgmu-angio
+pars oralis pharyngis;Pars oralis pharyngis;Ротоглотка;vgmu-angio
+pars laryngea pharyngis;Pars laryngea pharyngis;Гортаноглотка;vgmu-angio
+torus tubarius;Torus tubarius;Трубный валик;vgmu-angio
+ostium pharyngeum tubae auditivae;Ostium pharyngeum tubae auditivae;Глоточное отверстие слуховой трубы;vgmu-angio
+paries anterior ventriculi;Paries anterior ventriculi;Передняя стенка желудка;vgmu-angio
+paries posterior ventriculi;Paries posterior ventriculi;Задняя стенка желудка;vgmu-angio
+curvatura ventriculi minor;Curvatura ventriculi minor;Малая кривизна;vgmu-angio
+curvatura ventriculi major;Curvatura ventriculi major;Большая кривизна;vgmu-angio
+corpus ventriculi;Corpus ventriculi;Тело желудка;vgmu-angio
+pars cardiaca;Pars cardiaca;Кардиальная часть;vgmu-angio
+pars pylorica;Pars pylorica;Пилорическая часть;vgmu-angio
+duodenum;Duodenum;Двенадцатиперстная кишка;vgmu-angio
+pars descendens;Pars descendens;Нисходящая часть;vgmu-angio
+pars horizontalis;Pars horizontalis;Горизонтальная часть;vgmu-angio
+pars ascendens;Pars ascendens;Восходящая часть;vgmu-angio
+papilla duodeni major;Papilla duodeni major;Большой сосочек двенадцатиперстной;vgmu-angio
+jejunum;Jejunum;Тощая кишка;vgmu-angio
+ileum;Ileum;Подвздошная кишка;vgmu-angio
+mesenterium;Mesenterium;Брыжейка тонкой кишки;vgmu-angio
+angulus ileocaecalis;Angulus ileocaecalis;Илеоцекальный угол;vgmu-angio
+caecum;Caecum;Слепая кишка;vgmu-angio
+appendix vermiformis;Appendix vermiformis;Червеобразный отросток;vgmu-angio
+mesoappendix;Mesoappendix;Брыжейка аппендикса;vgmu-angio
+haustrae coli;Haustrae coli;Вздутия толстой кишки;vgmu-angio
+tenia libera;Tenia libera;Свободная лента;vgmu-angio
+tenia omentalis;Tenia omentalis;Сальниковая лента;vgmu-angio
+tenia mesocolica;Tenia mesocolica;Брыжеечная лента;vgmu-angio
+appendices epiploica;Appendices epiploica;Сальниковые привески;vgmu-angio
+ostium ileocaecalis;Ostium ileocaecalis;Подвздошно-слепокишечное отверстие;vgmu-angio
+plicae semilunares coli;Plicae semilunares coli;Полулунные складки толстой кишки;vgmu-angio
+colon ascendens;Colon ascendens;Восходящая ободочная кишка;vgmu-angio
+flexura coli dextra;Flexura coli dextra;Правый изгиб ободочной кишки;vgmu-angio
+colon transversus;Colon transversus;Поперечная ободочная кишка;vgmu-angio
+flexura coli sinistra;Flexura coli sinistra;Левый изгиб ободочной кишки;vgmu-angio
+colon descendens;Colon descendens;Нисходящая ободочная кишка;vgmu-angio
+colon sigmoideus;Colon sigmoideus;Сигмовидная кишка;vgmu-angio
+hepar;Hepar;Печень;vgmu-angio
+facies diafragmatica;Facies diafragmatica;Диафрагмальная поверхность печени;vgmu-angio
+facies visceralis;Facies visceralis;Висцеральная поверхность печени;vgmu-angio
+margo inferior hepatic;Margo inferior hepatic;Нижний край печени;vgmu-angio
+lobus hepatis dexter;Lobus hepatis dexter;Правая доля печени;vgmu-angio
+lobus hepatis sinister;Lobus hepatis sinister;Левая доля печени;vgmu-angio
+lobus quadratus;Lobus quadratus;Квадратная доля;vgmu-angio
+lobus caudatus;Lobus caudatus;Хвостатая доля;vgmu-angio
+ligamentum falciforme hepatic;ligamentum falciforme hepatic;Серповидная связка печени;vgmu-angio
+ligamentum teres hepatic;ligamentum teres hepatic;Круглая связка печени;vgmu-angio
+ligamentum coronarium hepatic;ligamentum coronarium hepatic;Венечная связка печени;vgmu-angio
+ligamenta triangulare dexter et sinister;ligamenta triangulare dexter et sinister;Правая и левая треугольные связки;vgmu-angio
+ligamentum hepatoduodenale;ligamentum hepatoduodenale;Печеночно-двенадцатиперстная связка;vgmu-angio
+ligamentum hepatogastricum;ligamentum hepatogastricum;Печеночно-желудочная связка;vgmu-angio
+porta hepatis;Porta hepatis;Ворота печени;vgmu-angio
+vena porta;Vena porta;Воротная вена;vgmu-angio
+arteria hepatica propria;Arteria hepatica propria;Собственная печеночная артерия;vgmu-angio
+ductus hepaticus communis;Ductus hepaticus communis;Общий печеночный проток;vgmu-angio
+ductus choledochus;Ductus choledochus;Общий желчный проток;vgmu-angio
+fissura ligamenti teretis;Fissura ligamenti teretis;Борозда круглой связки;vgmu-angio
+fissura ligamenti venosi;Fissura ligamenti venosi;Борозда венозной связки;vgmu-angio
+sulcus venae cavae;Sulcus venae cavae;Борозда полой вены;vgmu-angio
+fundus vesicae felleae;Fundus vesicae felleae;Дно желчного пузыря;vgmu-angio
+corpus vesicae felleae;Corpus vesicae felleae;Тело желчного пузыря;vgmu-angio
+collum vesicae felleae;Collum vesicae felleae;Шейка желчного пузыря;vgmu-angio
+ductus cysticus;Ductus cysticus;Пузырный проток;vgmu-angio
+pancreas;Pancreas;Поджелудочная железа;vgmu-angio
+caput pancreatis;Caput pancreatis;Головка поджелудочной железы;vgmu-angio
+cauda pancreatis;Cauda pancreatis;Хвост поджелудочной железы;vgmu-angio
+cavitas peritonei;Cavitas peritonei;Полость брюшины;vgmu-angio
+fossa inguinales;Fossa inguinales;Паховая ямка;vgmu-angio
+omentum minus;Omentum minus;Малый сальник;vgmu-angio
+omentum majus;Omentum majus;Большой сальник;vgmu-angio
+radix mesenterii;Radix mesenterii;Корень брыжейки тонкой кишки;vgmu-angio
+mesocolon transversus;Mesocolon transversus;Брыжейка поперечной ободочной кишки;vgmu-angio
+bursa pregastrica;Bursa pregastrica;Преджелудочная сумка;vgmu-angio
+bursa hepatica;Bursa hepatica;Печеночная сумка;vgmu-angio
+bursa omentalis;Bursa omentalis;Сальниковая сумка;vgmu-angio
+foramen epiploicum;Foramen epiploicum;Сальниковое отверстие;vgmu-angio
+canales lateralis dexter et sinister;Canales lateralis dexter et sinister;Правый и левый боковые каналы;vgmu-angio
+sinus mesentericus dexter et sinister;Sinus mesentericus dexter et sinister;Правый и левый брыжеечные синусы;vgmu-angio
+systema respiratorium;Systema respiratorium;Дыхательная система;vgmu-angio
+cavitas nasi;Cavitas nasi;Полость носа;vgmu-angio
+choanae;Choanae;Хоаны;vgmu-angio
+septum nasi;Septum nasi;Перегородка носа;vgmu-angio
+concha nasalis superior;Concha nasalis superior;Верхняя носовая раковина;vgmu-angio
+concha nasalis media;Concha nasalis media;Средняя носовая раковина;vgmu-angio
+concha nasalis inferior;Concha nasalis inferior;Нижняя носовая раковина;vgmu-angio
+meatus nasi superior;Meatus nasi superior;Верхний носовой ход;vgmu-angio
+meatus nasi medius;Meatus nasi medius;Средний носовой ход;vgmu-angio
+meatus nasi inferior;Meatus nasi inferior;Нижний носовой ход;vgmu-angio
+tunica mucosa nasi;Tunica mucosa nasi;Слизистая оболочка носа;vgmu-angio
+reg respiratoria;Reg. respiratoria;Дыхательная область;vgmu-angio
+reg olfactoria;Reg. olfactoria;Обонятельная область;vgmu-angio
+sinus paranasales;Sinus paranasales;Околоносовые пазухи;vgmu-angio
+sinus maxillaris;Sinus maxillaris;Верхнечелюстная пазуха (гайморова пазуха);vgmu-angio
+sinus sphenoidalis;Sinus sphenoidalis;Клиновидная пазуха;vgmu-angio
+sinus frontalis;Sinus frontalis;Лобная пазуха;vgmu-angio
+larynx;Larynx;Гортань;vgmu-angio
+cartilago thyroidea;Cartilago thyroidea;Щитовидный хрящ;vgmu-angio
+membrana thyrohyoidea;Membrana thyrohyoidea;Щитоподъязьтчная мембрана;vgmu-angio
+ligamentum thyrohyoideum medianum;ligamentum Thyrohyoideum medianum;Срединная щитоподъязычная связка;vgmu-angio
+ligamentum thyrohyoideurn laterale;ligamentum Thyrohyoideurn laterale;Латеральная щитоподъязычная связка;vgmu-angio
+plica vocalis;Plica vocalis;Голосовая складка;vgmu-angio
+cavitas infraglottica;Cavitas infraglottica;Подголосовая полость;vgmu-angio
+membrana fibroelastica layngis;Membrana fibroelastica layngis;Фиброзно-эластическая мембрана гортани;vgmu-angio
+membrana quadrangularis;Membrana quadrangularis;Четырехугольная мембрана;vgmu-angio
+ligamentumvestihulare;ligamentumvestihulare;Связка преддверия;vgmu-angio
+conus elasticus;Conus elasticus;Эластический конус;vgmu-angio
+ligamentum vocale;ligamentum vocale;Голосовая связка;vgmu-angio
+trachea;Trachea;Трахея;vgmu-angio
+cartilagines tracheales;Cartilagines tracheales;Хрящи трахеи;vgmu-angio
+panes membranaceus;Panes membranaceus;Перепончатая стенка трахеи;vgmu-angio
+bifurcatio tracheae;Bifurcatio tracheae;Бифуркация трахеи;vgmu-angio
+bronchi;Bronchi;Бронхи;vgmu-angio
+pulmones;Pulmones;Легкие;vgmu-angio
+basis pulmonis;Basis pulmonis;Основание легкого;vgmu-angio
+apex pulmonis;Apex pulmonis;Верхушка легкого;vgmu-angio
+fades costalis;Fades costalis;Реберная поверхность;vgmu-angio
+fades medialis;Fades medialis;Медиальная поверхность;vgmu-angio
+pars vertebralis;Pars vertebralis;Позвоночная часть;vgmu-angio
+pars mecliastinnlis;Pars mecliastinnlis;Медиастинальная часть;vgmu-angio
+impressio cardiaca;Impressio cardiaca;Сердечное вдавление;vgmu-angio
+facies diaphragmatica;Facies diaphragmatica;Диафрагмальная поверхность;vgmu-angio
+margo anterior;Margo anterior;Передний край;vgmu-angio
+margo inferior;Margo inferior;Нижний край;vgmu-angio
+hilum pulmonis;Hilum pulmonis;Ворота легкого;vgmu-angio
+radix pulmonis;Radix pulmonis;Корень легкого;vgmu-angio
+lingula pulmonis sinistri;Lingula pulmonis sinistri;Язычок левого легкого;vgmu-angio
+lobus superior;Lobus superior;Верхняя доля;vgmu-angio
+lobus inferior;Lobus inferior;Нижняя доля;vgmu-angio
+fissura obliqua;Fissura obliqua;Косая щель;vgmu-angio
+fissura horizontalis;Fissura horizontalis;Горизонтальная щель (правого легкого);vgmu-angio
+apparatus urogenitalis;Apparatus urogenitalis;Мочеполовой аппарат;vgmu-angio
+organa urinaria;Organa urinaria;Мочевые органы;vgmu-angio
+hilum renale;Hilum renale;Ворота почки;vgmu-angio
+capsula adiposa;Capsula adiposa;Жировая капсула почки;vgmu-angio
+fascia renalis;Fascia renalis;Фасция почки;vgmu-angio
+sinus renalis;Sinus renalis;Полость почки;vgmu-angio
+cortex renalis;Cortex renalis;Корковое вещество;vgmu-angio
+medulla renalis;Medulla renalis;Мозговое вещество;vgmu-angio
+pyramides renales;Pyramides renales;Почечные пирамиды;vgmu-angio
+papillae renales;Papillae renales;Почечные сосочки;vgmu-angio
+columnae renales;Columnae renales;Почечные столбы;vgmu-angio
+calices renales minores;Calices renales minores;Малые чашки;vgmu-angio
+calices renales majores;Calices renales majores;Большие чашки;vgmu-angio
+pelvis renalis;Pelvis renalis;Почечную лоханку;vgmu-angio
+ureter;Ureter;Мочеточник;vgmu-angio
+vesica urinaria;Vesica urinaria;Мочевой пузырь;vgmu-angio
+fundus vesicae;Fundus vesicae;Дно мочевого пузыря;vgmu-angio
+cervix vesicae;Cervix vesicae;Шейка мочевого пузыря;vgmu-angio
+apex vesicae;Apex vesicae;Верхушка мочевого пузыря;vgmu-angio
+corpus vesicae;Corpus vesicae;Тело мочевого пузыря;vgmu-angio
+ostium urethrae internum;Ostium urethrae internum;Внутреннее отверстие мочеиспускательного;vgmu-angio
+trigonum vesicae;Trigonum vesicae;Мочепузырный треугольник;vgmu-angio
+ostium ureteres;Ostium ureteres;Отверстия мочеточников;vgmu-angio
+crura penis;Crura penis;Ножки полового члена;vgmu-angio
+dorsum penis;Dorsum penis;Спинка полового члена;vgmu-angio
+transversus perinei superficialis;musculus transversus perinei superficialis;Поверхностная поперечная мышца;vgmu-angio
+systema limphoideum;Systema limphoideum;Лимфоидная система;vgmu-angio
+thymus;Thymus;Тимус (вилочковая железа);vgmu-angio
+ductus lymphaticus dexter;Ductus lymphaticus dexter;Правый лимфатический проток;vgmu-angio
+truncus jugularis;Truncus jugularis;Яремный ствол;vgmu-angio
+truncus subclavicularis;Truncus subclavicularis;Подключичный ствол;vgmu-angio
+ductus thoracicus;Ductus thoracicus;Грудной проток;vgmu-angio
+medulla spinalis;Medulla spinalis;Спинной мозг;vgmu-angio
+cornua anterior;Cornua anterior;Передние рога;vgmu-angio
+cornua posterior;Cornua posterior;Задние рога;vgmu-angio
+cornua lateralis;Cornua lateralis;Боковые рога;vgmu-angio
+cauda equina;Cauda equina;Конский хвост;vgmu-angio
+venaazygos;venaazygos;Непарная вена;vgmu-angio
+vena hemiazygos;vena hemiazygos;Полунепарная вена;vgmu-angio
+vena brachiocephalica;vena brachiocephalica;Плечеголовная вена;vgmu-angio
+vena jugularis interna;vena jugularis interna;Внутренняя яремная вена;vgmu-angio
+vena subclavia;vena subclavia;Подключичная вена;vgmu-angio
+vena cephalica;vena cephalica;Латеральная подкожная вена руки;vgmu-angio
+vena basilica;vena basilica;Медиальная подкожная вена руки;vgmu-angio
+vena intermedia cubiti;vena intermedia cubiti;Промежуточная вена локтя;vgmu-angio
+venae ulnares;venae ulnares;Локтевые вены;vgmu-angio
+venae radiales;venae radiales;Лучевые вены;vgmu-angio
+venae brachiales;venae brachiales;Плечевые вены;vgmu-angio
+vena axillaris;vena axillaris;Подмышечная вена;vgmu-angio
+vena cava inferior;vena cava inferior;Нижняя полая вена;vgmu-angio
+venae lumbales;venae lumbales;Поясничные вены;vgmu-angio
+venae phrenicae inferiores;venae phrenicae inferiores;Нижние диафрагмальные вены;vgmu-angio
+plexus pampiniformis;Plexus pampiniformis;Лозовидное сплетение;vgmu-angio
+vena renalis;vena renalis;Почечная вена;vgmu-angio
+vena suprarenalis;vena suprarenalis;Надпочечниковая вена;vgmu-angio
+venae hepaticae;venae hepaticae;Печеночные вены;vgmu-angio
+vena iliaca communis;vena iliaca communis;Общая подвздошная вена;vgmu-angio
+v sacralis mediana;V sacralis mediana;Срединная крестцовая вена;vgmu-angio
+vena iliolumbalis;vena iliolumbalis;Подвздошно-поясничная вена;vgmu-angio
+vena iliaca interna;vena iliaca interna;Внутренняя подвздошная вена;vgmu-angio
+venae gluteae superiores et inferiores;venae gluteae superiores et inferiores;Верхние и нижние ягодичные вены;vgmu-angio
+venae obturatoriae;venae obturatoriae;Запирательные вены;vgmu-angio
+venae sacrales later ales;venae sacrales later ales;Латеральные крестцовые вены;vgmu-angio
+plexus venosus sacralis;Plexus venosus sacralis;Крестцовое венозное сплетение;vgmu-angio
+plexus venosus prostaticus;Plexus venosus prostaticus;Предстательное венозное сплетение;vgmu-angio
+vena dor sales penis profunda;vena dor sales penis profunda;Глубокая дорсальная вена полового члена;vgmu-angio
+plexus venosus vaginalis;Plexus venosus vaginalis;Влагалищное венозное сплетение;vgmu-angio
+plexus venosus uterinus;Plexus venosus uterinus;Маточное венозное сплетение;vgmu-angio
+plexus venosus vesicalis;Plexus venosus vesicalis;Мочепузырное венозное сплетение;vgmu-angio
+plexus venosus rectalis;Plexus venosus rectalis;Прямокишечное венозное сплетение;vgmu-angio
+vena rectalis superior;vena rectalis superior;Верхняя прямокишечная вена;vgmu-angio
+venae rectales mediae;venae rectales mediae;Средние прямокишечные вены;vgmu-angio
+venae rectales inferiores;venae rectales inferiores;Нижние прямокишечные вены;vgmu-angio
+vena iliaca externa;vena iliaca externa;Наружная подвздошная вена;vgmu-angio
+vena epigastrica inferior;vena epigastrica inferior;Нижняя надчревная вена;vgmu-angio
+vena circumflexa ilium profunda;vena circumflexa ilium profunda;Глубокая вена, окружающая подвздошную кость;vgmu-angio
+venae digit ales dor sales pedis;venae digit ales dor sales pedis;Тыльные пальцевые вены стопы;vgmu-angio
+arcus venosus dorsalis pedis;Arcus venosus dorsalis pedis;Тыльная венозная дуга стопы;vgmu-angio
+rete venosum plantaris;Rete venosum plantaris;Подошвенная венозная сеть;vgmu-angio
+venae digitales plantares;venae digitales plantares;Подошвенные пальцевые вены;vgmu-angio
+arcus venosus plantaris;Arcus venosus plantaris;Подошвенная венозная дуга;vgmu-angio
+vena saphena magna;vena saphena magna;Большая подкожная вена ноги;vgmu-angio
+venae pudendae externae;venae pudendae externae;Наружные половые вены;vgmu-angio
+vena circumflexa ileum superficialis;vena circumflexa ileum superficialis;Поверхностная вена, окружающая подвздошную;vgmu-angio
+vena epigastrica superficialis;vena epigastrica superficialis;Поверхностная надчревная вена;vgmu-angio
+vena saphena parva;vena saphena parva;Малая подкожная вена ноги;vgmu-angio
+vena femoralis;vena femoralis;Бедренная вена;vgmu-angio
+vena profunda femoris;vena profunda femoris;Глубокая вена бедра;vgmu-angio
+vena poplitea;vena poplitea;Подколенная вена;vgmu-angio
+ductus deferens;Ductus deferens;Семявыносящий проток;vgmu-angio
+vertebra cervicalis;Vertebra cervicalis;Шейный позвонок;vgmu-angio
+vertebra toracica;Vertebra toracica;Грудной позвонок;vgmu-angio
+atlas;Atlas;Первый шейный позвонок;vgmu-angio
+axis;Axis;Второй шейный позвонок;vgmu-angio
+processus spinosus prominens;Processus spinosus prominens;Выступающий остистый отросток;vgmu-angio
+vertebra lumbalis;Vertebra lumbalis;Поясничный позвонок;vgmu-angio
+os sacrum;Os sacrum;Крестец;vgmu-angio
+uchenie o kostyah soedineniyah kostej i myshcah;-uchenie-o-kostyah-soedineniyah-kostej-i-myshcah-7439991/;Текст: электронный(дата;vgmu-angio
+scapula;Scapula;Лопатка;vgmu-angio
+clavicula;Clavicula;Ключица;vgmu-angio
+corpus claviculae;Corpus claviculae;Тело ключицы;vgmu-angio
+radius;Radius;Лучевая кость;vgmu-angio
+ulna;Ulna;Локтевая кость;vgmu-angio
+ossa carpi;Ossa carpi;Кости запястья;vgmu-angio
+phalanx proximalis;Phalanx proximalis;Проксимальная фаланга;vgmu-angio
+phalanx distalis;Phalanx distalis;Дистальная фаланга;vgmu-angio
+phalanx media;Phalanx media;Средняя фаланга;vgmu-angio
+os coxae;Os coxae;Тазовая кость;vgmu-angio
+os ilium;Os ilium;Подвздошная кость;vgmu-angio
+os pubis;Os pubis;Лобковая кость;vgmu-angio
+femur;Femur;Бедренная кость;vgmu-angio
+patella;Patella;Надколенник;vgmu-angio
+tibia;Tibia;Большеберцовая кость;vgmu-angio
+fibula;Fibula;Малоберцовая кость;vgmu-angio
+ossa tarsi;Ossa tarsi;Кости предплюсны;vgmu-angio
+talus;Talus;Таранная кость;vgmu-angio
+calcaneus;Calcaneus;Пяточная кость;vgmu-angio
+os naviculare;Os naviculare;Ладьевидная кость;vgmu-angio
+oscuboideum;Oscuboideum;Кубовидная кость;vgmu-angio
+phalanges digitorum pedis;Phalanges digitorum pedis;Фаланги пальцев;vgmu-angio
+articulatio sacroiliaca;Articulatio sacroiliaca;Крестцово-подвздошный сустав;vgmu-angio
+symphysis pubica;Symphysis pubica;Лобковый симфиз;vgmu-angio
+articulatio coxae;Articulatio coxae;Тазобедренный сустав;vgmu-angio
+articulatio genus;Articulatio genus;Коленный сустав;vgmu-angio
+articulatio talocruralis;Articulatio talocruralis;Голеностопный сустав;vgmu-angio
+os frontale;Os frontale;Лобная кость;vgmu-angio
+os occipitale;Os occipitale;Затылочная кость;vgmu-angio
+os parietale;Os parietale;Теменная кость;vgmu-angio
+os sphenoidale;Os sphenoidale;Клиновидная кость;vgmu-angio
+os temporale;Os temporale;Височная кость;vgmu-angio
+maxilla;Maxilla;Верхняя челюсть;vgmu-angio
+mandibula;Mandibula;Нижняя челюсть;vgmu-angio
+os zygomaticum;Os zygomaticum;Скуловая кость;vgmu-angio
+os lacrimale;Os lacrimale;Слезная кость;vgmu-angio
+basis crania externa;Basis crania externa;Наружное основание черепа;vgmu-angio
+basis crania interna;Basis crania interna;Внутреннее основание черепа;vgmu-angio
+palatum osseum;Palatum osseum;Костное небо;vgmu-angio
+fossa crania anterior;Fossa crania anterior;Передняя черепная ямка;vgmu-angio
+fossa canii media;Fossa canii media;Средняя черепная ямка;vgmu-angio
+canalis opticus;Canalis opticus;Канал зрительного нерва;vgmu-angio
+fossa crania posterior;Fossa crania posterior;Задняя черепная ямка;vgmu-angio
+porus acusticus internus;Porus acusticus internus;Внутреннее слуховое отверстие;vgmu-angio
+orbita;Orbita;Глазница;vgmu-angio
+aditus orbitae;Aditus orbitae;Вход в глазницу;vgmu-angio
+canalis nasolacrimalis;Canalis nasolacrimalis;Носослезный канал;vgmu-angio
+meatus nasi media;Meatus nasi media;Средний носовой ход;vgmu-angio
+glandula bulbourethralis;Glandula bulbourethralis;Бульбоуретральная железа;vgmu-angio
+epoophoron;Epoophoron;Придаток яичника;vgmu-angio
+vertebra;Vertebra;Позвонок;vgmu-angio
+corpus vertebrae;Corpus vertebrae;Тело позвонка;vgmu-angio
+arcus vertebrae;Arcus vertebrae;Дуга позвонка;vgmu-angio
+foramen vertebralis;Foramen vertebralis;Позвоночное отверстие;vgmu-angio
+processus spinosus;Processus spinosus;Остистый отросток;vgmu-angio
+processus transversus;Processus transversus;Поперечный отросток;vgmu-angio
+processus articularis superior;Processus articularis superior;Верхний суставной отросток;vgmu-angio
+processus articularis inferior;Processus articularis inferior;Нижний суставной отросток;vgmu-angio
+foramen processus transversarius;Foramen processus transversarius;Отверстие поперечного отростка;vgmu-angio
+arcus anterior;Arcus anterior;Передняя дуга;vgmu-angio
+arcus posterior;Arcus posterior;Задняя дуга;vgmu-angio
+fovea dentis;Fovea dentis;Ямка зуба;vgmu-angio
+tuberculum anterius;Tuberculum anterius;Передний бугорок;vgmu-angio
+tuberculum posterius;Tuberculum posterius;Задний бугорок;vgmu-angio
+massa lateralis;Massa lateralis;Боковые массы;vgmu-angio
+fovea articularis superior;Fovea articularis superior;Верхняя суставная ямка;vgmu-angio
+facies articularis inferior;Facies articularis inferior;Нижняя суставная поверхность;vgmu-angio
+dens axis;Dens axis;Зуб второго шейного позвонка;vgmu-angio
+fovea costalis superior;Fovea costalis superior;Верхняя реберная ямка;vgmu-angio
+fovea costalis inferior;Fovea costalis inferior;Нижняя реберная ямка;vgmu-angio
+fovea costalis processus transversus;Fovea costalis processus transversus;Реберная ямка поперечного отростка;vgmu-angio
+facies costalis;Facies costalis;Реберная поверхность;vgmu-angio
+facies dorsalis;Facies dorsalis;Дорсальная поверхность;vgmu-angio
+acromion;Acromion;Акромион;vgmu-angio
+processus coracoideus;Processus coracoideus;Клювовидный отросток;vgmu-angio
+humerus;Humerus;Плечевая кость;vgmu-angio
+caput humeri;Caput humeri;Головка плечевой кости;vgmu-angio
+corpus humeris;Corpus humeris;Тело плечевой кости;vgmu-angio
+caput radii;Caput radii;Головка лучевой кости;vgmu-angio
+spina nasalis;Spina nasalis;Носовая ость;vgmu-angio
+fissura orbitalis superior;Fissura orbitalis superior;Верхняя глазничная щель;vgmu-angio
+ala major;Ala major;Большое крыло;vgmu-angio
+foramen rotundum;Foramen rotundum;Круглое отверстие;vgmu-angio
+foramen ovale;Foramen ovale;Овальное отверстие;vgmu-angio
+foramen spinosum;Foramen spinosum;Остистое отверстие;vgmu-angio
+os ethmoidale;Os ethmoidale;Решетчатая кость;vgmu-angio
+conchae nasalis superior et media;Conchae nasalis superior et media;Верхняя и средняя носовые раковины;vgmu-angio
+foramen stylomastoideum;Foramen stylomastoideum;Шилососцевидное отверстие;vgmu-angio
+canalis facialis;Canalis facialis;Лицевой канал;vgmu-angio
+canalis caroticus;Canalis caroticus;Сонный канал;vgmu-angio
+facies anterior;Facies anterior;Передняя поверхность;vgmu-angio
+canalis hypoglossalis;Canalis hypoglossalis;Канал подъязычного нерва;vgmu-angio
+canalis condylaris;Canalis condylaris;Мыщелковый канал;vgmu-angio
+foramen occipital magnum;Foramen occipital magnum;Большое затылочное отверстие;vgmu-angio
+foramen caecum;Foramen caecum;Слепое отверстие;vgmu-angio
+bronchi lobares et segmentales;Bronchi lobares et segmentales;Болевые и сегментарные бронхи;vgmu-angio
